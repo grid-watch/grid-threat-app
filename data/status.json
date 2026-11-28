@@ -1,28 +1,39 @@
 {
- "id": "2026-11-28",
- "date": "2026-11-28",
+ "id": "2026-11-29",
+ "date": "2026-11-29",
  "auto": true,
  "level": "green",
  "countries": {
   "US": "yellow",
   "CA": "yellow",
   "FR": "yellow",
-  "AR": "yellow",
+  "ES": "yellow",
   "AU": "yellow",
   "JP": "yellow",
   "TW": "yellow",
   "PH": "yellow",
   "KR": "yellow",
   "NZ": "yellow",
+  "SG": "yellow",
   "IN": "yellow",
   "IL": "yellow",
   "CH": "yellow",
-  "DE": "yellow"
+  "GB": "yellow"
  },
  "regions": {},
  "eu": "green",
  "headline": "Reported cyber disruption of the power grid",
  "items": [
+  {
+   "text": "Cyberattaques, pannes informatiques : pourquoi nous devrions tous prévoir un plan B - RTL",
+   "source": "RTL",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYVJTV0NPS1RlU18yLWlDcDByMUx5dXNEWjJ1NUZmUWRqQ2FacGhRazJFbmFnY2E5QlRjelVfSjVCVEN5dkxjdS1KRXBxeFlReFd6QWtZd25hV2pGdG1pekZFcXFQZWk5ajdvY0hyOUpkUVBzNjNFcnpHUmpoeWpRNVQ2b2I4cTZKMHU1NnVNYjJ6cUZwTS1nT1BkVVM3TFFoMGFJNHVQc09vd1Z2a1JOa3NaR3NqdXlxQXZQNnJmdkNadUNqMWtCRw?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "FR"
+   ]
+  },
   {
    "text": "Apagón mundial por un ciberataque: qué tan posible es este escenario y qué dicen los expertos - Revista Semana",
    "source": "Revista Semana",
@@ -30,7 +41,17 @@
    "level": "orange",
    "why": "Reported cyber disruption of the power grid",
    "targets": [
-    "AR"
+    "ES"
+   ]
+  },
+  {
+   "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
+   "source": "Herald.Wales",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+   "level": "orange",
+   "why": "Widespread blackout reported",
+   "targets": [
+    "GB"
    ]
   },
   {
@@ -65,23 +86,29 @@
    ]
   },
   {
-   "text": "Cyberangriff stoppt Smart-Meter-Produktion in drei Werken - Blackout News",
-   "source": "Blackout News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0NQcmRuVHB1SXVpWGl0NHNudklpWTY1SmkzRFZRNUpna2hwOHZzNHVRek9xQjNUU01sR3g2bXB6ZFVGX0xtWVZBYXhGQnRpVXY5elFvU0dTelVDMVc3bFduRGtOc3oyTGMyT3BmZ2tnU0hhNGZmNERHLWdOcE1xbUYxUVh6YTcwMmJWU2RycldWSmduYXJhVQ?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
+   "text": "China’s floating-bridge drills don’t test a full Taiwan assault - Asia Times",
+   "source": "Asia Times",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa3VCWkRCSUoybVFCRHRrZlA2TDd0UXN1VFV6eURmLUtWWmN3NDNIbnFwTnNmN1BoVEJqSHVZN3hLRkoyUWxfMDk4d09HOEJlaEswRUZLdzlYTEM0Zjl1YjVPVC1KYVc0bFA0WTNjRUFLZlJVOUdfazlQcXJnWHRRUm96VGFvQUx5TGlYbEswR2tNUjJVSFdV?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
    "targets": [
-    "DE"
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
    ]
   },
   {
-   "text": "« Ce n’est pas une cyberattaque » : l’hôpital de Beauvais victime d’une panne informatique, certaines consultations et hospitalisations reportées - Le Parisien",
-   "source": "Le Parisien",
-   "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPalFMMVlaSWRfaUM2OURtV1BpVFVidUlhNFhkczQ0Q1VXdkI2S2JLd2gwcF80X1g3V1dLa0Q3b19fNUd6RDZUazE2ME5oUmhiekZWMWVqZ0Y5bHR6aGg3R3ZTeUxlUmh6SDBjdkpiUnh2N241YUp1cVNsYVJsSFhONU8tdmJnMC1jRFpBRVNTYmRsT2UyUDVtNFhjakZRUkx4SG51Y0Z5QjR4OVgteGZuTnh4bElPVC0xZUZZWloyMGlfb0ZZcnpub0dMaUV1Sng3RjRPNk9BaE5jYkJKYjNrSWt0bEhTbFk3NUE0QjVZR2RDcGoxaHMyNmdINlgtRmU5cGNyZTQ5RVh0OEcwa3NaN1d2TGVkam1TbU5YUG5UV2FzWmdVRmw3TDVWOUN0cUJUZW9WSHZ3?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
+   "text": "SVS Baker Steel Electrum I Acc (0P0001OVZ8.L) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+   "source": "Yahoo Finance Singapore",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xWElUR09JRkNWcVZBS0E2X3J3SmtRM243YUwxNTRhS2FDelhRc0NMOWFKN1VkZFdSNjdwMlFyM2pnUFVpX1d1X1RLSjd3Vm15MjZoQkhzNjFpX0lmRi1tbGZsRmpZYnIzTG9Lbw?oc=5",
+   "level": "yellow",
+   "why": "State hacking group linked to infrastructure in this country",
    "targets": [
-    "FR"
+    "SG"
    ]
   },
   {
@@ -133,7 +160,7 @@
    "level": "yellow",
    "why": "Cyber attack attempt on energy infrastructure reported",
    "targets": [
-    "AR"
+    "ES"
    ]
   },
   {
@@ -153,13 +180,13 @@
    ]
   },
   {
-   "text": "Artex AI Hacking Tool: Microsoft Names Chinese, North Korean State-Linked Hacker Groups - Tech Times",
-   "source": "Tech Times",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbXpiVWctcEhUQ1IxTGFOU21Fb0UxMkpQMGJ5dlVyYS1JcVB0TVlwejNlTlBha1VXTWJLWjNvb1M2MFpSWDhJUXFtcFQyU0Y4dl9CdENHNkJvYTl2WXNRdmhQS3Z1MDZsdHZDaFFWWUJCUGxDZm5RcnBsdUIwenNjWWltc0FiSHZJNUFDMXpBTkJuOWJGNnltVmhTTXFNRm9xNTNJaUQwREg0U0Z2WGlNbHhVWTExeVozZzZ4U3VJOWpvaHJTSlpxTVMxWHlJbWNKc1l1SjFNWQ?oc=5",
+   "text": "Desbordamiento de búfer en controladores AK-SM 8xxA de Danfoss",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-controladores-ak-sm-8xxa-de-danfoss",
    "level": "yellow",
-   "why": "State hacking group linked to infrastructure in this country",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
    "targets": [
-    "KR"
+    "ES"
    ]
   },
   {
@@ -170,6 +197,26 @@
    "why": "Canadian Centre for Cyber Security: critical infrastructure advisory",
    "targets": [
     "CA"
+   ]
+  },
+  {
+   "text": "Desbordamiento de memoria en productos de Schneider Electric",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-memoria-en-productos-de-schneider-electric",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
+   ]
+  },
+  {
+   "text": "Uso de memoria liberada en ctrlX OS de Bosch",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-memoria-liberada-en-ctrlx-os-de-bosch",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
    ]
   },
   {
@@ -211,6 +258,36 @@
    "targets": [
     "US"
    ]
+  },
+  {
+   "text": "Múltiples vulnerabilidades en productos de Wiesemann & Theis",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-wiesemann-theis",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
+   ]
+  },
+  {
+   "text": "Falta de autenticación en cámaras industriales de ifm",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/falta-de-autenticacion-en-camaras-industriales-de-ifm",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
+   ]
+  },
+  {
+   "text": "Uso de credenciales predeterminadas en controladores de refrigeración de Danfoss",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-predeterminadas-en-controladores-de-refrigeracion-de-danfoss",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
+   ]
   }
  ],
  "actions": {
@@ -219,24 +296,10 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-11-28T08:58+00:00",
- "sourcesChecked": 766,
+ "checkedAt": "2026-11-28T20:49+00:00",
+ "sourcesChecked": 882,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
-  "ASD's ACSC advisories: TimeoutError",
-  "INCIBE-CERT avisos: TimeoutError",
-  "INCIBE-CERT avisos SCI: TimeoutError",
-  "News GB: HTTPError",
-  "News NZ: HTTPError",
-  "News ZA: HTTPError",
-  "News AT: HTTPError",
-  "News CH: HTTPError",
-  "News BE: HTTPError",
-  "News ES: HTTPError",
-  "News IT: HTTPError",
-  "News FI: HTTPError",
-  "News TW: HTTPError",
-  "News MX: HTTPError",
-  "News widespread: HTTPError"
+  "ASD's ACSC advisories: TimeoutError"
  ]
 }
