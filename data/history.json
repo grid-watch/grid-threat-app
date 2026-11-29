@@ -1,5 +1,250 @@
 [
  {
+  "id": "2026-11-30",
+  "date": "2026-11-30",
+  "auto": true,
+  "level": "yellow",
+  "countries": {
+   "US": "yellow",
+   "CA": "yellow",
+   "FR": "yellow",
+   "ES": "yellow",
+   "AU": "yellow",
+   "JP": "orange",
+   "TW": "yellow",
+   "PH": "yellow",
+   "KR": "yellow",
+   "NZ": "yellow",
+   "SG": "yellow",
+   "GB": "yellow"
+  },
+  "regions": {},
+  "eu": "green",
+  "headline": "Widespread blackout reported",
+  "items": [
+   {
+    "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
+    "source": "Herald.Wales",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+    "level": "orange",
+    "why": "Widespread blackout reported",
+    "targets": [
+     "GB"
+    ]
+   },
+   {
+    "text": "AIによるサイバー攻撃で「大規模停電」の脅威、米政府が電力設備を再現し対策を試す - Yahoo!ニュース",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkVsZW9UYVpjWFRwdzBPeGUzOUNlV1VONmtwd3l1bjdSMlRmaHlRZkt4VEZ5X2FRdEptbEFHTExJTGNOM2NOZ3VMZ05iOTQzanpqQk1sUGdqQjBaV090c2lCZG0xQ2dybjdCYUhKYlNKQkdRQ3lUeDVXS24wZlZqZmdwZF9vMlV0VHQ2djl3?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "JP"
+    ]
+   },
+   {
+    "text": "AIによるサイバー攻撃で「大規模停電」の脅威、米政府が電力設備を再現し対策を試す - Forbes JAPAN",
+    "source": "Forbes JAPAN",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUdWMtN0xmVFd5X1lPSVBXNy1SSXF1bjExSDBMWk04eHJfMjJxZDZmM1RHczFneENKbHBYT21UeEl4ejhnckNTS2lic2xua3Q5d0dHU3RMZWJjUQ?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "JP"
+    ]
+   },
+   {
+    "text": "Cyberattaques, pannes informatiques : pourquoi nous devrions tous prévoir un plan B - RTL",
+    "source": "RTL",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYVJTV0NPS1RlU18yLWlDcDByMUx5dXNEWjJ1NUZmUWRqQ2FacGhRazJFbmFnY2E5QlRjelVfSjVCVEN5dkxjdS1KRXBxeFlReFd6QWtZd25hV2pGdG1pekZFcXFQZWk5ajdvY0hyOUpkUVBzNjNFcnpHUmpoeWpRNVQ2b2I4cTZKMHU1NnVNYjJ6cUZwTS1nT1BkVVM3TFFoMGFJNHVQc09vd1Z2a1JOa3NaR3NqdXlxQXZQNnJmdkNadUNqMWtCRw?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "FR"
+    ]
+   },
+   {
+    "text": "China’s floating-bridge drills don’t test a full Taiwan assault - Asia Times",
+    "source": "Asia Times",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa3VCWkRCSUoybVFCRHRrZlA2TDd0UXN1VFV6eURmLUtWWmN3NDNIbnFwTnNmN1BoVEJqSHVZN3hLRkoyUWxfMDk4d09HOEJlaEswRUZLdzlYTEM0Zjl1YjVPVC1KYVc0bFA0WTNjRUFLZlJVOUdfazlQcXJnWHRRUm96VGFvQUx5TGlYbEswR2tNUjJVSFdV?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "【Taiwan Election】33 Mainland Military Aircraft Encircle Taiwan in Exercises from All Directions - 联合日报",
+    "source": "联合日报",
+    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPSjBhQlZxVFU2d045ejM2NDZqeWk5enUyaEI2ZVpYUzl1YVdBYTFFN2xnV2thRUdrcEUxTUg3Vm9qMHVWQm9VQVNwMTRjNklVT2xTRE5pVEd1enpkTHdhYzIxbFFQOVc4Y3RkYldwRTVXTm1pZVA2M0dOczI5OE9sdFl4TzRqX0FIT0N5N1hlV3RyMG9pVEVyZnVtMVNlQ2hHRk04djVPVldoc19UanFYejEtZGJ3ZS12RTFULTU4RHliNmRSOG5kVVg4eW5kWk83QnljNjlyakRERm9JQmlTbnF3NmlCTjZLdzh2OXVkWkRFcE1jak4wZXhXY0FwYmlFalVJdjN6SGVLdmRqU1FWYzR6R0FjbW9reGRabThtdTB2SG0xWGRpVzlwMGtyOEVOUXkw?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills - ASHARQ AL-AWSAT English",
+    "source": "ASHARQ AL-AWSAT English",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd2hta1d1ek84anY4VDI3OUVjaFpPUG9kVy04aGZiVXFLWEFVTmV5cnppa2pxR0FTQzA4SEtZV1VQS20ycHNOeks0Q2VjZjJjd0V5NV9WWUh4UlQtOWhmSV81dDY5bzZLVkQ0bk9SXzVZN0dhQ1lwSnQ1S2VjU3YyT21nMTVLT283R0t3M0IzTDJmVGZjWndrdUswZXdGaXBlVW9nMUhpYmQ?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "SVS Baker Steel Electrum I Acc (0P0001OVZ8.L) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
+    "source": "Yahoo Finance Singapore",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xWElUR09JRkNWcVZBS0E2X3J3SmtRM243YUwxNTRhS2FDelhRc0NMOWFKN1VkZFdSNjdwMlFyM2pnUFVpX1d1X1RLSjd3Vm15MjZoQkhzNjFpX0lmRi1tbGZsRmpZYnIzTG9Lbw?oc=5",
+    "level": "yellow",
+    "why": "State hacking group linked to infrastructure in this country",
+    "targets": [
+     "SG"
+    ]
+   },
+   {
+    "text": "Desbordamiento de búfer en controladores AK-SM 8xxA de Danfoss",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-controladores-ak-sm-8xxa-de-danfoss",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "[Control systems] Hitachi security advisory (AV26-1208)",
+    "source": "Canadian Centre for Cyber Security",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1208",
+    "level": "yellow",
+    "why": "Canadian Centre for Cyber Security: critical infrastructure advisory",
+    "targets": [
+     "CA"
+    ]
+   },
+   {
+    "text": "Desbordamiento de memoria en productos de Schneider Electric",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-memoria-en-productos-de-schneider-electric",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Uso de memoria liberada en ctrlX OS de Bosch",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-memoria-liberada-en-ctrlx-os-de-bosch",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Vulnérabilité dans les produits Schneider Electric (25 novembre 2026)",
+    "source": "CERT-FR SCADA",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1618/",
+    "level": "yellow",
+    "why": "CERT-FR SCADA: critical infrastructure advisory",
+    "targets": [
+     "FR"
+    ]
+   },
+   {
+    "text": "AutomationDirect C-More EA9 Programming Software",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Schneider Electric EcoStruxure Power Build Rapsody software",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Danfoss AK-SM 8xxA Series",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Wiesemann & Theis",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-wiesemann-theis",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Falta de autenticación en cámaras industriales de ifm",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/falta-de-autenticacion-en-camaras-industriales-de-ifm",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Uso de credenciales predeterminadas en controladores de refrigeración de Danfoss",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-predeterminadas-en-controladores-de-refrigeracion-de-danfoss",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   }
+  ],
+  "actions": {
+   "green": "No material change. Keep supplies rotated.",
+   "yellow": "Strategic warning sign. Top up and rotate water, food and batteries.",
+   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
+   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
+  },
+  "checkedAt": "2026-11-29T20:51+00:00",
+  "sourcesChecked": 829,
+  "sourceErrors": [
+   "ASD's ACSC alerts: TimeoutError",
+   "ASD's ACSC advisories: TimeoutError"
+  ]
+ },
+ {
   "id": "2026-11-29",
   "date": "2026-11-29",
   "auto": true,
