@@ -1,6 +1,6 @@
 {
- "id": "2026-11-30",
- "date": "2026-11-30",
+ "id": "2026-12-01",
+ "date": "2026-12-01",
  "auto": true,
  "level": "yellow",
  "countries": {
@@ -51,6 +51,22 @@
    ]
   },
   {
+   "text": "Chinese Military Links 8 Civilian Ships Into 800-Metre Floating Bridge In Taiwan Landing Drill - Marine Insight",
+   "source": "Marine Insight",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qOXpkT2hHTlotal9GcXpkLUlZNFc1dzNNRkhTc2duak0xSU05TWM4SGtHSF9XaVg4SDVSOFhscXk4c1RDYkN2M2Z2MTA3MHBzWHV1dE9FcTg2TFF6dzdQb2VlR1c1aFVWLW1SY3VzRXRicnc?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
    "text": "Verificación incorrecta de la firma criptográfica en Mendix OIDC Provider de Siemens",
    "source": "INCIBE-CERT avisos SCI",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/verificacion-incorrecta-de-la-firma-criptografica-en-mendix-oidc-provider-de",
@@ -74,22 +90,6 @@
    "text": "Taiwan local elections, Chinese engineers defy Hormuz blockade: 5 weekend reads - South China Morning Post",
    "source": "South China Morning Post",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYlJBUndoLXFGdXV1dFJxbjlnYk5Ga19XeFdlV0JNVnI1Z3Jldmo0NW5NaW9nckQ2ckZBWW5DOGtvUTdWbmlvX1hPcXFZbTNMNUNWUHhYU0RXQUo0VklPVl85UlFWRm92VmI2R3FpRVRFc2Z3ckJIa1J1TlVPWHhrbzU3cElGcXdoVm13ZktBam9IT3FLM3RTeVM0TW5lV0hmNnVxa2FyMThKRVgwMXlMeEU1Y3EzZlB1d25sWWozVzgyMm5vaTdSU2duWm5SbThmVHfSAdIBQVVfeXFMUEs2YmNTYlpuQ0c4Tjh4NmdxUFoxZ2NPZk5Sd0NkWXRqSk5naG5kNDVaUVFrYW52ZGpNUFJ6bHhrQkxKeldsSERpYjlNenIzWlJrd2ZfdEt6X2dnaHpwT0I5X1pzWHpZWHY3VmJ4N29UNU9BV0xSd3dnWXFqQjRLRnl6Ym5sU3dLUEN4WFFRMDVZdFhnUXNsTGRGQml1dDRXMW5XRGUwQk5HdVRhbTlqOVV3WEJUbmhHQjk1UEVwa3FvSnFUXzNYMGszZWFNTVg0aUtB?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
-   "text": "China’s floating-bridge drills don’t test a full Taiwan assault - Asia Times",
-   "source": "Asia Times",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa3VCWkRCSUoybVFCRHRrZlA2TDd0UXN1VFV6eURmLUtWWmN3NDNIbnFwTnNmN1BoVEJqSHVZN3hLRkoyUWxfMDk4d09HOEJlaEswRUZLdzlYTEM0Zjl1YjVPVC1KYVc0bFA0WTNjRUFLZlJVOUdfazlQcXJnWHRRUm96VGFvQUx5TGlYbEswR2tNUjJVSFdV?oc=5",
    "level": "yellow",
    "why": "Taiwan Strait escalation or major exercise",
    "targets": [
@@ -209,8 +209,8 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-11-30T09:37+00:00",
- "sourcesChecked": 817,
+ "checkedAt": "2026-11-30T20:51+00:00",
+ "sourcesChecked": 837,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError"
