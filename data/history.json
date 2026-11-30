@@ -15,7 +15,6 @@
    "PH": "yellow",
    "KR": "yellow",
    "NZ": "yellow",
-   "SG": "yellow",
    "GB": "yellow"
   },
   "regions": {},
@@ -53,13 +52,39 @@
     ]
    },
    {
-    "text": "Cyberattaques, pannes informatiques : pourquoi nous devrions tous prévoir un plan B - RTL",
-    "source": "RTL",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYVJTV0NPS1RlU18yLWlDcDByMUx5dXNEWjJ1NUZmUWRqQ2FacGhRazJFbmFnY2E5QlRjelVfSjVCVEN5dkxjdS1KRXBxeFlReFd6QWtZd25hV2pGdG1pekZFcXFQZWk5ajdvY0hyOUpkUVBzNjNFcnpHUmpoeWpRNVQ2b2I4cTZKMHU1NnVNYjJ6cUZwTS1nT1BkVVM3TFFoMGFJNHVQc09vd1Z2a1JOa3NaR3NqdXlxQXZQNnJmdkNadUNqMWtCRw?oc=5",
-    "level": "orange",
-    "why": "Reported cyber disruption of the power grid",
+    "text": "Verificación incorrecta de la firma criptográfica en Mendix OIDC Provider de Siemens",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/verificacion-incorrecta-de-la-firma-criptografica-en-mendix-oidc-provider-de",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
     "targets": [
-     "FR"
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de la familia MATRIX de Bosch",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-la-familia-matrix-de-bosch",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Taiwan local elections, Chinese engineers defy Hormuz blockade: 5 weekend reads - South China Morning Post",
+    "source": "South China Morning Post",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYlJBUndoLXFGdXV1dFJxbjlnYk5Ga19XeFdlV0JNVnI1Z3Jldmo0NW5NaW9nckQ2ckZBWW5DOGtvUTdWbmlvX1hPcXFZbTNMNUNWUHhYU0RXQUo0VklPVl85UlFWRm92VmI2R3FpRVRFc2Z3ckJIa1J1TlVPWHhrbzU3cElGcXdoVm13ZktBam9IT3FLM3RTeVM0TW5lV0hmNnVxa2FyMThKRVgwMXlMeEU1Y3EzZlB1d25sWWozVzgyMm5vaTdSU2duWm5SbThmVHfSAdIBQVVfeXFMUEs2YmNTYlpuQ0c4Tjh4NmdxUFoxZ2NPZk5Sd0NkWXRqSk5naG5kNDVaUVFrYW52ZGpNUFJ6bHhrQkxKeldsSERpYjlNenIzWlJrd2ZfdEt6X2dnaHpwT0I5X1pzWHpZWHY3VmJ4N29UNU9BV0xSd3dnWXFqQjRLRnl6Ym5sU3dLUEN4WFFRMDVZdFhnUXNsTGRGQml1dDRXMW5XRGUwQk5HdVRhbTlqOVV3WEJUbmhHQjk1UEVwa3FvSnFUXzNYMGszZWFNTVg0aUtB?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
     ]
    },
    {
@@ -76,48 +101,6 @@
      "PH",
      "KR",
      "NZ"
-    ]
-   },
-   {
-    "text": "【Taiwan Election】33 Mainland Military Aircraft Encircle Taiwan in Exercises from All Directions - 联合日报",
-    "source": "联合日报",
-    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPSjBhQlZxVFU2d045ejM2NDZqeWk5enUyaEI2ZVpYUzl1YVdBYTFFN2xnV2thRUdrcEUxTUg3Vm9qMHVWQm9VQVNwMTRjNklVT2xTRE5pVEd1enpkTHdhYzIxbFFQOVc4Y3RkYldwRTVXTm1pZVA2M0dOczI5OE9sdFl4TzRqX0FIT0N5N1hlV3RyMG9pVEVyZnVtMVNlQ2hHRk04djVPVldoc19UanFYejEtZGJ3ZS12RTFULTU4RHliNmRSOG5kVVg4eW5kWk83QnljNjlyakRERm9JQmlTbnF3NmlCTjZLdzh2OXVkWkRFcE1jak4wZXhXY0FwYmlFalVJdjN6SGVLdmRqU1FWYzR6R0FjbW9reGRabThtdTB2SG0xWGRpVzlwMGtyOEVOUXkw?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
-    ]
-   },
-   {
-    "text": "Chinese Military Tests New Taiwan Landing Tactics in Coastal Drills - ASHARQ AL-AWSAT English",
-    "source": "ASHARQ AL-AWSAT English",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd2hta1d1ek84anY4VDI3OUVjaFpPUG9kVy04aGZiVXFLWEFVTmV5cnppa2pxR0FTQzA4SEtZV1VQS20ycHNOeks0Q2VjZjJjd0V5NV9WWUh4UlQtOWhmSV81dDY5bzZLVkQ0bk9SXzVZN0dhQ1lwSnQ1S2VjU3YyT21nMTVLT283R0t3M0IzTDJmVGZjWndrdUswZXdGaXBlVW9nMUhpYmQ?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
-    ]
-   },
-   {
-    "text": "SVS Baker Steel Electrum I Acc (0P0001OVZ8.L) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
-    "source": "Yahoo Finance Singapore",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xWElUR09JRkNWcVZBS0E2X3J3SmtRM243YUwxNTRhS2FDelhRc0NMOWFKN1VkZFdSNjdwMlFyM2pnUFVpX1d1X1RLSjd3Vm15MjZoQkhzNjFpX0lmRi1tbGZsRmpZYnIzTG9Lbw?oc=5",
-    "level": "yellow",
-    "why": "State hacking group linked to infrastructure in this country",
-    "targets": [
-     "SG"
     ]
    },
    {
@@ -219,16 +202,6 @@
     "targets": [
      "ES"
     ]
-   },
-   {
-    "text": "Uso de credenciales predeterminadas en controladores de refrigeración de Danfoss",
-    "source": "INCIBE-CERT avisos SCI",
-    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-predeterminadas-en-controladores-de-refrigeracion-de-danfoss",
-    "level": "yellow",
-    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-    "targets": [
-     "ES"
-    ]
    }
   ],
   "actions": {
@@ -237,8 +210,8 @@
    "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
    "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
   },
-  "checkedAt": "2026-11-29T20:51+00:00",
-  "sourcesChecked": 829,
+  "checkedAt": "2026-11-30T09:37+00:00",
+  "sourcesChecked": 817,
   "sourceErrors": [
    "ASD's ACSC alerts: TimeoutError",
    "ASD's ACSC advisories: TimeoutError"
