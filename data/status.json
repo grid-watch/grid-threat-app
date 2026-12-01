@@ -1,12 +1,12 @@
 {
- "id": "2026-12-01",
- "date": "2026-12-01",
+ "id": "2026-12-02",
+ "date": "2026-12-02",
  "auto": true,
- "level": "green",
+ "level": "yellow",
  "countries": {
   "US": "yellow",
   "CA": "yellow",
-  "FR": "yellow",
+  "FR": "orange",
   "ES": "yellow",
   "AU": "yellow",
   "JP": "yellow",
@@ -18,8 +18,38 @@
  },
  "regions": {},
  "eu": "green",
- "headline": "Widespread blackout reported",
+ "headline": "Reported cyber disruption of the power grid",
  "items": [
+  {
+   "text": "Une panne mais pas de cyberattaque contre le CHdN - Lequotidien",
+   "source": "Lequotidien",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd0JBbndmbmVTeVZtYXBsZ3piRmRyUFEwai1iVm5IaFBJNU5JV19VZU1KTC1hdVdsZENDaFo3aEZCdU9zT1g3VmtVZjZ2ckhLWk1kaWVIRThRN0JQQ0xLd21KNExmWldZd3ZDa1ZuWXlPU2lYN1Q5amQ5MXRnaXVZaEFsUzVCUWdGa1JoQmx5bUdaTkZ4YkU3TlUyZw?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "FR"
+   ]
+  },
+  {
+   "text": "Les ministres britanniques accusent des pirates informatiques assistés par l’IA d’être à l’origine de la panne du système de prestations du DWP - news.lavx.hu",
+   "source": "news.lavx.hu",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNeUtfRV8wS2dLWFVPWk9OZW1JN04xMzNMVy11YmFrbHZUcnBuRkNhcjhZN1d2OEdFU0VkT3haZ3QzMzJkLURTNnVRU3I0Wi1mblBydWpCZERpZFBJZ1A2SnVyMjc3aU53bGpMZGtVYkxZaHhnTkwzeTRkNzQxbzNNOGgzR0U0S3hleDh6MHhVNFZuRUJPWFVkSXhSd2UxV2o2NUZXYnZIa0VPUm5PN2VETzktTTNDYWVzcGQxOXhkNkJqX1ZuNWRpMXFrc0RwOUc2dENFU1V4MU5wZG1hbjBHd3Z1X2tJR3NfaEJONkNMUjNrUlJVQWpqcy1QOTNXSGJLRTBNd2pn?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "FR"
+   ]
+  },
+  {
+   "text": "Canadian Government Hit by Suspected AI Cyberattack, Warns Public Websites and Services May Go Offline - OFFGRID Survival",
+   "source": "OFFGRID Survival",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fUnpFLTk2SDNGZHpQMzFkMC1iWW9INkxEa1dGcC1hbUxjRDJVbVB4YjlqcmNMd3pxRUp5UHV5UjRBTWloM2NLV19OZ0tQeG1EX3l5cWg1dFhhQQ?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "CA"
+   ]
+  },
   {
    "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
    "source": "Herald.Wales",
@@ -28,6 +58,42 @@
    "why": "Widespread blackout reported",
    "targets": [
     "GB"
+   ]
+  },
+  {
+   "text": "Chinese AI company simulates 48-hour attack on Taiwan, maps military targets and blockade plan - Moneycontrol.com",
+   "source": "Moneycontrol.com",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeG9NSll0NmFZRVRMYkJid3NDTV9EZ1ZFU2pwTTJSaS1wQ0FLQjllZC1sWjhOVS1MdjNra2phaldORXc4TDZxUGQzWFFKdkhzcnVBSG9oa1g1RWxMUExaYVBMNFV5Qkc2cHVzdFFQMllfN3ktZjhucDI4WVVjV1k1T1JnWWNvdXZ4cWhfVWo0WE5qYl8yclA1Uk15bzlGMXBNM1ktNWdOQ2hDUE55QlpqLUlrQzM2QjBqbUQxWlVsU3JlVkI3QjgwQUJvSWpGTmtYVXBQaEc2ZXFNRktTVk5MNjF4ckvSAeoBQVVfeXFMT3VCaXA5Mkc4X2g4MjF2M0Y3MndjRkt2cTc3ZmpmNFRxQWxkclkyd3ZRNDlvbGVIYWxoOHAxZEI1QVh6VDV5UnNpWC00LURlLXExb3RPZlZLbS0yRlNFOUdpbzZDV1M4LXFFM0VrMVlZNnNkM2xDa2NYdDYzZ0l0aVdXNktNTDdWdU4tbUdHNHdPNHNxNzNRREFkRUNhZ291cFg0R3d0TG1OWkVIZlF1WWppOE9jOEZJV1F4eTNQOFpSVnEzRkJkekFVWWZHbVJOODd1dXotMWMycU15Q0gzdE5SMk9qcHczV2d3?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "Nextgen Healthcare Mirth Connect",
+   "source": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+   "level": "yellow",
+   "why": "CISA advisories: critical infrastructure advisory",
+   "targets": [
+    "US"
+   ]
+  },
+  {
+   "text": "OFFIS DCMTK (DICOM Toolkit)",
+   "source": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+   "level": "yellow",
+   "why": "CISA advisories: critical infrastructure advisory",
+   "targets": [
+    "US"
    ]
   },
   {
@@ -141,36 +207,6 @@
    "targets": [
     "FR"
    ]
-  },
-  {
-   "text": "Danfoss AK-SM 8xxA Series",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "AutomationDirect C-More EA9 Programming Software",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Schneider Electric EcoStruxure Power Build Rapsody software",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
   }
  ],
  "actions": {
@@ -179,8 +215,8 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-01T10:43+00:00",
- "sourcesChecked": 865,
+ "checkedAt": "2026-12-01T21:57+00:00",
+ "sourcesChecked": 866,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError"

@@ -1,5 +1,229 @@
 [
  {
+  "id": "2026-12-02",
+  "date": "2026-12-02",
+  "auto": true,
+  "level": "yellow",
+  "countries": {
+   "US": "yellow",
+   "CA": "yellow",
+   "FR": "orange",
+   "ES": "yellow",
+   "AU": "yellow",
+   "JP": "yellow",
+   "TW": "yellow",
+   "PH": "yellow",
+   "KR": "yellow",
+   "NZ": "yellow",
+   "GB": "yellow"
+  },
+  "regions": {},
+  "eu": "green",
+  "headline": "Reported cyber disruption of the power grid",
+  "items": [
+   {
+    "text": "Une panne mais pas de cyberattaque contre le CHdN - Lequotidien",
+    "source": "Lequotidien",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd0JBbndmbmVTeVZtYXBsZ3piRmRyUFEwai1iVm5IaFBJNU5JV19VZU1KTC1hdVdsZENDaFo3aEZCdU9zT1g3VmtVZjZ2ckhLWk1kaWVIRThRN0JQQ0xLd21KNExmWldZd3ZDa1ZuWXlPU2lYN1Q5amQ5MXRnaXVZaEFsUzVCUWdGa1JoQmx5bUdaTkZ4YkU3TlUyZw?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "FR"
+    ]
+   },
+   {
+    "text": "Les ministres britanniques accusent des pirates informatiques assistés par l’IA d’être à l’origine de la panne du système de prestations du DWP - news.lavx.hu",
+    "source": "news.lavx.hu",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNeUtfRV8wS2dLWFVPWk9OZW1JN04xMzNMVy11YmFrbHZUcnBuRkNhcjhZN1d2OEdFU0VkT3haZ3QzMzJkLURTNnVRU3I0Wi1mblBydWpCZERpZFBJZ1A2SnVyMjc3aU53bGpMZGtVYkxZaHhnTkwzeTRkNzQxbzNNOGgzR0U0S3hleDh6MHhVNFZuRUJPWFVkSXhSd2UxV2o2NUZXYnZIa0VPUm5PN2VETzktTTNDYWVzcGQxOXhkNkJqX1ZuNWRpMXFrc0RwOUc2dENFU1V4MU5wZG1hbjBHd3Z1X2tJR3NfaEJONkNMUjNrUlJVQWpqcy1QOTNXSGJLRTBNd2pn?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "FR"
+    ]
+   },
+   {
+    "text": "Canadian Government Hit by Suspected AI Cyberattack, Warns Public Websites and Services May Go Offline - OFFGRID Survival",
+    "source": "OFFGRID Survival",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fUnpFLTk2SDNGZHpQMzFkMC1iWW9INkxEa1dGcC1hbUxjRDJVbVB4YjlqcmNMd3pxRUp5UHV5UjRBTWloM2NLV19OZ0tQeG1EX3l5cWg1dFhhQQ?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "CA"
+    ]
+   },
+   {
+    "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
+    "source": "Herald.Wales",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+    "level": "orange",
+    "why": "Widespread blackout reported",
+    "targets": [
+     "GB"
+    ]
+   },
+   {
+    "text": "Chinese AI company simulates 48-hour attack on Taiwan, maps military targets and blockade plan - Moneycontrol.com",
+    "source": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeG9NSll0NmFZRVRMYkJid3NDTV9EZ1ZFU2pwTTJSaS1wQ0FLQjllZC1sWjhOVS1MdjNra2phaldORXc4TDZxUGQzWFFKdkhzcnVBSG9oa1g1RWxMUExaYVBMNFV5Qkc2cHVzdFFQMllfN3ktZjhucDI4WVVjV1k1T1JnWWNvdXZ4cWhfVWo0WE5qYl8yclA1Uk15bzlGMXBNM1ktNWdOQ2hDUE55QlpqLUlrQzM2QjBqbUQxWlVsU3JlVkI3QjgwQUJvSWpGTmtYVXBQaEc2ZXFNRktTVk5MNjF4ckvSAeoBQVVfeXFMT3VCaXA5Mkc4X2g4MjF2M0Y3MndjRkt2cTc3ZmpmNFRxQWxkclkyd3ZRNDlvbGVIYWxoOHAxZEI1QVh6VDV5UnNpWC00LURlLXExb3RPZlZLbS0yRlNFOUdpbzZDV1M4LXFFM0VrMVlZNnNkM2xDa2NYdDYzZ0l0aVdXNktNTDdWdU4tbUdHNHdPNHNxNzNRREFkRUNhZ291cFg0R3d0TG1OWkVIZlF1WWppOE9jOEZJV1F4eTNQOFpSVnEzRkJkekFVWWZHbVJOODd1dXotMWMycU15Q0gzdE5SMk9qcHczV2d3?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Nextgen Healthcare Mirth Connect",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "OFFIS DCMTK (DICOM Toolkit)",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de CODESYS",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-codesys-5",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Chinese Military Links 8 Civilian Ships Into 800-Metre Floating Bridge In Taiwan Landing Drill - Marine Insight",
+    "source": "Marine Insight",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qOXpkT2hHTlotal9GcXpkLUlZNFc1dzNNRkhTc2duak0xSU05TWM4SGtHSF9XaVg4SDVSOFhscXk4c1RDYkN2M2Z2MTA3MHBzWHV1dE9FcTg2TFF6dzdQb2VlR1c1aFVWLW1SY3VzRXRicnc?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Verificación incorrecta de la firma criptográfica en Mendix OIDC Provider de Siemens",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/verificacion-incorrecta-de-la-firma-criptografica-en-mendix-oidc-provider-de",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de la familia MATRIX de Bosch",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-la-familia-matrix-de-bosch",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Taiwan local elections, Chinese engineers defy Hormuz blockade: 5 weekend reads - South China Morning Post",
+    "source": "South China Morning Post",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYlJBUndoLXFGdXV1dFJxbjlnYk5Ga19XeFdlV0JNVnI1Z3Jldmo0NW5NaW9nckQ2ckZBWW5DOGtvUTdWbmlvX1hPcXFZbTNMNUNWUHhYU0RXQUo0VklPVl85UlFWRm92VmI2R3FpRVRFc2Z3ckJIa1J1TlVPWHhrbzU3cElGcXdoVm13ZktBam9IT3FLM3RTeVM0TW5lV0hmNnVxa2FyMThKRVgwMXlMeEU1Y3EzZlB1d25sWWozVzgyMm5vaTdSU2duWm5SbThmVHfSAdIBQVVfeXFMUEs2YmNTYlpuQ0c4Tjh4NmdxUFoxZ2NPZk5Sd0NkWXRqSk5naG5kNDVaUVFrYW52ZGpNUFJ6bHhrQkxKeldsSERpYjlNenIzWlJrd2ZfdEt6X2dnaHpwT0I5X1pzWHpZWHY3VmJ4N29UNU9BV0xSd3dnWXFqQjRLRnl6Ym5sU3dLUEN4WFFRMDVZdFhnUXNsTGRGQml1dDRXMW5XRGUwQk5HdVRhbTlqOVV3WEJUbmhHQjk1UEVwa3FvSnFUXzNYMGszZWFNTVg0aUtB?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Desbordamiento de búfer en controladores AK-SM 8xxA de Danfoss",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-controladores-ak-sm-8xxa-de-danfoss",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "[Control systems] Hitachi security advisory (AV26-1208)",
+    "source": "Canadian Centre for Cyber Security",
+    "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1208",
+    "level": "yellow",
+    "why": "Canadian Centre for Cyber Security: critical infrastructure advisory",
+    "targets": [
+     "CA"
+    ]
+   },
+   {
+    "text": "Desbordamiento de memoria en productos de Schneider Electric",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-memoria-en-productos-de-schneider-electric",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Uso de memoria liberada en ctrlX OS de Bosch",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-memoria-liberada-en-ctrlx-os-de-bosch",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Vulnérabilité dans les produits Schneider Electric (25 novembre 2026)",
+    "source": "CERT-FR SCADA",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1618/",
+    "level": "yellow",
+    "why": "CERT-FR SCADA: critical infrastructure advisory",
+    "targets": [
+     "FR"
+    ]
+   }
+  ],
+  "actions": {
+   "green": "No material change. Keep supplies rotated.",
+   "yellow": "Strategic warning sign. Top up and rotate water, food and batteries.",
+   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
+   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
+  },
+  "checkedAt": "2026-12-01T21:57+00:00",
+  "sourcesChecked": 866,
+  "sourceErrors": [
+   "ASD's ACSC alerts: TimeoutError",
+   "ASD's ACSC advisories: TimeoutError"
+  ]
+ },
+ {
   "id": "2026-12-01",
   "date": "2026-12-01",
   "auto": true,
