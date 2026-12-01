@@ -2,14 +2,14 @@
  "id": "2026-12-01",
  "date": "2026-12-01",
  "auto": true,
- "level": "yellow",
+ "level": "green",
  "countries": {
   "US": "yellow",
   "CA": "yellow",
   "FR": "yellow",
   "ES": "yellow",
   "AU": "yellow",
-  "JP": "orange",
+  "JP": "yellow",
   "TW": "yellow",
   "PH": "yellow",
   "KR": "yellow",
@@ -31,23 +31,13 @@
    ]
   },
   {
-   "text": "AIによるサイバー攻撃で「大規模停電」の脅威、米政府が電力設備を再現し対策を試す - Yahoo!ニュース",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVkVsZW9UYVpjWFRwdzBPeGUzOUNlV1VONmtwd3l1bjdSMlRmaHlRZkt4VEZ5X2FRdEptbEFHTExJTGNOM2NOZ3VMZ05iOTQzanpqQk1sUGdqQjBaV090c2lCZG0xQ2dybjdCYUhKYlNKQkdRQ3lUeDVXS24wZlZqZmdwZF9vMlV0VHQ2djl3?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
+   "text": "Múltiples vulnerabilidades en productos de CODESYS",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-codesys-5",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
    "targets": [
-    "JP"
-   ]
-  },
-  {
-   "text": "AIによるサイバー攻撃で「大規模停電」の脅威、米政府が電力設備を再現し対策を試す - Forbes JAPAN",
-   "source": "Forbes JAPAN",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUdWMtN0xmVFd5X1lPSVBXNy1SSXF1bjExSDBMWk04eHJfMjJxZDZmM1RHczFneENKbHBYT21UeEl4ejhnckNTS2lic2xua3Q5d0dHU3RMZWJjUQ?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "JP"
+    "ES"
    ]
   },
   {
@@ -153,6 +143,16 @@
    ]
   },
   {
+   "text": "Danfoss AK-SM 8xxA Series",
+   "source": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
+   "level": "yellow",
+   "why": "CISA advisories: critical infrastructure advisory",
+   "targets": [
+    "US"
+   ]
+  },
+  {
    "text": "AutomationDirect C-More EA9 Programming Software",
    "source": "CISA advisories",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
@@ -171,36 +171,6 @@
    "targets": [
     "US"
    ]
-  },
-  {
-   "text": "Danfoss AK-SM 8xxA Series",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Múltiples vulnerabilidades en productos de Wiesemann & Theis",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-wiesemann-theis",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "Falta de autenticación en cámaras industriales de ifm",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/falta-de-autenticacion-en-camaras-industriales-de-ifm",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
   }
  ],
  "actions": {
@@ -209,8 +179,8 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-11-30T20:51+00:00",
- "sourcesChecked": 837,
+ "checkedAt": "2026-12-01T10:43+00:00",
+ "sourcesChecked": 865,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError"
