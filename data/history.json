@@ -3,11 +3,10 @@
   "id": "2026-12-02",
   "date": "2026-12-02",
   "auto": true,
-  "level": "yellow",
+  "level": "green",
   "countries": {
    "US": "yellow",
    "CA": "yellow",
-   "FR": "orange",
    "ES": "yellow",
    "AU": "yellow",
    "JP": "yellow",
@@ -15,7 +14,8 @@
    "PH": "yellow",
    "KR": "yellow",
    "NZ": "yellow",
-   "GB": "yellow"
+   "FR": "yellow",
+   "BE": "yellow"
   },
   "regions": {},
   "eu": "green",
@@ -38,7 +38,7 @@
     "level": "orange",
     "why": "Reported cyber disruption of the power grid",
     "targets": [
-     "FR"
+     "BE"
     ]
    },
    {
@@ -52,13 +52,115 @@
     ]
    },
    {
-    "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
-    "source": "Herald.Wales",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
-    "level": "orange",
-    "why": "Widespread blackout reported",
+    "text": "'48 Hours To Crush Taiwan': China Unveils Mega Invasion Plan With 4 Key Targets | Big AI Surprise - The Times of India",
+    "source": "The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeFF1YUlFeXlPbWU4dk1OVFZYZzc2UXpWZ1loa0gzeGcxVTB5NzhJU0JybWx3TXQ2TUNJMG9iLXh2NmNIRlE3cmxiZjN0em5ueUtacC1WS19KWG41UGZ1Vm1VUGkxSmdHbzdCUWpOZVdsZ2N6ZmgtNkFadWpmWmhoRTB0SWZqYnJuUGdjZmZZS0tUa1VUMklPb0lDOW5pQ29HOTRMOVE4MTlibTJEc3M0SERxQUhmNWJWQlVjZFpXNjhCUC16c2p2ajMtSzV1V1ppal9MZmI2RzE1dXlnX0YzeVpQMDFSY3JJVUJKOTdKZWljb0V3MjJjeW1vRzQ4a25Vd3Rn0gGIAkFVX3lxTE1yc1hkcEFTMExoQkJIeWs3ZVNDVTZRMTdfb05fejljOUpDeURIeUVKbWNOQVpfT25vZEpadzZzNGItQVVRNS1aMGlIbHAyMW16bHRNS1VUa21PYXYtSGJINWVaVHU5VE54RGRPYko1MTRPcU5uYjVtc3RMWjdMbHppYW5xc0FBVUJFenNxMmZobVNMcFJMbkpnT21CZTY4Q2NlLWVyNUUwMUVHbExyaDNjTmlUVGM4c3dkdGM3NkZGRjlyVk41aExpTmhjbVQ1MV9FOG9nT2tMSnNoWTY0bFY0bTJIMVg5YXhCWXVhV3dKa0xhM2Uxd2hSc3NsWV9LSkxfNGM0eE5hQw?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
     "targets": [
-     "GB"
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en AirLink OS de Semtech",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-airlink-os-de-semtech",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Phoenix Contact",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-phoenix-11",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en DCMTK de OFFIS",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-dcmtk-de-offis",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Innovar Healthcare",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-innovar-healthcare",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en u-link VPN-Client de Weidmueller",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-u-link-vpn-client-de-weidmueller",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Desbordamiento de búfer en AL1590 de ifm",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-al1590-de-ifm",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Credenciales embebidas en los medidores SevenExcellence de METTLER TOLEDO",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/credenciales-embebidas-en-los-medidores-sevenexcellence-de-mettler-toledo",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Blade AI Leaked Video Outlines Taiwan Invasion Plan - Daily Beirut",
+    "source": "Daily Beirut",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT1JNU0ZaYTl2eGFkS3JBQUg2ZFJ0SGFzd0t5VGU2Ym1ZZGlYanlWT05UbkhTc3p0bjdEYjM3VDNZTFpWX3oxcGhTaFp1dzhXMzNQMS15MVZteW5mbG5rZEwtZjl1M0lZcWliZmZsSXUwLVA5TFdpREhObFFFa3pmT08zNndyYnZrclpkdl85VWVLdw?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Weird ‘black hole’ installed above Los Angeles KFC has everyone saying the same thing - New York Post",
+    "source": "New York Post",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMXBhQS1qc1JlUF9NQm1yYkpzMHA3Z1VVR05kb19rTi1OWkhvazN1dUNHdjJoN1BVQURTSU45TkZoMXJLUmlRUmlUWVRhTDFuMjdoLTRSYnZJRkpTZTNmSm5BYk5MbFJkV1l5bnFwTW5CUUt6dkd1VkhsTV9veGRYcjMyTEJJZl9fVnNxRGdaUElJd25UeUNhNTNoMA?oc=5",
+    "level": "yellow",
+    "why": "State hacking group linked to infrastructure in this country",
+    "targets": [
+     "US"
     ]
    },
    {
@@ -144,32 +246,6 @@
     ]
    },
    {
-    "text": "Taiwan local elections, Chinese engineers defy Hormuz blockade: 5 weekend reads - South China Morning Post",
-    "source": "South China Morning Post",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYlJBUndoLXFGdXV1dFJxbjlnYk5Ga19XeFdlV0JNVnI1Z3Jldmo0NW5NaW9nckQ2ckZBWW5DOGtvUTdWbmlvX1hPcXFZbTNMNUNWUHhYU0RXQUo0VklPVl85UlFWRm92VmI2R3FpRVRFc2Z3ckJIa1J1TlVPWHhrbzU3cElGcXdoVm13ZktBam9IT3FLM3RTeVM0TW5lV0hmNnVxa2FyMThKRVgwMXlMeEU1Y3EzZlB1d25sWWozVzgyMm5vaTdSU2duWm5SbThmVHfSAdIBQVVfeXFMUEs2YmNTYlpuQ0c4Tjh4NmdxUFoxZ2NPZk5Sd0NkWXRqSk5naG5kNDVaUVFrYW52ZGpNUFJ6bHhrQkxKeldsSERpYjlNenIzWlJrd2ZfdEt6X2dnaHpwT0I5X1pzWHpZWHY3VmJ4N29UNU9BV0xSd3dnWXFqQjRLRnl6Ym5sU3dLUEN4WFFRMDVZdFhnUXNsTGRGQml1dDRXMW5XRGUwQk5HdVRhbTlqOVV3WEJUbmhHQjk1UEVwa3FvSnFUXzNYMGszZWFNTVg0aUtB?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
-    ]
-   },
-   {
-    "text": "Desbordamiento de búfer en controladores AK-SM 8xxA de Danfoss",
-    "source": "INCIBE-CERT avisos SCI",
-    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-controladores-ak-sm-8xxa-de-danfoss",
-    "level": "yellow",
-    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-    "targets": [
-     "ES"
-    ]
-   },
-   {
     "text": "[Control systems] Hitachi security advisory (AV26-1208)",
     "source": "Canadian Centre for Cyber Security",
     "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1208",
@@ -177,36 +253,6 @@
     "why": "Canadian Centre for Cyber Security: critical infrastructure advisory",
     "targets": [
      "CA"
-    ]
-   },
-   {
-    "text": "Desbordamiento de memoria en productos de Schneider Electric",
-    "source": "INCIBE-CERT avisos SCI",
-    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-memoria-en-productos-de-schneider-electric",
-    "level": "yellow",
-    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-    "targets": [
-     "ES"
-    ]
-   },
-   {
-    "text": "Uso de memoria liberada en ctrlX OS de Bosch",
-    "source": "INCIBE-CERT avisos SCI",
-    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-memoria-liberada-en-ctrlx-os-de-bosch",
-    "level": "yellow",
-    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-    "targets": [
-     "ES"
-    ]
-   },
-   {
-    "text": "Vulnérabilité dans les produits Schneider Electric (25 novembre 2026)",
-    "source": "CERT-FR SCADA",
-    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1618/",
-    "level": "yellow",
-    "why": "CERT-FR SCADA: critical infrastructure advisory",
-    "targets": [
-     "FR"
     ]
    }
   ],
@@ -216,11 +262,12 @@
    "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
    "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
   },
-  "checkedAt": "2026-12-01T21:57+00:00",
-  "sourcesChecked": 866,
+  "checkedAt": "2026-12-02T10:41+00:00",
+  "sourcesChecked": 855,
   "sourceErrors": [
    "ASD's ACSC alerts: TimeoutError",
-   "ASD's ACSC advisories: TimeoutError"
+   "ASD's ACSC advisories: TimeoutError",
+   "INCIBE-CERT avisos: TimeoutError"
   ]
  },
  {
