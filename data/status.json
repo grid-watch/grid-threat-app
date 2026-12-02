@@ -1,11 +1,10 @@
 {
- "id": "2026-12-02",
- "date": "2026-12-02",
+ "id": "2026-12-03",
+ "date": "2026-12-03",
  "auto": true,
- "level": "green",
+ "level": "yellow",
  "countries": {
   "US": "yellow",
-  "CA": "yellow",
   "ES": "yellow",
   "AU": "yellow",
   "JP": "yellow",
@@ -13,13 +12,43 @@
   "PH": "yellow",
   "KR": "yellow",
   "NZ": "yellow",
-  "FR": "yellow",
-  "BE": "yellow"
+  "UA": "orange",
+  "FR": "yellow"
  },
  "regions": {},
  "eu": "green",
  "headline": "Reported cyber disruption of the power grid",
  "items": [
+  {
+   "text": "Pro-Russian hackers deface DTEK Kyiv grid's outage website during blackouts - MLQ.ai",
+   "source": "MLQ.ai",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLTVHc1BiUGMtelAyd1A0V2UzUXpPN1NuME90SngtOUh6LWhIM3V4dFJQVWVwNlFTY3RIWXctWFhfS0tyNWZpQndsM3A4RndsQ21ydGRQYnN2RTRpcWpJY1hSaFE3NDNDTmYwUDZmd2FHMklNRXlpYXBxbmsxSV9qX0k3WUJFQ2F1Q0ZlQTg4Ujdnc2cwcms2aGh4dw?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "UA"
+   ]
+  },
+  {
+   "text": "Russian hackers target Kyiv electric utility website amid widespread power outages - The Record from Recorded Future News",
+   "source": "The Record from Recorded Future News",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Qa01TZGVlN3BXdW0xSGUxQjBPS2xRejVISllhelZQaW00bUtqb0pvTzJIZjJkTHN1YVdsYWNUZjVsdC1BbGQ0ZTgtTEJ4Ni1ZY0ZaZHlHbGJETDFYRmJtelNpM0ctQUNMTTdn?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "UA"
+   ]
+  },
+  {
+   "text": "Kyiv electricity operator's website hacked amid widespread power outage - The Kyiv Independent",
+   "source": "The Kyiv Independent",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU0drNnNDZF9uaDdpQVFTMFI1Y3NqNk9kR3Z6Ylpma3VUMEJhd3Jxb2hucEh6WWE3MXc4dXNvamgyNlYtV21TbUF6OHZ2WTR2b0JfS21maVdKM25lZVNmZ2kzSTdDR1M2VDl3QUUxeVVTVWtLYnlqYXhKMG9taGVyeUcxZzBrQ1ZPejdZRmE4YnZrNlhSZmRFUHhuQXJKRFl2?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "UA"
+   ]
+  },
   {
    "text": "Une panne mais pas de cyberattaque contre le CHdN - Lequotidien",
    "source": "Lequotidien",
@@ -31,23 +60,13 @@
    ]
   },
   {
-   "text": "Les ministres britanniques accusent des pirates informatiques assistés par l’IA d’être à l’origine de la panne du système de prestations du DWP - news.lavx.hu",
-   "source": "news.lavx.hu",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNeUtfRV8wS2dLWFVPWk9OZW1JN04xMzNMVy11YmFrbHZUcnBuRkNhcjhZN1d2OEdFU0VkT3haZ3QzMzJkLURTNnVRU3I0Wi1mblBydWpCZERpZFBJZ1A2SnVyMjc3aU53bGpMZGtVYkxZaHhnTkwzeTRkNzQxbzNNOGgzR0U0S3hleDh6MHhVNFZuRUJPWFVkSXhSd2UxV2o2NUZXYnZIa0VPUm5PN2VETzktTTNDYWVzcGQxOXhkNkJqX1ZuNWRpMXFrc0RwOUc2dENFU1V4MU5wZG1hbjBHd3Z1X2tJR3NfaEJONkNMUjNrUlJVQWpqcy1QOTNXSGJLRTBNd2pn?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
+   "text": "Defense Critical Infrastructure Community Coordination Guide",
+   "source": "CISA advisories",
+   "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+   "level": "yellow",
+   "why": "CISA advisories: critical infrastructure advisory",
    "targets": [
-    "BE"
-   ]
-  },
-  {
-   "text": "Canadian Government Hit by Suspected AI Cyberattack, Warns Public Websites and Services May Go Offline - OFFGRID Survival",
-   "source": "OFFGRID Survival",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fUnpFLTk2SDNGZHpQMzFkMC1iWW9INkxEa1dGcC1hbUxjRDJVbVB4YjlqcmNMd3pxRUp5UHV5UjRBTWloM2NLV19OZ0tQeG1EX3l5cWg1dFhhQQ?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "CA"
+    "US"
    ]
   },
   {
@@ -137,48 +156,6 @@
    ]
   },
   {
-   "text": "Blade AI Leaked Video Outlines Taiwan Invasion Plan - Daily Beirut",
-   "source": "Daily Beirut",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT1JNU0ZaYTl2eGFkS3JBQUg2ZFJ0SGFzd0t5VGU2Ym1ZZGlYanlWT05UbkhTc3p0bjdEYjM3VDNZTFpWX3oxcGhTaFp1dzhXMzNQMS15MVZteW5mbG5rZEwtZjl1M0lZcWliZmZsSXUwLVA5TFdpREhObFFFa3pmT08zNndyYnZrclpkdl85VWVLdw?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
-   "text": "Weird ‘black hole’ installed above Los Angeles KFC has everyone saying the same thing - New York Post",
-   "source": "New York Post",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMXBhQS1qc1JlUF9NQm1yYkpzMHA3Z1VVR05kb19rTi1OWkhvazN1dUNHdjJoN1BVQURTSU45TkZoMXJLUmlRUmlUWVRhTDFuMjdoLTRSYnZJRkpTZTNmSm5BYk5MbFJkV1l5bnFwTW5CUUt6dkd1VkhsTV9veGRYcjMyTEJJZl9fVnNxRGdaUElJd25UeUNhNTNoMA?oc=5",
-   "level": "yellow",
-   "why": "State hacking group linked to infrastructure in this country",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Chinese AI company simulates 48-hour attack on Taiwan, maps military targets and blockade plan - Moneycontrol.com",
-   "source": "Moneycontrol.com",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeG9NSll0NmFZRVRMYkJid3NDTV9EZ1ZFU2pwTTJSaS1wQ0FLQjllZC1sWjhOVS1MdjNra2phaldORXc4TDZxUGQzWFFKdkhzcnVBSG9oa1g1RWxMUExaYVBMNFV5Qkc2cHVzdFFQMllfN3ktZjhucDI4WVVjV1k1T1JnWWNvdXZ4cWhfVWo0WE5qYl8yclA1Uk15bzlGMXBNM1ktNWdOQ2hDUE55QlpqLUlrQzM2QjBqbUQxWlVsU3JlVkI3QjgwQUJvSWpGTmtYVXBQaEc2ZXFNRktTVk5MNjF4ckvSAeoBQVVfeXFMT3VCaXA5Mkc4X2g4MjF2M0Y3MndjRkt2cTc3ZmpmNFRxQWxkclkyd3ZRNDlvbGVIYWxoOHAxZEI1QVh6VDV5UnNpWC00LURlLXExb3RPZlZLbS0yRlNFOUdpbzZDV1M4LXFFM0VrMVlZNnNkM2xDa2NYdDYzZ0l0aVdXNktNTDdWdU4tbUdHNHdPNHNxNzNRREFkRUNhZ291cFg0R3d0TG1OWkVIZlF1WWppOE9jOEZJV1F4eTNQOFpSVnEzRkJkekFVWWZHbVJOODd1dXotMWMycU15Q0gzdE5SMk9qcHczV2d3?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
    "text": "Nextgen Healthcare Mirth Connect",
    "source": "CISA advisories",
    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
@@ -199,19 +176,9 @@
    ]
   },
   {
-   "text": "Múltiples vulnerabilidades en productos de CODESYS",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-codesys-5",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "Chinese Military Links 8 Civilian Ships Into 800-Metre Floating Bridge In Taiwan Landing Drill - Marine Insight",
-   "source": "Marine Insight",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qOXpkT2hHTlotal9GcXpkLUlZNFc1dzNNRkhTc2duak0xSU05TWM4SGtHSF9XaVg4SDVSOFhscXk4c1RDYkN2M2Z2MTA3MHBzWHV1dE9FcTg2TFF6dzdQb2VlR1c1aFVWLW1SY3VzRXRicnc?oc=5",
+   "text": "\"10 Trillion Dollars in Global GDP Could Vanish in the Event of a Chinese Invasion of Taiwan\" Russia-Ukraine War Demonstrates Wartime Economic Shock, Taiwan Strait at Risk of Similar Turmoil - economy.ac",
+   "source": "economy.ac",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBydHliT0JVODBfWS1sY2dMcEtsanhZZjBkTThXOU13bXFIejFQOVdKXzQ0bUtOMHFPUFJzdlNLbktWa2tlZzdGYzc4WVVwQjI5Rlh1YUdUMlhVdw?oc=5",
    "level": "yellow",
    "why": "Taiwan Strait escalation or major exercise",
    "targets": [
@@ -222,6 +189,16 @@
     "PH",
     "KR",
     "NZ"
+   ]
+  },
+  {
+   "text": "Múltiples vulnerabilidades en productos de CODESYS",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-codesys-5",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
    ]
   },
   {
@@ -243,16 +220,6 @@
    "targets": [
     "ES"
    ]
-  },
-  {
-   "text": "[Control systems] Hitachi security advisory (AV26-1208)",
-   "source": "Canadian Centre for Cyber Security",
-   "url": "https://cyber.gc.ca/en/alerts-advisories/control-systems-hitachi-security-advisory-av26-1208",
-   "level": "yellow",
-   "why": "Canadian Centre for Cyber Security: critical infrastructure advisory",
-   "targets": [
-    "CA"
-   ]
   }
  ],
  "actions": {
@@ -261,11 +228,11 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-02T10:41+00:00",
- "sourcesChecked": 855,
+ "checkedAt": "2026-12-02T21:58+00:00",
+ "sourcesChecked": 874,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError",
-  "INCIBE-CERT avisos: TimeoutError"
+  "News AT: HTTPError"
  ]
 }

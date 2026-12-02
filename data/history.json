@@ -1,5 +1,243 @@
 [
  {
+  "id": "2026-12-03",
+  "date": "2026-12-03",
+  "auto": true,
+  "level": "yellow",
+  "countries": {
+   "US": "yellow",
+   "ES": "yellow",
+   "AU": "yellow",
+   "JP": "yellow",
+   "TW": "yellow",
+   "PH": "yellow",
+   "KR": "yellow",
+   "NZ": "yellow",
+   "UA": "orange",
+   "FR": "yellow"
+  },
+  "regions": {},
+  "eu": "green",
+  "headline": "Reported cyber disruption of the power grid",
+  "items": [
+   {
+    "text": "Pro-Russian hackers deface DTEK Kyiv grid's outage website during blackouts - MLQ.ai",
+    "source": "MLQ.ai",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLTVHc1BiUGMtelAyd1A0V2UzUXpPN1NuME90SngtOUh6LWhIM3V4dFJQVWVwNlFTY3RIWXctWFhfS0tyNWZpQndsM3A4RndsQ21ydGRQYnN2RTRpcWpJY1hSaFE3NDNDTmYwUDZmd2FHMklNRXlpYXBxbmsxSV9qX0k3WUJFQ2F1Q0ZlQTg4Ujdnc2cwcms2aGh4dw?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "UA"
+    ]
+   },
+   {
+    "text": "Russian hackers target Kyiv electric utility website amid widespread power outages - The Record from Recorded Future News",
+    "source": "The Record from Recorded Future News",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Qa01TZGVlN3BXdW0xSGUxQjBPS2xRejVISllhelZQaW00bUtqb0pvTzJIZjJkTHN1YVdsYWNUZjVsdC1BbGQ0ZTgtTEJ4Ni1ZY0ZaZHlHbGJETDFYRmJtelNpM0ctQUNMTTdn?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "UA"
+    ]
+   },
+   {
+    "text": "Kyiv electricity operator's website hacked amid widespread power outage - The Kyiv Independent",
+    "source": "The Kyiv Independent",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU0drNnNDZF9uaDdpQVFTMFI1Y3NqNk9kR3Z6Ylpma3VUMEJhd3Jxb2hucEh6WWE3MXc4dXNvamgyNlYtV21TbUF6OHZ2WTR2b0JfS21maVdKM25lZVNmZ2kzSTdDR1M2VDl3QUUxeVVTVWtLYnlqYXhKMG9taGVyeUcxZzBrQ1ZPejdZRmE4YnZrNlhSZmRFUHhuQXJKRFl2?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "UA"
+    ]
+   },
+   {
+    "text": "Une panne mais pas de cyberattaque contre le CHdN - Lequotidien",
+    "source": "Lequotidien",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd0JBbndmbmVTeVZtYXBsZ3piRmRyUFEwai1iVm5IaFBJNU5JV19VZU1KTC1hdVdsZENDaFo3aEZCdU9zT1g3VmtVZjZ2ckhLWk1kaWVIRThRN0JQQ0xLd21KNExmWldZd3ZDa1ZuWXlPU2lYN1Q5amQ5MXRnaXVZaEFsUzVCUWdGa1JoQmx5bUdaTkZ4YkU3TlUyZw?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "FR"
+    ]
+   },
+   {
+    "text": "Defense Critical Infrastructure Community Coordination Guide",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "'48 Hours To Crush Taiwan': China Unveils Mega Invasion Plan With 4 Key Targets | Big AI Surprise - The Times of India",
+    "source": "The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeFF1YUlFeXlPbWU4dk1OVFZYZzc2UXpWZ1loa0gzeGcxVTB5NzhJU0JybWx3TXQ2TUNJMG9iLXh2NmNIRlE3cmxiZjN0em5ueUtacC1WS19KWG41UGZ1Vm1VUGkxSmdHbzdCUWpOZVdsZ2N6ZmgtNkFadWpmWmhoRTB0SWZqYnJuUGdjZmZZS0tUa1VUMklPb0lDOW5pQ29HOTRMOVE4MTlibTJEc3M0SERxQUhmNWJWQlVjZFpXNjhCUC16c2p2ajMtSzV1V1ppal9MZmI2RzE1dXlnX0YzeVpQMDFSY3JJVUJKOTdKZWljb0V3MjJjeW1vRzQ4a25Vd3Rn0gGIAkFVX3lxTE1yc1hkcEFTMExoQkJIeWs3ZVNDVTZRMTdfb05fejljOUpDeURIeUVKbWNOQVpfT25vZEpadzZzNGItQVVRNS1aMGlIbHAyMW16bHRNS1VUa21PYXYtSGJINWVaVHU5VE54RGRPYko1MTRPcU5uYjVtc3RMWjdMbHppYW5xc0FBVUJFenNxMmZobVNMcFJMbkpnT21CZTY4Q2NlLWVyNUUwMUVHbExyaDNjTmlUVGM4c3dkdGM3NkZGRjlyVk41aExpTmhjbVQ1MV9FOG9nT2tMSnNoWTY0bFY0bTJIMVg5YXhCWXVhV3dKa0xhM2Uxd2hSc3NsWV9LSkxfNGM0eE5hQw?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en AirLink OS de Semtech",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-airlink-os-de-semtech",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Phoenix Contact",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-phoenix-11",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en DCMTK de OFFIS",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-dcmtk-de-offis",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Innovar Healthcare",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-innovar-healthcare",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en u-link VPN-Client de Weidmueller",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-u-link-vpn-client-de-weidmueller",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Desbordamiento de búfer en AL1590 de ifm",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-al1590-de-ifm",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Credenciales embebidas en los medidores SevenExcellence de METTLER TOLEDO",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/credenciales-embebidas-en-los-medidores-sevenexcellence-de-mettler-toledo",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Nextgen Healthcare Mirth Connect",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "OFFIS DCMTK (DICOM Toolkit)",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "\"10 Trillion Dollars in Global GDP Could Vanish in the Event of a Chinese Invasion of Taiwan\" Russia-Ukraine War Demonstrates Wartime Economic Shock, Taiwan Strait at Risk of Similar Turmoil - economy.ac",
+    "source": "economy.ac",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBydHliT0JVODBfWS1sY2dMcEtsanhZZjBkTThXOU13bXFIejFQOVdKXzQ0bUtOMHFPUFJzdlNLbktWa2tlZzdGYzc4WVVwQjI5Rlh1YUdUMlhVdw?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de CODESYS",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-codesys-5",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Verificación incorrecta de la firma criptográfica en Mendix OIDC Provider de Siemens",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/verificacion-incorrecta-de-la-firma-criptografica-en-mendix-oidc-provider-de",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de la familia MATRIX de Bosch",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-la-familia-matrix-de-bosch",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   }
+  ],
+  "actions": {
+   "green": "No material change. Keep supplies rotated.",
+   "yellow": "Strategic warning sign. Top up and rotate water, food and batteries.",
+   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
+   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
+  },
+  "checkedAt": "2026-12-02T21:58+00:00",
+  "sourcesChecked": 874,
+  "sourceErrors": [
+   "ASD's ACSC alerts: TimeoutError",
+   "ASD's ACSC advisories: TimeoutError",
+   "News AT: HTTPError"
+  ]
+ },
+ {
   "id": "2026-12-02",
   "date": "2026-12-02",
   "auto": true,
