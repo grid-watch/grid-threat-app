@@ -14,12 +14,23 @@
    "KR": "yellow",
    "NZ": "yellow",
    "UA": "orange",
-   "FR": "yellow"
+   "FR": "yellow",
+   "IT": "yellow"
   },
   "regions": {},
   "eu": "green",
   "headline": "Reported cyber disruption of the power grid",
   "items": [
+   {
+    "text": "Commissione europea, blackout al sistema informatico: si verifica se sia un guasto o un attacco hacker - Euronews.com",
+    "source": "Euronews.com",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbURSUkN5VWJDby1zX0lmZW1Kanc2WlhhT3Y5M29wa3BvblRNWU5hd09xel9jWEdWNHl4VjJMNUM5UW9sOGsweXlNQ1hEMF9qUldJOExOS2g5WmNwbTRRTHZabU1zR1Z6RjdzZWZ5SE1UcVE2ZzFBd2tfZzVIbFZwT01JQ04zVmliQXJ6eW9kR3U3c2pvckpxQXl1UGtkamk4UlJ5S19CYnNxdlBtTWVjZDhvVy10dC1DZFBYQkNuVkE1Wm8?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "IT"
+    ]
+   },
    {
     "text": "Pro-Russian hackers deface DTEK Kyiv grid's outage website during blackouts - MLQ.ai",
     "source": "MLQ.ai",
@@ -157,6 +168,22 @@
     ]
    },
    {
+    "text": "Chinese AI company simulates 48-hour attack on Taiwan, maps military targets and blockade plan - Moneycontrol.com",
+    "source": "Moneycontrol.com",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeG9NSll0NmFZRVRMYkJid3NDTV9EZ1ZFU2pwTTJSaS1wQ0FLQjllZC1sWjhOVS1MdjNra2phaldORXc4TDZxUGQzWFFKdkhzcnVBSG9oa1g1RWxMUExaYVBMNFV5Qkc2cHVzdFFQMllfN3ktZjhucDI4WVVjV1k1T1JnWWNvdXZ4cWhfVWo0WE5qYl8yclA1Uk15bzlGMXBNM1ktNWdOQ2hDUE55QlpqLUlrQzM2QjBqbUQxWlVsU3JlVkI3QjgwQUJvSWpGTmtYVXBQaEc2ZXFNRktTVk5MNjF4ckvSAeoBQVVfeXFMT3VCaXA5Mkc4X2g4MjF2M0Y3MndjRkt2cTc3ZmpmNFRxQWxkclkyd3ZRNDlvbGVIYWxoOHAxZEI1QVh6VDV5UnNpWC00LURlLXExb3RPZlZLbS0yRlNFOUdpbzZDV1M4LXFFM0VrMVlZNnNkM2xDa2NYdDYzZ0l0aVdXNktNTDdWdU4tbUdHNHdPNHNxNzNRREFkRUNhZ291cFg0R3d0TG1OWkVIZlF1WWppOE9jOEZJV1F4eTNQOFpSVnEzRkJkekFVWWZHbVJOODd1dXotMWMycU15Q0gzdE5SMk9qcHczV2d3?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
     "text": "Nextgen Healthcare Mirth Connect",
     "source": "CISA advisories",
     "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
@@ -174,22 +201,6 @@
     "why": "CISA advisories: critical infrastructure advisory",
     "targets": [
      "US"
-    ]
-   },
-   {
-    "text": "\"10 Trillion Dollars in Global GDP Could Vanish in the Event of a Chinese Invasion of Taiwan\" Russia-Ukraine War Demonstrates Wartime Economic Shock, Taiwan Strait at Risk of Similar Turmoil - economy.ac",
-    "source": "economy.ac",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBydHliT0JVODBfWS1sY2dMcEtsanhZZjBkTThXOU13bXFIejFQOVdKXzQ0bUtOMHFPUFJzdlNLbktWa2tlZzdGYzc4WVVwQjI5Rlh1YUdUMlhVdw?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
     ]
    },
    {
@@ -229,12 +240,14 @@
    "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
    "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
   },
-  "checkedAt": "2026-12-02T21:58+00:00",
-  "sourcesChecked": 874,
+  "checkedAt": "2026-12-03T10:49+00:00",
+  "sourcesChecked": 875,
   "sourceErrors": [
    "ASD's ACSC alerts: TimeoutError",
    "ASD's ACSC advisories: TimeoutError",
-   "News AT: HTTPError"
+   "News NZ: HTTPError",
+   "News SE: HTTPError",
+   "News NO: HTTPError"
   ]
  },
  {
