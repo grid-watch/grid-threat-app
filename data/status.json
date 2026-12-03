@@ -1,6 +1,6 @@
 {
- "id": "2026-12-03",
- "date": "2026-12-03",
+ "id": "2026-12-04",
+ "date": "2026-12-04",
  "auto": true,
  "level": "yellow",
  "countries": {
@@ -13,7 +13,6 @@
   "KR": "yellow",
   "NZ": "yellow",
   "UA": "orange",
-  "FR": "yellow",
   "IT": "yellow"
  },
  "regions": {},
@@ -61,13 +60,43 @@
    ]
   },
   {
-   "text": "Une panne mais pas de cyberattaque contre le CHdN - Lequotidien",
-   "source": "Lequotidien",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd0JBbndmbmVTeVZtYXBsZ3piRmRyUFEwai1iVm5IaFBJNU5JV19VZU1KTC1hdVdsZENDaFo3aEZCdU9zT1g3VmtVZjZ2ckhLWk1kaWVIRThRN0JQQ0xLd21KNExmWldZd3ZDa1ZuWXlPU2lYN1Q5amQ5MXRnaXVZaEFsUzVCUWdGa1JoQmx5bUdaTkZ4YkU3TlUyZw?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
+   "text": "AI’s looming impact on grid cybersecurity - Latitude Media",
+   "source": "Latitude Media",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmFYYkxVTEg4a2ZfYmkxd0FWSEJ3MjVaTExFQ2lPT0N0d2wtcjdLUGRIaVF6dXlCWjEtQ20yVXZrSUlDWnVnaW42dk9PR3JvNncyUUpQc2FkTnhaMmc1QmtaLUI4WldKaGtpQzBWcHVIbm5lcUtRYnFlTE1DOHZRMFJQQS1NMDcydUxOeHlR?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
    "targets": [
-    "FR"
+    "US"
+   ]
+  },
+  {
+   "text": "Múltiples vulnerabilidades en productos de Helmholz",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-helmholz-4",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: alert on critical infrastructure",
+   "targets": [
+    "ES"
+   ]
+  },
+  {
+   "text": "Múltiples vulnerabilidades en productos de MB connect line",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-mb-connect-line-5",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
+   ]
+  },
+  {
+   "text": "Múltiples vulnerabilidades en productos de ABB",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-abb-10",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
    ]
   },
   {
@@ -167,22 +196,6 @@
    ]
   },
   {
-   "text": "Chinese AI company simulates 48-hour attack on Taiwan, maps military targets and blockade plan - Moneycontrol.com",
-   "source": "Moneycontrol.com",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeG9NSll0NmFZRVRMYkJid3NDTV9EZ1ZFU2pwTTJSaS1wQ0FLQjllZC1sWjhOVS1MdjNra2phaldORXc4TDZxUGQzWFFKdkhzcnVBSG9oa1g1RWxMUExaYVBMNFV5Qkc2cHVzdFFQMllfN3ktZjhucDI4WVVjV1k1T1JnWWNvdXZ4cWhfVWo0WE5qYl8yclA1Uk15bzlGMXBNM1ktNWdOQ2hDUE55QlpqLUlrQzM2QjBqbUQxWlVsU3JlVkI3QjgwQUJvSWpGTmtYVXBQaEc2ZXFNRktTVk5MNjF4ckvSAeoBQVVfeXFMT3VCaXA5Mkc4X2g4MjF2M0Y3MndjRkt2cTc3ZmpmNFRxQWxkclkyd3ZRNDlvbGVIYWxoOHAxZEI1QVh6VDV5UnNpWC00LURlLXExb3RPZlZLbS0yRlNFOUdpbzZDV1M4LXFFM0VrMVlZNnNkM2xDa2NYdDYzZ0l0aVdXNktNTDdWdU4tbUdHNHdPNHNxNzNRREFkRUNhZ291cFg0R3d0TG1OWkVIZlF1WWppOE9jOEZJV1F4eTNQOFpSVnEzRkJkekFVWWZHbVJOODd1dXotMWMycU15Q0gzdE5SMk9qcHczV2d3?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
    "text": "Nextgen Healthcare Mirth Connect",
    "source": "CISA advisories",
    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
@@ -201,36 +214,6 @@
    "targets": [
     "US"
    ]
-  },
-  {
-   "text": "Múltiples vulnerabilidades en productos de CODESYS",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-codesys-5",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "Verificación incorrecta de la firma criptográfica en Mendix OIDC Provider de Siemens",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/verificacion-incorrecta-de-la-firma-criptografica-en-mendix-oidc-provider-de",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "Múltiples vulnerabilidades en productos de la familia MATRIX de Bosch",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-la-familia-matrix-de-bosch",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
   }
  ],
  "actions": {
@@ -239,13 +222,10 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-03T10:49+00:00",
- "sourcesChecked": 875,
+ "checkedAt": "2026-12-03T21:56+00:00",
+ "sourcesChecked": 883,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
-  "ASD's ACSC advisories: TimeoutError",
-  "News NZ: HTTPError",
-  "News SE: HTTPError",
-  "News NO: HTTPError"
+  "ASD's ACSC advisories: TimeoutError"
  ]
 }
