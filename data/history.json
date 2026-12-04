@@ -13,6 +13,7 @@
    "PH": "yellow",
    "KR": "yellow",
    "NZ": "yellow",
+   "CA": "yellow",
    "UA": "orange",
    "IT": "yellow"
   },
@@ -58,6 +59,32 @@
     "why": "Reported cyber disruption of the power grid",
     "targets": [
      "UA"
+    ]
+   },
+   {
+    "text": "Taiwan develops ‘Hellscape’ drone strategy to deter Chinese invasion - Taiwan News",
+    "source": "Taiwan News",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tSm16aWcwOGtMeERIRjR6UzAwSE9sRGJ0LVZDS2xIaVpPRDdFR0VkMHBYaGlNYTAyT3M5TVhwWVpWNkI1RS1yRnN2TDA5WTBNdWV3UHUzLVQ?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "ELECTRUM GLOBAL HOLDINGS L.P. ENTERS INTO VOTING SUPPORT AGREEMENT FOR SANTACRUZ SILVER MINING LTD.'S PROPOSED ACQUISITION OF SOUTHERN SILVER EXPLORATION CORP. - Yahoo! Finance Canada",
+    "source": "Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUHRlOGxIeTJSUG4zRVFEak1GbXUycFFGQnhPWEU4SlhCVXpTVWRJVzFiWnJIS20ta2VqZlpUVlhvbzBNd0tOSDVMeW5IYkh1WEdYb0lwVGxHV2dYQlkwVkpwWWoydWxHSjdINGxIQnhQRklJNWRaODQ5cXBSZGFoX3Ntbw?oc=5",
+    "level": "yellow",
+    "why": "State hacking group linked to infrastructure in this country",
+    "targets": [
+     "CA"
     ]
    },
    {
@@ -223,8 +250,8 @@
    "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
    "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
   },
-  "checkedAt": "2026-12-03T21:56+00:00",
-  "sourcesChecked": 883,
+  "checkedAt": "2026-12-04T09:20+00:00",
+  "sourcesChecked": 877,
   "sourceErrors": [
    "ASD's ACSC alerts: TimeoutError",
    "ASD's ACSC advisories: TimeoutError"
