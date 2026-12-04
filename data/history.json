@@ -1,5 +1,155 @@
 [
  {
+  "id": "2026-12-05",
+  "date": "2026-12-05",
+  "auto": true,
+  "level": "green",
+  "countries": {
+   "US": "yellow",
+   "FR": "yellow",
+   "AU": "yellow",
+   "JP": "yellow",
+   "TW": "yellow",
+   "PH": "yellow",
+   "KR": "yellow",
+   "NZ": "yellow",
+   "CA": "yellow",
+   "SG": "yellow",
+   "IT": "yellow"
+  },
+  "regions": {},
+  "eu": "green",
+  "headline": "Reported cyber disruption of the power grid",
+  "items": [
+   {
+    "text": "Commissione europea, blackout al sistema informatico: si verifica se sia un guasto o un attacco hacker - Euronews.com",
+    "source": "Euronews.com",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbURSUkN5VWJDby1zX0lmZW1Kanc2WlhhT3Y5M29wa3BvblRNWU5hd09xel9jWEdWNHl4VjJMNUM5UW9sOGsweXlNQ1hEMF9qUldJOExOS2g5WmNwbTRRTHZabU1zR1Z6RjdzZWZ5SE1UcVE2ZzFBd2tfZzVIbFZwT01JQ04zVmliQXJ6eW9kR3U3c2pvckpxQXl1UGtkamk4UlJ5S19CYnNxdlBtTWVjZDhvVy10dC1DZFBYQkNuVkE1Wm8?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "IT"
+    ]
+   },
+   {
+    "text": "Taiwan wants to punish speech that welcomes an invasion. The cost may be its own credibility. - Open Global Rights",
+    "source": "Open Global Rights",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVkNQclJyUE1Ecl9nZnpQLWRNS0ppUk9pY19zVUx1elVFYWZWcklESEg3LTFJSmoxdnlwai1VNWl5Q3VESWhrVnoxVmRQT3hEWGhCS0x6MWs1U0ROMHZNeDJ6OXRGcThQTVhNQ09Pd2twSW1CM2REaUlyVWNub2VXRTJFV0xXV3Nrcm5sYTZGaVVvQzctT0EtOG9lMk1YRXVUdFNubHRYbWUzNTVSVmR2azg4cy1nWEdtVkpJUnM5RTdCUVk?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Cyberattaque de Macompta.fr : la sécurité des réseaux électriques passe aussi par la comptabilité - Les Smartgrids",
+    "source": "Les Smartgrids",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WM2xtaVZnZURtSlNHTkV3VTJnOWg1QVY1MURrR3I3ejNNNy14RWFjSW9yRHhQWnpvekZNZnlsVTQyc3pHeU8zRWVBYmFzWFYwdnVLUUdhM1lUb0N1d3ZVaV9EWW1DOEJWZTFZYmdPZw?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "FR"
+    ]
+   },
+   {
+    "text": "Taiwan develops ‘Hellscape’ drone strategy to deter Chinese invasion - Taiwan News",
+    "source": "Taiwan News",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91cHlIcWlZeVZ0Rlh0eFpMb2FMa1NDQ2FqM3hpYmZXY0I2SjNWZndueDVUcFp0c0drTGtRM1Z1ck9Xd20tTVByWWV0NUlGTjlFeFc4Qg?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "ELECTRUM GLOBAL HOLDINGS L.P. ENTERS INTO VOTING SUPPORT AGREEMENT FOR SANTACRUZ SILVER MINING LTD.'S PROPOSED ACQUISITION OF SOUTHERN SILVER EXPLORATION CORP. - Yahoo! Finance Canada",
+    "source": "Yahoo! Finance Canada",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUHRlOGxIeTJSUG4zRVFEak1GbXUycFFGQnhPWEU4SlhCVXpTVWRJVzFiWnJIS20ta2VqZlpUVlhvbzBNd0tOSDVMeW5IYkh1WEdYb0lwVGxHV2dYQlkwVkpwWWoydWxHSjdINGxIQnhQRklJNWRaODQ5cXBSZGFoX3Ntbw?oc=5",
+    "level": "yellow",
+    "why": "State hacking group linked to infrastructure in this country",
+    "targets": [
+     "CA"
+    ]
+   },
+   {
+    "text": "AI’s looming impact on grid cybersecurity - Latitude Media",
+    "source": "Latitude Media",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmFYYkxVTEg4a2ZfYmkxd0FWSEJ3MjVaTExFQ2lPT0N0d2wtcjdLUGRIaVF6dXlCWjEtQ20yVXZrSUlDWnVnaW42dk9PR3JvNncyUUpQc2FkTnhaMmc1QmtaLUI4WldKaGtpQzBWcHVIbm5lcUtRYnFlTE1DOHZRMFJQQS1NMDcydUxOeHlR?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Shai-Hulud Lands In The World Of Bricks: All About The LEGO ‘Dune’ Sandworm Set - AugustMan Singapore",
+    "source": "AugustMan Singapore",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR1hJMHVodDE5dTJaNUpSTlpva3ZpUUlMeE5GR2lmajdWRTZpREJLVEdZeE8weUkxR0FzZ2pObEttSGM5ZGdJMVBXUFh5M2g2OEswVVJFY0M3dDVoX1VGUFdseEhNcU40SG9TODVBSW0xQk1PM2pYUGVUMjBMdGdZd053dUNSMldMUzcta19ObmVBdkZwWGh6ZHJESl94WWRvLVVqSzJRdnJMQVRFc2JUZDBn0gG3AUFVX3lxTE1xM1JpN29ISE1IbFVPNDBZVFB5NWhXY1BkaWNiOUdVeXllTHpXcTlpYU1mbzVzSG5SVmVkeVRtTklvMjg3TF8tRG1Vb192TTlXOER3bmdybkMzZWNiMERRZ09wMHVKUE9hZjFtWWxfc2djYzc1X1MyaXY1dnE1d2lyekcwSG1lSEVjNXg5VDNFWi1qUnU1V05ZdlJMM0t1VExMaEExenotS1RxQnhoZWpyOGtxNGR1UQ?oc=5",
+    "level": "yellow",
+    "why": "State hacking group linked to infrastructure in this country",
+    "targets": [
+     "SG"
+    ]
+   },
+   {
+    "text": "Defense Critical Infrastructure Community Coordination Guide",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Nextgen Healthcare Mirth Connect",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "OFFIS DCMTK (DICOM Toolkit)",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   }
+  ],
+  "actions": {
+   "green": "No material change. Keep supplies rotated.",
+   "yellow": "Strategic warning sign. Top up and rotate water, food and batteries.",
+   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
+   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
+  },
+  "checkedAt": "2026-12-04T20:54+00:00",
+  "sourcesChecked": 850,
+  "sourceErrors": [
+   "ASD's ACSC alerts: TimeoutError",
+   "ASD's ACSC advisories: TimeoutError",
+   "INCIBE-CERT avisos: TimeoutError",
+   "INCIBE-CERT avisos SCI: TimeoutError"
+  ]
+ },
+ {
   "id": "2026-12-04",
   "date": "2026-12-04",
   "auto": true,
