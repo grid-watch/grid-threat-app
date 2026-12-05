@@ -1,6 +1,6 @@
 {
- "id": "2026-12-05",
- "date": "2026-12-05",
+ "id": "2026-12-06",
+ "date": "2026-12-06",
  "auto": true,
  "level": "green",
  "countries": {
@@ -13,8 +13,7 @@
   "PH": "yellow",
   "KR": "yellow",
   "NZ": "yellow",
-  "CA": "yellow",
-  "IT": "yellow"
+  "CA": "yellow"
  },
  "regions": {},
  "eu": "green",
@@ -28,42 +27,6 @@
    "why": "Reported cyber disruption of the power grid",
    "targets": [
     "ES"
-   ]
-  },
-  {
-   "text": "Commissione europea, blackout al sistema informatico: si verifica se sia un guasto o un attacco hacker - Euronews",
-   "source": "Euronews",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbURSUkN5VWJDby1zX0lmZW1Kanc2WlhhT3Y5M29wa3BvblRNWU5hd09xel9jWEdWNHl4VjJMNUM5UW9sOGsweXlNQ1hEMF9qUldJOExOS2g5WmNwbTRRTHZabU1zR1Z6RjdzZWZ5SE1UcVE2ZzFBd2tfZzVIbFZwT01JQ04zVmliQXJ6eW9kR3U3c2pvckpxQXl1UGtkamk4UlJ5S19CYnNxdlBtTWVjZDhvVy10dC1DZFBYQkNuVkE1Wm8?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "IT"
-   ]
-  },
-  {
-   "text": "PhantomScan Malware Abuses Signed Canon Utility to Execute Malicious Code on Windows PCs - CyberSecurityNews",
-   "source": "CyberSecurityNews",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OSFhBRmV0S0VtVVlxTVVHam51TWEzRjBvNEx3OFJKUmdpV1V4am5OXzJ1dC1ENFlxSkgzWFEyQ2hGMUd1dXFjRUduMlNlSHBCOUExZHhLVWpnSEZWak5WQ3hJRWHSAWRBVV95cUxOTkhYQUZldEtFbVVZcU1VR2pudU1hM0YwbzRMdzhSSlJnaVdVeGpuTl8ydXQtRDRZcUpIM1hRMkNoRjFHdXVxY0VHbjJTZUhwQjlBMWR4S1VqZ0hGVmpOVkN4SUVh?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Taiwan wants to punish speech that welcomes an invasion. The cost may be its own credibility. - Open Global Rights",
-   "source": "Open Global Rights",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVkNQclJyUE1Ecl9nZnpQLWRNS0ppUk9pY19zVUx1elVFYWZWcklESEg3LTFJSmoxdnlwai1VNWl5Q3VESWhrVnoxVmRQT3hEWGhCS0x6MWs1U0ROMHZNeDJ6OXRGcThQTVhNQ09Pd2twSW1CM2REaUlyVWNub2VXRTJFV0xXV3Nrcm5sYTZGaVVvQzctT0EtOG9lMk1YRXVUdFNubHRYbWUzNTVSVmR2azg4cy1nWEdtVkpJUnM5RTdCUVk?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
    ]
   },
   {
@@ -110,16 +73,6 @@
    "why": "State hacking group linked to infrastructure in this country",
    "targets": [
     "CA"
-   ]
-  },
-  {
-   "text": "AI’s looming impact on grid cybersecurity - Latitude Media",
-   "source": "Latitude Media",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmFYYkxVTEg4a2ZfYmkxd0FWSEJ3MjVaTExFQ2lPT0N0d2wtcjdLUGRIaVF6dXlCWjEtQ20yVXZrSUlDWnVnaW42dk9PR3JvNncyUUpQc2FkTnhaMmc1QmtaLUI4WldKaGtpQzBWcHVIbm5lcUtRYnFlTE1DOHZRMFJQQS1NMDcydUxOeHlR?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "US"
    ]
   },
   {
@@ -249,11 +202,10 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-05T08:59+00:00",
- "sourcesChecked": 853,
+ "checkedAt": "2026-12-05T20:52+00:00",
+ "sourcesChecked": 852,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
-  "ASD's ACSC advisories: TimeoutError",
-  "CERT-EU: TimeoutError"
+  "ASD's ACSC advisories: TimeoutError"
  ]
 }
