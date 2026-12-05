@@ -6,6 +6,7 @@
   "level": "green",
   "countries": {
    "US": "yellow",
+   "ES": "yellow",
    "FR": "yellow",
    "AU": "yellow",
    "JP": "yellow",
@@ -14,7 +15,6 @@
    "KR": "yellow",
    "NZ": "yellow",
    "CA": "yellow",
-   "SG": "yellow",
    "IT": "yellow"
   },
   "regions": {},
@@ -22,13 +22,33 @@
   "headline": "Reported cyber disruption of the power grid",
   "items": [
    {
-    "text": "Commissione europea, blackout al sistema informatico: si verifica se sia un guasto o un attacco hacker - Euronews.com",
-    "source": "Euronews.com",
+    "text": "El apagón en la Comisión Europea: Bruselas oculta el alcance del ciberataque de octubre - MONCLOA.COM",
+    "source": "MONCLOA.COM",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOE9sR00wRFpkTUZxV2gzaHRJRHBtdXNsamJPeS1qNGxOWThndnpCdjJQY3luUGJNdXZPVGFRS3V6R19iemxDZDAtZ1hSY3pUU1Fhc0NsMHlTZ1g1VVByNlhsS2IyTE9iS1JsQnpsbDR6Y0kyUVJFYlpvWkU1NWh3UlZJYW4xQQ?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Commissione europea, blackout al sistema informatico: si verifica se sia un guasto o un attacco hacker - Euronews",
+    "source": "Euronews",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbURSUkN5VWJDby1zX0lmZW1Kanc2WlhhT3Y5M29wa3BvblRNWU5hd09xel9jWEdWNHl4VjJMNUM5UW9sOGsweXlNQ1hEMF9qUldJOExOS2g5WmNwbTRRTHZabU1zR1Z6RjdzZWZ5SE1UcVE2ZzFBd2tfZzVIbFZwT01JQ04zVmliQXJ6eW9kR3U3c2pvckpxQXl1UGtkamk4UlJ5S19CYnNxdlBtTWVjZDhvVy10dC1DZFBYQkNuVkE1Wm8?oc=5",
     "level": "orange",
     "why": "Reported cyber disruption of the power grid",
     "targets": [
      "IT"
+    ]
+   },
+   {
+    "text": "PhantomScan Malware Abuses Signed Canon Utility to Execute Malicious Code on Windows PCs - CyberSecurityNews",
+    "source": "CyberSecurityNews",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OSFhBRmV0S0VtVVlxTVVHam51TWEzRjBvNEx3OFJKUmdpV1V4am5OXzJ1dC1ENFlxSkgzWFEyQ2hGMUd1dXFjRUduMlNlSHBCOUExZHhLVWpnSEZWak5WQ3hJRWHSAWRBVV95cUxOTkhYQUZldEtFbVVZcU1VR2pudU1hM0YwbzRMdzhSSlJnaVdVeGpuTl8ydXQtRDRZcUpIM1hRMkNoRjFHdXVxY0VHbjJTZUhwQjlBMWR4S1VqZ0hGVmpOVkN4SUVh?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "US"
     ]
    },
    {
@@ -55,6 +75,16 @@
     "why": "Cyber attack attempt on energy infrastructure reported",
     "targets": [
      "FR"
+    ]
+   },
+   {
+    "text": "Desbordamiento de búfer en productos de B&R",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-productos-de-br",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
     ]
    },
    {
@@ -94,13 +124,33 @@
     ]
    },
    {
-    "text": "Shai-Hulud Lands In The World Of Bricks: All About The LEGO ‘Dune’ Sandworm Set - AugustMan Singapore",
-    "source": "AugustMan Singapore",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQR1hJMHVodDE5dTJaNUpSTlpva3ZpUUlMeE5GR2lmajdWRTZpREJLVEdZeE8weUkxR0FzZ2pObEttSGM5ZGdJMVBXUFh5M2g2OEswVVJFY0M3dDVoX1VGUFdseEhNcU40SG9TODVBSW0xQk1PM2pYUGVUMjBMdGdZd053dUNSMldMUzcta19ObmVBdkZwWGh6ZHJESl94WWRvLVVqSzJRdnJMQVRFc2JUZDBn0gG3AUFVX3lxTE1xM1JpN29ISE1IbFVPNDBZVFB5NWhXY1BkaWNiOUdVeXllTHpXcTlpYU1mbzVzSG5SVmVkeVRtTklvMjg3TF8tRG1Vb192TTlXOER3bmdybkMzZWNiMERRZ09wMHVKUE9hZjFtWWxfc2djYzc1X1MyaXY1dnE1d2lyekcwSG1lSEVjNXg5VDNFWi1qUnU1V05ZdlJMM0t1VExMaEExenotS1RxQnhoZWpyOGtxNGR1UQ?oc=5",
+    "text": "Múltiples vulnerabilidades en productos de Helmholz",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-helmholz-4",
     "level": "yellow",
-    "why": "State hacking group linked to infrastructure in this country",
+    "why": "INCIBE-CERT avisos SCI: alert on critical infrastructure",
     "targets": [
-     "SG"
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de MB connect line",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-mb-connect-line-5",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de ABB",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-abb-10",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
     ]
    },
    {
@@ -111,6 +161,66 @@
     "why": "CISA advisories: critical infrastructure advisory",
     "targets": [
      "US"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en AirLink OS de Semtech",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-airlink-os-de-semtech",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Phoenix Contact",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-phoenix-11",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en DCMTK de OFFIS",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-dcmtk-de-offis",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Innovar Healthcare",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-innovar-healthcare",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en u-link VPN-Client de Weidmueller",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-u-link-vpn-client-de-weidmueller",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Desbordamiento de búfer en AL1590 de ifm",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-al1590-de-ifm",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
     ]
    },
    {
@@ -140,13 +250,12 @@
    "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
    "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
   },
-  "checkedAt": "2026-12-04T20:54+00:00",
-  "sourcesChecked": 850,
+  "checkedAt": "2026-12-05T08:59+00:00",
+  "sourcesChecked": 853,
   "sourceErrors": [
    "ASD's ACSC alerts: TimeoutError",
    "ASD's ACSC advisories: TimeoutError",
-   "INCIBE-CERT avisos: TimeoutError",
-   "INCIBE-CERT avisos SCI: TimeoutError"
+   "CERT-EU: TimeoutError"
   ]
  },
  {
