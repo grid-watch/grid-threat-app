@@ -1,5 +1,106 @@
 [
  {
+  "id": "2026-12-07",
+  "date": "2026-12-07",
+  "auto": true,
+  "level": "green",
+  "countries": {
+   "US": "yellow",
+   "PL": "yellow",
+   "DE": "yellow",
+   "ES": "yellow"
+  },
+  "regions": {},
+  "eu": "green",
+  "headline": "Reported cyber disruption of the power grid",
+  "items": [
+   {
+    "text": "IT-Panne oder Cyberangriff: Was hinter den US-Ausfällen steckt - Dosya Haber",
+    "source": "Dosya Haber",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQzJGMXNpRmVkVktKUWJ1UDZNcHg1d09TaUhBQktPNTEwcnJiR1dzUDlyemowcGtMc2VodHR0aWM0NnJOVVlreDQ2R0JHeXFqSTZRTE1vcXk5MTUwY3RxRkx1NmlYUW5xLU5jbjZHNFlFY3Zza2NPX2hpYWx4N0U3NWZUd0ZaVGRGZGlvd1RLQ1VpV0lfNkNPQm16bFRWQUhmUFVNMWE4VFI?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "DE"
+    ]
+   },
+   {
+    "text": "El apagón en la Comisión Europea: Bruselas oculta el alcance del ciberataque de octubre - MONCLOA.COM",
+    "source": "MONCLOA.COM",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOE9sR00wRFpkTUZxV2gzaHRJRHBtdXNsamJPeS1qNGxOWThndnpCdjJQY3luUGJNdXZPVGFRS3V6R19iemxDZDAtZ1hSY3pUU1Fhc0NsMHlTZ1g1VVByNlhsS2IyTE9iS1JsQnpsbDR6Y0kyUVJFYlpvWkU1NWh3UlZJYW4xQQ?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Energa Group will build hybrid RES installations with energy storage facilities - Warsaw Business Journal",
+    "source": "Warsaw Business Journal",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOekhrRW9mcGdfN2tiZGlSSEZUXzJ2VFNySHI5YkFsTEo3NUpxZXhiOVVzc2lCc1ViWnZvZ1VNMThEWlBwcThMbXQyb09RRVNxZU02NjZMTnRXSjltSmc0RTlCeVRqN3NmYnZNLVR2bGNXRXMtU2VyYTd0b1VwTjNIRXk4VHpDSklNbS1FcTNHcm11ZEw1ODV0VmtBbWNJNElnalFGZV9GU2ZiVkNJbkR0QQ?oc=5",
+    "level": "yellow",
+    "why": "State hacking group linked to infrastructure in this country",
+    "targets": [
+     "PL"
+    ]
+   },
+   {
+    "text": "'Dune' meal introduces new spice seasoning to KFC fans: 'Pretty tasty' - USA Today",
+    "source": "USA Today",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQTRqTXd6bTlzcEplajB5Y3BUTW5ELWZyM3hRTjBSMHByTTAzUGZvZHRDSFQtaVFjZV9Na2hXSDhhLW4xU2loNDZ6a3NoOUpSWVVmQmw3OUtLbDg0TzhiZ2RYbDZXSTJ2bnEzWGxfQUZfR2ExeXR6RjVFbUdhTGpVaFRYd25zZjNXa08wU1V6R0NsMXZqWGM4cUh3S01JejVCYUlYUlphdktiMkdBTUFmdQ?oc=5",
+    "level": "yellow",
+    "why": "State hacking group linked to infrastructure in this country",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Defense Critical Infrastructure Community Coordination Guide",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Nextgen Healthcare Mirth Connect",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "OFFIS DCMTK (DICOM Toolkit)",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   }
+  ],
+  "actions": {
+   "green": "No material change. Keep supplies rotated.",
+   "yellow": "Strategic warning sign. Top up and rotate water, food and batteries.",
+   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
+   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
+  },
+  "checkedAt": "2026-12-06T20:52+00:00",
+  "sourcesChecked": 769,
+  "sourceErrors": [
+   "ASD's ACSC alerts: TimeoutError",
+   "ASD's ACSC advisories: TimeoutError",
+   "INCIBE-CERT avisos: TimeoutError",
+   "INCIBE-CERT avisos SCI: TimeoutError"
+  ]
+ },
+ {
   "id": "2026-12-06",
   "date": "2026-12-06",
   "auto": true,
