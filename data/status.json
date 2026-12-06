@@ -6,14 +6,8 @@
  "countries": {
   "US": "yellow",
   "ES": "yellow",
-  "FR": "yellow",
-  "AU": "yellow",
-  "JP": "yellow",
-  "TW": "yellow",
-  "PH": "yellow",
-  "KR": "yellow",
-  "NZ": "yellow",
-  "CA": "yellow"
+  "SG": "yellow",
+  "MX": "yellow"
  },
  "regions": {},
  "eu": "green",
@@ -26,17 +20,37 @@
    "level": "orange",
    "why": "Reported cyber disruption of the power grid",
    "targets": [
-    "ES"
+    "MX"
    ]
   },
   {
-   "text": "Cyberattaque de Macompta.fr : la sécurité des réseaux électriques passe aussi par la comptabilité - Les Smartgrids",
-   "source": "Les Smartgrids",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WM2xtaVZnZURtSlNHTkV3VTJnOWg1QVY1MURrR3I3ejNNNy14RWFjSW9yRHhQWnpvekZNZnlsVTQyc3pHeU8zRWVBYmFzWFYwdnVLUUdhM1lUb0N1d3ZVaV9EWW1DOEJWZTFZYmdPZw?oc=5",
+   "text": "'Dune' meal introduces new spice seasoning to KFC fans: 'Pretty tasty' - USA Today",
+   "source": "USA Today",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQTRqTXd6bTlzcEplajB5Y3BUTW5ELWZyM3hRTjBSMHByTTAzUGZvZHRDSFQtaVFjZV9Na2hXSDhhLW4xU2loNDZ6a3NoOUpSWVVmQmw3OUtLbDg0TzhiZ2RYbDZXSTJ2bnEzWGxfQUZfR2ExeXR6RjVFbUdhTGpVaFRYd25zZjNXa08wU1V6R0NsMXZqWGM4cUh3S01JejVCYUlYUlphdktiMkdBTUFmdQ?oc=5",
+   "level": "yellow",
+   "why": "State hacking group linked to infrastructure in this country",
+   "targets": [
+    "US"
+   ]
+  },
+  {
+   "text": "PhantomScan Malware Abuses Signed Canon Utility to Execute Malicious Code on Windows PCs - CyberSecurityNews",
+   "source": "CyberSecurityNews",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OSFhBRmV0S0VtVVlxTVVHam51TWEzRjBvNEx3OFJKUmdpV1V4am5OXzJ1dC1ENFlxSkgzWFEyQ2hGMUd1dXFjRUduMlNlSHBCOUExZHhLVWpnSEZWak5WQ3hJRWHSAWRBVV95cUxOTkhYQUZldEtFbVVZcU1VR2pudU1hM0YwbzRMdzhSSlJnaVdVeGpuTl8ydXQtRDRZcUpIM1hRMkNoRjFHdXVxY0VHbjJTZUhwQjlBMWR4S1VqZ0hGVmpOVkN4SUVh?oc=5",
    "level": "yellow",
    "why": "Cyber attack attempt on energy infrastructure reported",
    "targets": [
-    "FR"
+    "US"
+   ]
+  },
+  {
+   "text": "LEGO Reveals Details Of Its Upcoming Technic Ferrari F80 Set, Including A Release Date - AugustMan Singapore",
+   "source": "AugustMan Singapore",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR1RwcWVjT29NTEJDMk56ajRuWTVTSi1wS1NKRDZWQXhKbVVZX0RkTl82NUZROFZuQlJnS3dFSDlvdWRoTXlQTDdxSUl2c3RBZVVTRVdESWVYSDJBdVRuZUNyWldPWktsd0lNLVVLaGZWajFxSEw5U1d0Z0hXNENJb0ZRaU93MEpaSjBMUGFKRjVyY0hUS2R3Uy05aFBYNkpDVVpQc3cyem80Nmw5VnpYbNIBsAFBVV95cUxNR1RwcWVjT29NTEJDMk56ajRuWTVTSi1wS1NKRDZWQXhKbVVZX0RkTl82NUZROFZuQlJnS3dFSDlvdWRoTXlQTDdxSUl2c3RBZVVTRVdESWVYSDJBdVRuZUNyWldPWktsd0lNLVVLaGZWajFxSEw5U1d0Z0hXNENJb0ZRaU93MEpaSjBMUGFKRjVyY0hUS2R3Uy05aFBYNkpDVVpQc3cyem80Nmw5VnpYbA?oc=5",
+   "level": "yellow",
+   "why": "State hacking group linked to infrastructure in this country",
+   "targets": [
+    "SG"
    ]
   },
   {
@@ -47,32 +61,6 @@
    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
    "targets": [
     "ES"
-   ]
-  },
-  {
-   "text": "Taiwan develops ‘Hellscape’ drone strategy to deter Chinese invasion - Taiwan News",
-   "source": "Taiwan News",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91cHlIcWlZeVZ0Rlh0eFpMb2FMa1NDQ2FqM3hpYmZXY0I2SjNWZndueDVUcFp0c0drTGtRM1Z1ck9Xd20tTVByWWV0NUlGTjlFeFc4Qg?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
-   "text": "ELECTRUM GLOBAL HOLDINGS L.P. ENTERS INTO VOTING SUPPORT AGREEMENT FOR SANTACRUZ SILVER MINING LTD.'S PROPOSED ACQUISITION OF SOUTHERN SILVER EXPLORATION CORP. - Yahoo! Finance Canada",
-   "source": "Yahoo! Finance Canada",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUHRlOGxIeTJSUG4zRVFEak1GbXUycFFGQnhPWEU4SlhCVXpTVWRJVzFiWnJIS20ta2VqZlpUVlhvbzBNd0tOSDVMeW5IYkh1WEdYb0lwVGxHV2dYQlkwVkpwWWoydWxHSjdINGxIQnhQRklJNWRaODQ5cXBSZGFoX3Ntbw?oc=5",
-   "level": "yellow",
-   "why": "State hacking group linked to infrastructure in this country",
-   "targets": [
-    "CA"
    ]
   },
   {
@@ -202,10 +190,11 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-05T20:52+00:00",
- "sourcesChecked": 852,
+ "checkedAt": "2026-12-06T08:59+00:00",
+ "sourcesChecked": 818,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
-  "ASD's ACSC advisories: TimeoutError"
+  "ASD's ACSC advisories: TimeoutError",
+  "News ES: HTTPError"
  ]
 }
