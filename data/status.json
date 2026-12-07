@@ -2,17 +2,27 @@
  "id": "2026-12-07",
  "date": "2026-12-07",
  "auto": true,
- "level": "green",
+ "level": "yellow",
  "countries": {
   "US": "yellow",
+  "ES": "yellow",
   "PL": "yellow",
-  "DE": "yellow",
-  "ES": "yellow"
+  "DE": "orange"
  },
  "regions": {},
  "eu": "green",
  "headline": "Reported cyber disruption of the power grid",
  "items": [
+  {
+   "text": "Stromausfall und Hackerangriff: So schützt du deinen Haushalt - upday News",
+   "source": "upday News",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVUNoNDRkRHZXWENNLW5faHlabkczaGI2ZWpyVEtCLTBNUVozeEtMTkJ5VDY1Y1RsQTZzaFpCTU9EQXdvZUc5d1FNMnBEcTJMVjJlWVpvbVBDRFdGb2VnOG4yQ0xLMmJyb0pkdnpqX0VLWnRSZUNGT0YtNTZQZTZEVkVybGZLaUhLQjd5YVhJZ2d0Y1VicmdaMQ?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "DE"
+   ]
+  },
   {
    "text": "IT-Panne oder Cyberangriff: Was hinter den US-Ausfällen steckt - Dosya Haber",
    "source": "Dosya Haber",
@@ -21,16 +31,6 @@
    "why": "Reported cyber disruption of the power grid",
    "targets": [
     "DE"
-   ]
-  },
-  {
-   "text": "El apagón en la Comisión Europea: Bruselas oculta el alcance del ciberataque de octubre - MONCLOA.COM",
-   "source": "MONCLOA.COM",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOE9sR00wRFpkTUZxV2gzaHRJRHBtdXNsamJPeS1qNGxOWThndnpCdjJQY3luUGJNdXZPVGFRS3V6R19iemxDZDAtZ1hSY3pUU1Fhc0NsMHlTZ1g1VVByNlhsS2IyTE9iS1JsQnpsbDR6Y0kyUVJFYlpvWkU1NWh3UlZJYW4xQQ?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "ES"
    ]
   },
   {
@@ -44,13 +44,43 @@
    ]
   },
   {
-   "text": "'Dune' meal introduces new spice seasoning to KFC fans: 'Pretty tasty' - USA Today",
-   "source": "USA Today",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQTRqTXd6bTlzcEplajB5Y3BUTW5ELWZyM3hRTjBSMHByTTAzUGZvZHRDSFQtaVFjZV9Na2hXSDhhLW4xU2loNDZ6a3NoOUpSWVVmQmw3OUtLbDg0TzhiZ2RYbDZXSTJ2bnEzWGxfQUZfR2ExeXR6RjVFbUdhTGpVaFRYd25zZjNXa08wU1V6R0NsMXZqWGM4cUh3S01JejVCYUlYUlphdktiMkdBTUFmdQ?oc=5",
+   "text": "Desbordamiento de búfer en productos de B&R",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-productos-de-br",
    "level": "yellow",
-   "why": "State hacking group linked to infrastructure in this country",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
    "targets": [
-    "US"
+    "ES"
+   ]
+  },
+  {
+   "text": "Múltiples vulnerabilidades en productos de Helmholz",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-helmholz-4",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: alert on critical infrastructure",
+   "targets": [
+    "ES"
+   ]
+  },
+  {
+   "text": "Múltiples vulnerabilidades en productos de MB connect line",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-mb-connect-line-5",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
+   ]
+  },
+  {
+   "text": "Múltiples vulnerabilidades en productos de ABB",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-abb-10",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
    ]
   },
   {
@@ -61,6 +91,66 @@
    "why": "CISA advisories: critical infrastructure advisory",
    "targets": [
     "US"
+   ]
+  },
+  {
+   "text": "Múltiples vulnerabilidades en AirLink OS de Semtech",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-airlink-os-de-semtech",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
+   ]
+  },
+  {
+   "text": "Múltiples vulnerabilidades en productos de Phoenix Contact",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-phoenix-11",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
+   ]
+  },
+  {
+   "text": "Múltiples vulnerabilidades en DCMTK de OFFIS",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-dcmtk-de-offis",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
+   ]
+  },
+  {
+   "text": "Múltiples vulnerabilidades en productos de Innovar Healthcare",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-innovar-healthcare",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
+   ]
+  },
+  {
+   "text": "Múltiples vulnerabilidades en u-link VPN-Client de Weidmueller",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-u-link-vpn-client-de-weidmueller",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
+   ]
+  },
+  {
+   "text": "Desbordamiento de búfer en AL1590 de ifm",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-al1590-de-ifm",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
    ]
   },
   {
@@ -90,12 +180,10 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-06T20:52+00:00",
- "sourcesChecked": 769,
+ "checkedAt": "2026-12-07T09:38+00:00",
+ "sourcesChecked": 798,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
-  "ASD's ACSC advisories: TimeoutError",
-  "INCIBE-CERT avisos: TimeoutError",
-  "INCIBE-CERT avisos SCI: TimeoutError"
+  "ASD's ACSC advisories: TimeoutError"
  ]
 }
