@@ -1,18 +1,33 @@
 {
- "id": "2026-12-07",
- "date": "2026-12-07",
+ "id": "2026-12-08",
+ "date": "2026-12-08",
  "auto": true,
  "level": "yellow",
  "countries": {
   "US": "yellow",
   "ES": "yellow",
-  "PL": "yellow",
+  "AU": "yellow",
+  "JP": "yellow",
+  "TW": "yellow",
+  "PH": "yellow",
+  "KR": "yellow",
+  "NZ": "yellow",
   "DE": "orange"
  },
  "regions": {},
  "eu": "green",
  "headline": "Reported cyber disruption of the power grid",
  "items": [
+  {
+   "text": "Apagón total en LG: un ciberataque deja paradas todas sus fábricas de baterías del mundo y no hay fecha de reinicio - Autonocion.com",
+   "source": "Autonocion.com",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05MmRRakl2X0llQ3BMR0FSZ0Q3aER4a3k2TUtXNUVpeEdBMU5vVVFNeW85bjlENkx1VUloWHUzVHhQaENjeTJMY29FWW5IenpRV3VFWnVHQzRJWjhWSDdaQg?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "ES"
+   ]
+  },
   {
    "text": "Stromausfall und Hackerangriff: So schützt du deinen Haushalt - upday News",
    "source": "upday News",
@@ -34,13 +49,45 @@
    ]
   },
   {
-   "text": "Energa Group will build hybrid RES installations with energy storage facilities - Warsaw Business Journal",
-   "source": "Warsaw Business Journal",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOekhrRW9mcGdfN2tiZGlSSEZUXzJ2VFNySHI5YkFsTEo3NUpxZXhiOVVzc2lCc1ViWnZvZ1VNMThEWlBwcThMbXQyb09RRVNxZU02NjZMTnRXSjltSmc0RTlCeVRqN3NmYnZNLVR2bGNXRXMtU2VyYTd0b1VwTjNIRXk4VHpDSklNbS1FcTNHcm11ZEw1ODV0VmtBbWNJNElnalFGZV9GU2ZiVkNJbkR0QQ?oc=5",
+   "text": "U.S. energy utilities in crosshairs of Iran-linked hackers - Utility Dive",
+   "source": "Utility Dive",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQenZ4V19adnZ4UEN0cF94NHVCa04wemVxNnpDYndzWVJTSEpFYmdaYXpqOUwtZ1JVYjQzeWwxZmpiY2ExM2lyRVdLSFVlaE9oc0o5NkUxd3htZHNfdFNvdUpkdUtNWFUyTVo3NXZtM1RIaEMtUjkyRXNENks1UXhVZWh2UW1pc3Rvd2RvWGFISl95elhQVzJQS3lURlNvMlREa3A3VA?oc=5",
    "level": "yellow",
-   "why": "State hacking group linked to infrastructure in this country",
+   "why": "Cyber attack attempt on energy infrastructure reported",
    "targets": [
-    "PL"
+    "US"
+   ]
+  },
+  {
+   "text": "Could China's 'boat bridge' be built for a Taiwan invasion? | DW News - Modern Ghana",
+   "source": "Modern Ghana",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zelhlZ2lzMFJsRFgwUlRfcHJKUENLNHcxRWhTTUhzUjNOMDZVanQyTEZRcU44THJ0cnotVEVDSGY2SnM0X3lmZS1xWmIyU1VKbElILXd3SEZDZVNFZkHSAVxBVV95cUxQd0hGZEpWdmRnY2U2QU5MVUgyMnR2dkdQUEpLeXZ3N1NLc29FMTJHZWdldEdPTThpai1HaVhvY01FSmZSTXJWcGxXOXE0WWJfTUo0TjR4N2NOQmdVOQ?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "How did China's Joint Sword 2024B exercise weaken Taiwan's defenses? - Meta-Defense",
+   "source": "Meta-Defense",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fYjNlOG1KdDZZTjhYWDlRM2JhUjAyMnFya1F6X0QwQWRieUhnanNuSVZxMThqWlZtVGN2M05wanEtcXJQY1ZYclhkYURvNzBTRzBpRmFIRVJ2Mm9rNGpKNUtqTVB6OWVpWG1tY1pxbG9FRllnWkNWcENxX1M?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
    ]
   },
   {
@@ -180,8 +227,8 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-07T09:38+00:00",
- "sourcesChecked": 798,
+ "checkedAt": "2026-12-07T20:58+00:00",
+ "sourcesChecked": 833,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError"
