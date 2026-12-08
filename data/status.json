@@ -12,7 +12,8 @@
   "PH": "yellow",
   "KR": "yellow",
   "NZ": "yellow",
-  "DE": "orange"
+  "DE": "orange",
+  "IT": "yellow"
  },
  "regions": {},
  "eu": "green",
@@ -26,6 +27,16 @@
    "why": "Reported cyber disruption of the power grid",
    "targets": [
     "ES"
+   ]
+  },
+  {
+   "text": "Blackout e hacker: come preparare la propria casa a entrambi i rischi - upday News",
+   "source": "upday News",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWWtMek53WnNSMnJsY0dGWWljQzFBalNDOE93Uk5ocUMtamd1VWJOWnVkRFp4VWs5TGM0RmhFc2VuTWxZcVJBWDZ4R2Jxc3RwUmJZNnFjSnh2OTh4aGJOSFNiQ1AtaWwwWHVGMnAtXzlZQVZIcmlBNUtlem4tNnU4R0ZaWWlMdWIzTkpGT2VNNFFfN2RpMF9qZ19Tbmx4MzFqSjZr?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "IT"
    ]
   },
   {
@@ -46,6 +57,54 @@
    "why": "Reported cyber disruption of the power grid",
    "targets": [
     "DE"
+   ]
+  },
+  {
+   "text": "Taiwan deploys strike drones in live-fire drills for the first time — South China Morning Post - UA.NEWS",
+   "source": "UA.NEWS",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZ1R5aGN3eU1Hbl91emVBTmZRSFBvcjZGSDJNZksxc1F2NXF3VnlHOW5KUE5BLTF2TGh2aWpjc1c4bDVIVFYtYmg5eHVGUXZEUzhnQm5ndkJWUmdqTDJIczZwVlRMUEZRSGRFVURSVjQ0bXplZjhTa0J1OTV0OVVKcFR2LXpyVW1faG5VMUNWYWVkTmVlQ2tmdHlldXZhOTIybTdnbEduY3lIa0V6aGh1Y2hqX1pKZjZ3SkhDalNjT2hNWndu?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "Drones debut in Taiwan live-fire drill as PLA piles pressure on its eastern side - South China Morning Post",
+   "source": "South China Morning Post",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlZuYUthZF9CT0k2by0xRHVsS1l3enZzeFFtV0ZuTGxvUlFablZSblM1OEZ1azF4ZGJ2bE0xUU9CYzZrV1FlSF80OFRMUmhrcTAxM1VJMlBMVVZDUVRaNVAxUXFfT0Zsbkh1SWo5eTViSHpTQXozbmtOTXpINF9xUVd2YXBzOUN4c0lWNEgxV0FGU0ZoTzV6aWpaZWEtcHpTN1Z5VGM3eUlWcm9ZSDdhSUNoTHpON3RjS3VoTFYxdlV6ZXhXQlhr0gHHAUFVX3lxTFBqcVpKQTg2MmhXTkZjUXl1R044emhIQWxzSVBMd0d6cVFTdG9oclFrNFRSSWczbHFibWN0b2F0UEpCOE9SVnE3NzVleDk0TmlCUlRTbm14Vjh2alg2NzBJMkhFTmZtTkZRX29DVVVZUWVNa1BRSzhQbTZ5Uk1rS0xPZU5UWEVMdzhpaDE3aVk2aEh0WTlIUHBVWkVEWVFjazBUYnhUYTVZSk9aRGJxSmdORlNYM0NaNU5KdVAtTlF5RVdGMWN3RDg?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "Tanks, drones deployed in annual eastern Taiwan live-fire drill - Taipei Times",
+   "source": "Taipei Times",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53UFkxRjJMQ3djVnRQaF9UaEV3U3lMQ2pRd2R0cEp2UU5HZ2xCYXY2bzNaZWdmUnlBTG5JVHdrZ2d3NVhhLWc3bUJyYm4xQ0x0RjlRdmNOQlpaSFoxQVhESFN4dzA3UmM4TEhEVnRtbnRVT2RvTGstVmRB?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
    ]
   },
   {
@@ -227,8 +286,8 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-07T20:58+00:00",
- "sourcesChecked": 833,
+ "checkedAt": "2026-12-08T09:18+00:00",
+ "sourcesChecked": 853,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError"
