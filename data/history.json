@@ -1,5 +1,327 @@
 [
  {
+  "id": "2026-12-10",
+  "date": "2026-12-10",
+  "auto": true,
+  "level": "green",
+  "countries": {
+   "US": "yellow",
+   "FR": "yellow",
+   "ES": "yellow",
+   "AU": "yellow",
+   "JP": "yellow",
+   "TW": "yellow",
+   "PH": "yellow",
+   "KR": "yellow",
+   "NZ": "yellow",
+   "PL": "yellow",
+   "DE": "yellow",
+   "PT": "yellow",
+   "UA": "yellow"
+  },
+  "regions": {},
+  "eu": "green",
+  "headline": "Reported cyber disruption of the power grid",
+  "items": [
+   {
+    "text": "Reino Unido lança plano contra ciberataques e medo de apagão total; ministro fala em \"acerto de contas nacional\" - bra1.com.br",
+    "source": "bra1.com.br",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUjZqTW52VUNCMTRoUGZzdHZLc2RibjFaekhDSGRNbjBXVm1PN3lxRndIZ0NKWWpHcjFGaVVONENGR2FIWDhtWW94cmdLQ0Z6dzlmWEJEV1RCOHlhN3YwVG1HS0lfbUJpeTlFUHpxal9ibzhyMGpvWWtIYTN0b1JUWXpqTFRpYkUwMThUOTUzOFpJTkk5ZnhlNV9renN1Q3lPT01ZRmRzbHgwdFR0RkR1b0VwMWdQMGEzNkJxWGk5bExMUm1qSGFDRUROdUludWkwQUNZbllfMzhjZVVuczcxVmlTbnRlV09aN25ZQVVEcDVJUVZ3ZzNrUldINA?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "PT"
+    ]
+   },
+   {
+    "text": "Batteriehersteller in Südkorea muss wegen Hackerangriffs zeitweise Produktion einstellen - Blackout News",
+    "source": "Blackout News",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbC1YbWhvbFdXVWJOcVRNdWdkOVo2TkhuVEE4Z1hMaWZaV2FuZEI1VVJNYzZjb000YngzN095UWh4WjN0c0lzMjd1dG93bEJvVHRzb3c5SGNXYTU1NEhKYzk2Tmh4ZW9mTVlYcFN4bFpDTFNsRWhvaFlrNWJOLXN3MThHbTYyd1FJVm9GRFVlblI2TktiMW1fNF9fV3lwQnQ3Rl9YSjlrM2w2OENadXFHWUt5T1kzTlppT3VUaXRNSnZsNm5K?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "DE"
+    ]
+   },
+   {
+    "text": "Massive blackout in Dnipro: electric transport halted, water supply and heating at risk - Головне в Україні",
+    "source": "Головне в Україні",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZEZ4VlZUeWZ1V3NsLXNlRDVNUHcyQld6TFB3ZkZ3NUc4V0MwT1pVU1g3cVExZjFjNzhWLVE1QUc4WVVyV3JGbkJkQ2ZxV0F5VVFvdEU4MTIyeGltbkY1X1FzdXV5dGdKdm1yMmRscmZGcUlhUGgzMmRGd3VMejZjcGo2UFZhbVVyVnlxNkZxRTlfZ1U3UDhUWnFPbUVXZ1MtdW5tSnZBYUN6NVZpbE5BVWMwbU15bXVyMnfSAb8BQVVfeXFMT0NfaGFBVFJySFJjdkR4SDVzczk2ZmtIMVJzVDNVZm9FbHRveFktUFk5eEdTUGhxWlBQbV9PWTRPNktoaExzRlV5allnWHA4Nks2czBsNlNUdGI3Z3h0TlZyX3BNTnNlbnEwdzc2LUR5dGg0YWM4UC0xZERDNUFkWGg1OU1KbmJJUGIwLWxMbVViMTB0ckZnNHFKWmhXSkJSUVBJYjFWS1JCSl9hdFdhS1c5VlgydFp5TEF0LWU5UHc?oc=5",
+    "level": "orange",
+    "why": "Widespread blackout reported",
+    "targets": [
+     "UA"
+    ]
+   },
+   {
+    "text": "'Dune: Part Three' is a sandworm-sized disappointment – Review - USA Today",
+    "source": "USA Today",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORFM0elRzN21OalVmaDFGTnpuWWpiTnoyandoQXhFaHRVQW45Q1JSdk5aSE56QVc5MWZtMGZxS00yVkgzYjY2SmRxUmcxZTAwNUxvODZjSDJwVEt3bVRhY2FEU2trUkNyQ2ItLW8ydS1oR053RkEwd2dQRG45N2Vvcy1mVUd5UlNPWUZmTUZ3a1EwRm1adDZTS0ZKQlY4MnBvWkpQOG51dld4anNRYXVvV3dR?oc=5",
+    "level": "yellow",
+    "why": "State hacking group linked to infrastructure in this country",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Dragos says July's water utility hacks came in two waves, with new malware - MLQ.ai",
+    "source": "MLQ.ai",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlJESVpiajkzRXFFZENUV2M1LWFWa2Z5WmpqUFpQdnVITVhkdW9rQXY0dHl4WWNpTGh6cVF4WWN2blVNdGM2blBMaG1TalRYNm1yamdJOVlMVjFpdWNzdHdUblZyS1dycVdFOE9XMTZyR3ZlVWxnS05oZFNVTjNhWjctSDdjV0Yzdm04ZzRqNWpDNlhqaFlKRw?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "U.S. Pacific Commander Warns China's Taiwan Invasion Confidence Grows - 조선일보",
+    "source": "조선일보",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXZJS09LekxBU2RDTk1SZkR0V3JjZWJRd044YWtINGVBLW44RTdaYjNOZTRsVFA5UUliRUk4NVR0VnA2djJySTBXSUJUcjlqbnBCd04tVTVfeG02dkcwMVdRZDIwMW9QYlNZekNKVUoxbGdUdXlnRGlRZENTT1dnbnp4a0U?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Hackers behind summer water utility intrusions used automated, low-sophistication malware, cybersecurity firm says - Reuters",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNVJzT2Myc2pZM0RYVWh3YnJYZGVMOTd5TzlwdkU0Z3RPN0tTREZPQjM1ZXoxYU00akJJYl9VbmtfeTdycVhSN0UzSGZ4RkhaU0RQRzhsSi12bHRBUzZ5X2ZHQVZBSHBub1NHTzF0dkRQYUhFcVN0R3BKNGI5SHFPaVNqckRBcDQzbERfY1FVQmdUYURGdXozUUFVakZrYmRIM1FCRS0zSjN4S1NCaV9vUDdMbVJUajZ1eE5GTy1QbWFZMHlvc25oY0d2SjR6dw?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Electrum wins offshore wind contract for Baltic Power off Poland - Renewables Now",
+    "source": "Renewables Now",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMkdGVmpVVVc4RXZRejU2M1M3NlVGVXN0X3NGN2dFcFozdG5JVnM5eC14U2dyZFlDc1QzQmNwRTJmMWJTS19vbTYya2RCMEVfRVpQakhWYmN6SzFMYm1ESThBRDY1NWhwTUFKb0NKSnBqbEIydkxOQXNOLWdrZnVNRG0xUDBhRGRsMUFjQTdLNXNkMnVLWHZKaEg4eEdBYnl0NDJHNl9XQQ?oc=5",
+    "level": "yellow",
+    "why": "State hacking group linked to infrastructure in this country",
+    "targets": [
+     "PL"
+    ]
+   },
+   {
+    "text": "Dragos says Iran's water utility malware was simple and likely AI-written - Startup Fortune",
+    "source": "Startup Fortune",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWm03NTdiNEdHcVdKbm1DM2R0UXdTU2hCVGpFakg1T0g4WEthck1xM082NGZhNjRLWDZOQkFIMHBlWTM4TEFlVC0tS0pUemgzZ0lhdUN0VHVaUTlVUi10a2hlNFNZeUxURU1pZ3ktdVM0b0Y5STRoX0dQRlJUelhSRndGZ1N4WVNLR3FhSUp4a2J6Yy1LQWk2dndzVEFZWmFHMWc?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de METZ CONNECT",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-metz-connect",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Wiesemann & Theis",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-wiesemann-theis-0",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Schneider Electric",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-schneider-15",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Uso de memoria liberada en productos de WAGO",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-memoria-liberada-en-productos-de-wago",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en HEOS de Harman",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-heos-de-harman",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Electrum to build 467 MWh of BESS at Energa sites in Poland - Solarbytes",
+    "source": "Solarbytes",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSHFEU053NVZ6QWNWVi1UUjVYWmZFUzNoZXE5Tm02Vlg4elRwZWdTY3VhS1ZmcTJ1azVjSHZHXzl0Q1VUd0QzMXgxdzZVUTFPUXdaalp1QWZaNGRRandkNzhZOXhuUldsaW15QkR0VVV0YnRGTXJQN1Q3bjBTc3FzV29GN2pNMTd0ajFxcW0ydTJVbXMwTlhmVUhRbE1saVd3SnE1dUdQVmRpbFpqTDI1RkJBdzd2NEhsZzhRWWJhMEw2RUds?oc=5",
+    "level": "yellow",
+    "why": "State hacking group linked to infrastructure in this country",
+    "targets": [
+     "PL"
+    ]
+   },
+   {
+    "text": "U.S. Pacific Commander Warns China's Taiwan Invasion Window Nears - Seoul Economic Daily",
+    "source": "Seoul Economic Daily",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX2VlOGRBeVJBNkdaVEtvS2QtQTNTcTZodzlVVXVmSDVsc1lNVUVZLTR4QmFvV1NVVVJTWm5SeGRKbU0yTXNRaWs3Yzg3Q0c2V2M4WUZ4RG1PeGdsQXRvR3dObDh1WGlfVUl0TEFoWnd0ckFKVGRnbDVQQ0NRT3A3emFrVXFqcTBSaGlMNXAyaVptTlM4X0dOS3NpU3Y?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "U.S. Pacific Commander Says China's Taiwan Invasion Timeline Nears - 조선일보",
+    "source": "조선일보",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc0dNbDBFNmZwNHFiXzJfYnlNMnJ3N1FFX2N6ZG1hU2tuNUFEYW1RZGE0OXdGVWdoOXI0ZjNTZkRGOVNSakZoUlIybWZfX1B2VGM2eWJsVVRWOW42aEprdFBSamJQcl95NnNfMEt0SGFiUnhPRmE1TWtIUVR0M24xUjJwM3Y?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "CEFALY Connected",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Schneider Electric Oracle Java SE and OpenJDK",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Hitachi Energy RTU500 series CMU",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Drones debut in Taiwan live-fire drill as PLA piles pressure on its eastern side - South China Morning Post",
+    "source": "South China Morning Post",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlZuYUthZF9CT0k2by0xRHVsS1l3enZzeFFtV0ZuTGxvUlFablZSblM1OEZ1azF4ZGJ2bE0xUU9CYzZrV1FlSF80OFRMUmhrcTAxM1VJMlBMVVZDUVRaNVAxUXFfT0Zsbkh1SWo5eTViSHpTQXozbmtOTXpINF9xUVd2YXBzOUN4c0lWNEgxV0FGU0ZoTzV6aWpaZWEtcHpTN1Z5VGM3eUlWcm9ZSDdhSUNoTHpON3RjS3VoTFYxdlV6ZXhXQlhr0gHHAUFVX3lxTFBqcVpKQTg2MmhXTkZjUXl1R044emhIQWxzSVBMd0d6cVFTdG9oclFrNFRSSWczbHFibWN0b2F0UEpCOE9SVnE3NzVleDk0TmlCUlRTbm14Vjh2alg2NzBJMkhFTmZtTkZRX29DVVVZUWVNa1BRSzhQbTZ5Uk1rS0xPZU5UWEVMdzhpaDE3aVk2aEh0WTlIUHBVWkVEWVFjazBUYnhUYTVZSk9aRGJxSmdORlNYM0NaNU5KdVAtTlF5RVdGMWN3RDg?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
+    "source": "CERT-FR SCADA",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+    "level": "yellow",
+    "why": "CERT-FR SCADA: critical infrastructure advisory",
+    "targets": [
+     "FR"
+    ]
+   },
+   {
+    "text": "Desbordamiento de búfer en productos de B&R",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/desbordamiento-de-bufer-en-productos-de-br",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Helmholz",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-helmholz-4",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: alert on critical infrastructure",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de MB connect line",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-mb-connect-line-5",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de ABB",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-abb-10",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   }
+  ],
+  "actions": {
+   "green": "No material change. Keep supplies rotated.",
+   "yellow": "Strategic warning sign. Top up and rotate water, food and batteries.",
+   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
+   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
+  },
+  "checkedAt": "2026-12-09T23:25+00:00",
+  "sourcesChecked": 871,
+  "sourceErrors": [
+   "ASD's ACSC alerts: TimeoutError",
+   "ASD's ACSC advisories: TimeoutError"
+  ]
+ },
+ {
   "id": "2026-12-09",
   "date": "2026-12-09",
   "auto": true,
