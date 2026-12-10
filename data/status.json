@@ -7,21 +7,34 @@
   "US": "yellow",
   "FR": "yellow",
   "ES": "yellow",
+  "PT": "yellow",
   "AU": "yellow",
   "JP": "yellow",
   "TW": "yellow",
   "PH": "yellow",
   "KR": "yellow",
   "NZ": "yellow",
+  "SG": "yellow",
   "PL": "yellow",
+  "GB": "yellow",
   "DE": "yellow",
-  "PT": "yellow",
-  "UA": "yellow"
+  "IT": "yellow"
  },
  "regions": {},
  "eu": "green",
  "headline": "Reported cyber disruption of the power grid",
  "items": [
+  {
+   "text": "Blackout in mare aperto, gli Usa accusano Teheran - CyberSecurity Italia",
+   "source": "CyberSecurity Italia",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRzZ2RnJWOGxlZzNLSTM3Vmx6Y1ljRTBBTjBEUWtJWUVGSlYtMVhZd2E1NjRyV21uclpjSlM2dTktemctMWE1T2x2NFU3czlnemhkZ3k4RG9GV2dUUHFMdlNzd0lIYldJZV9iZHVzLTZ4T1FSWmJMTFltY0tuVTc5MU9fM2I4SXZUcC1OVmZCV3NLMEo1bzIzZGNFWmNQT01Bb3IzTGJmTWNYODBnN3pEeEphZ0JwbnNwakNiUU1QNzMwMFN5TFBocUQ3SzJiR1ZwQ3ZWYVk0SnQtY2VUUS1kUEhuQXB2d3F6Ykhtd243TFRsa1ZzS1NydQ?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "US",
+    "IT"
+   ]
+  },
   {
    "text": "Reino Unido lança plano contra ciberataques e medo de apagão total; ministro fala em \"acerto de contas nacional\" - bra1.com.br",
    "source": "bra1.com.br",
@@ -43,23 +56,59 @@
    ]
   },
   {
-   "text": "Massive blackout in Dnipro: electric transport halted, water supply and heating at risk - Головне в Україні",
-   "source": "Головне в Україні",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZEZ4VlZUeWZ1V3NsLXNlRDVNUHcyQld6TFB3ZkZ3NUc4V0MwT1pVU1g3cVExZjFjNzhWLVE1QUc4WVVyV3JGbkJkQ2ZxV0F5VVFvdEU4MTIyeGltbkY1X1FzdXV5dGdKdm1yMmRscmZGcUlhUGgzMmRGd3VMejZjcGo2UFZhbVVyVnlxNkZxRTlfZ1U3UDhUWnFPbUVXZ1MtdW5tSnZBYUN6NVZpbE5BVWMwbU15bXVyMnfSAb8BQVVfeXFMT0NfaGFBVFJySFJjdkR4SDVzczk2ZmtIMVJzVDNVZm9FbHRveFktUFk5eEdTUGhxWlBQbV9PWTRPNktoaExzRlV5allnWHA4Nks2czBsNlNUdGI3Z3h0TlZyX3BNTnNlbnEwdzc2LUR5dGg0YWM4UC0xZERDNUFkWGg1OU1KbmJJUGIwLWxMbVViMTB0ckZnNHFKWmhXSkJSUVBJYjFWS1JCSl9hdFdhS1c5VlgydFp5TEF0LWU5UHc?oc=5",
-   "level": "orange",
-   "why": "Widespread blackout reported",
-   "targets": [
-    "UA"
-   ]
-  },
-  {
-   "text": "'Dune: Part Three' is a sandworm-sized disappointment – Review - USA Today",
-   "source": "USA Today",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORFM0elRzN21OalVmaDFGTnpuWWpiTnoyandoQXhFaHRVQW45Q1JSdk5aSE56QVc5MWZtMGZxS00yVkgzYjY2SmRxUmcxZTAwNUxvODZjSDJwVEt3bVRhY2FEU2trUkNyQ2ItLW8ydS1oR053RkEwd2dQRG45N2Vvcy1mVUd5UlNPWUZmTUZ3a1EwRm1adDZTS0ZKQlY4MnBvWkpQOG51dld4anNRYXVvV3dR?oc=5",
+   "text": "Shai-Hulud Lands In The World Of Bricks: All About The LEGO ‘Dune’ Sandworm Set - AugustMan Singapore",
+   "source": "AugustMan Singapore",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaklLZ2lzQmJFSDZCQm80NmhhVGRxRGM5aVZ3WjhtSHVQTnE3dW51TFNVSnpQZmZkOVpOLTYycFBqOGd4NTc0cm1TeTZiX1Y2bXlIaFBWMjdzakhQRTVEZWx6SzRjSHhRdEFXUUw0WDY5Sm03TVdKX1ZGQnJxYlNINWFUWmk3Z2trLUMyYmcwRWlkRERCWTZzRnRSeFZfb1dIUU9BaG1uXy1VR05EUkZ4Z25R0gG3AUFVX3lxTE0wR0IxdTZrMXNXbm5acGtGN1l5ZDFXSlhlVUcwTzFWWDZ1NWlpZEVVel9taHVtQk5SSFdTcU5BTzVuUFF5Z25kaGM0MlpyVmdrXzc5ZVN1cDd4MDJZTmZ3Ujc5bTJIeHU0N20xM1Y2NUhPU0h0cHRZSGJjZmxZWGNLdWFERjRCXzhVQXFiaDlOeUxROFFkem1PMTczVGRqWVFMTFlNcEpDaEZ4MVR1bndaVm05dWdmVQ?oc=5",
    "level": "yellow",
    "why": "State hacking group linked to infrastructure in this country",
    "targets": [
+    "SG"
+   ]
+  },
+  {
+   "text": "China says ends two-day Taiwan drills with simulated strikes on key ports, energy sites - Sydney Times",
+   "source": "Sydney Times",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd2dnYzl3Mzh0N0M2M3FoMDZCWGJFOTVwVk9FQjhTR1lHZk9laDVpZ0lMRkRfZjZXWkVqSGctUGM4VndTZk9tU2VYTFB2VTU2cG5GZHMzTmotUTViWHpGZ3Bvb3dWYUo0OGtwRW9HUndIRDVLenAwSldhTTFsNWstLTRySHpRWXN0Qm1QaHg2cUFOTUgwZmVQZmItbVNiQnhyMlRUOWpQTHJhaVhOWDJLU2VaVHVVc3VDU0YybHJobnV1ajNqeGdpekp4QUU3NnBqSUFPRA?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "Portugal hit by cyberattacks targeting Justice Ministry and largest water utility - Escudo Digital",
+   "source": "Escudo Digital",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ1IxclplMTF6c01ObVdsRDhsTmt2Y3FMSy1wRU5BaXBVd0dLTDRjSXFMSEpiMlFxU3A3dkNyMnJtTTJoRE40eUJ6Q2lSY0NsMmRhTjRhOTdLaWxFSE5PSjFVZ2l4U3RJWldreTdwV1ExaGlqYUNjMktTMVpYclNCTHgxczdCOGhMcmlVTkRjaWFlNmNJQXhicjFjNTVtVWJQWEpZTENvQkdfdVNqTEk5aXZjSGxubnl5N283cVRiVmd1Z1lvREVJZ3U2SDFCdw?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
+   "targets": [
+    "PT"
+   ]
+  },
+  {
+   "text": "Is my tap water safe after the water utility hacks? What the new research on July's attacks found - Nacionale",
+   "source": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaVFqR3kxZjZHS3Z4Zi1nblBacWN6SnMzOFFkM2xBVllYUDJTQVR5RW5lbk4xUmd1dkdRejREV1NUcEQxSlRZTXVBazlVMjZ1V0ZTekpZNk5NYk5vNi03WXVteUxHUUVkdEJfV1VSeHhRY2U4d0lYSGdpS2xpaHBaT0thTklwcDZSOVFQZHdsdzdMR08yUFpqaTN5ZnByQ3JUOGhBMVQyX1YyYlZUN3ZaX01B?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
+   "targets": [
     "US"
+   ]
+  },
+  {
+   "text": "UK NCAP: A New Era of Collective Defence - Palo Alto Networks",
+   "source": "Palo Alto Networks",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1VSRmJPdlVYVWN6d3hVRktQZUdqWmpuZlp4aENkMjBQZm1GdTBsbHBGX1A3NTlQMnZQZDBQdmQybWFXdVdIUEpBeVBoVjVZOG5CeS1XY25ULWhseVB1SHJONTRSRVc1aF9DZkgzUlZSOWdFNURjbllmVU9fMHJtckplMmVSMU5DSjFBeHJ4NA?oc=5",
+   "level": "yellow",
+   "why": "State hacking group linked to infrastructure in this country",
+   "targets": [
+    "GB"
    ]
   },
   {
@@ -179,9 +228,9 @@
    ]
   },
   {
-   "text": "U.S. Pacific Commander Warns China's Taiwan Invasion Window Nears - Seoul Economic Daily",
-   "source": "Seoul Economic Daily",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX2VlOGRBeVJBNkdaVEtvS2QtQTNTcTZodzlVVXVmSDVsc1lNVUVZLTR4QmFvV1NVVVJTWm5SeGRKbU0yTXNRaWs3Yzg3Q0c2V2M4WUZ4RG1PeGdsQXRvR3dObDh1WGlfVUl0TEFoWnd0ckFKVGRnbDVQQ0NRT3A3emFrVXFqcTBSaGlMNXAyaVptTlM4X0dOS3NpU3Y?oc=5",
+   "text": "Will Xi Jinping's new humanoid military robot lead PLA against Taiwan during invasion? | Videos - Hindustan Times",
+   "source": "Hindustan Times",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaWRNQ2gzYWVJTFBpaHdHZEQ3V2xFTmJEYkZ6ZG1ndFdWOTJSelVwT3NIRk02ekhsSmZEdlZKT3VkV0pBMGpYNmNzNk02ZXlna0RYRVN6b2w3S3V5N0dIR3l0Z1dZdFozOVN2bXIwTDhEWFN4UThCaENGQzBEOVRlbkloaTVST2gwa1NBc0psaTlzellzS1BjVk9lWlhkRnAtWElHQnI0THpFTS1KbW81aEtfRGNGRWdpS3JFMjFSN21vOFUtN3ZWVzBpSHNtZVJpenVINk1BdjBnNWfSAeABQVVfeXFMTnYzR19fNVJ6TWtkdGNMcWszc1BKVHZMUXFNV2s3S3hYN2puZ3lMR0UzSUt4bmU2cUVYb1pZNllMaG4zVlRUSDV4NjRjTWcxOHFZRlZwd3QxMHpnRFBDOEZSUnN5Tzlla2JsUDVDX1I3bGFWelJKSWdVbUU5MnE3M2k1X3FHbnNCZEotSDBPbXg0WUx2OC1tSDZoS2FSdEhvVnFFYzRXUkRZSktKM2Y3UHZwUEplMlg2ek0tRzVNMDNCYUZBNzFacTFGMVJvdUdwbnNwVmtUTlJqVU42ZWR4R28?oc=5",
    "level": "yellow",
    "why": "Taiwan Strait escalation or major exercise",
    "targets": [
@@ -195,9 +244,9 @@
    ]
   },
   {
-   "text": "U.S. Pacific Commander Says China's Taiwan Invasion Timeline Nears - 조선일보",
-   "source": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPc0dNbDBFNmZwNHFiXzJfYnlNMnJ3N1FFX2N6ZG1hU2tuNUFEYW1RZGE0OXdGVWdoOXI0ZjNTZkRGOVNSakZoUlIybWZfX1B2VGM2eWJsVVRWOW42aEprdFBSamJQcl95NnNfMEt0SGFiUnhPRmE1TWtIUVR0M24xUjJwM3Y?oc=5",
+   "text": "U.S. Pacific Commander Warns China's Taiwan Invasion Window Nears - Seoul Economic Daily",
+   "source": "Seoul Economic Daily",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX2VlOGRBeVJBNkdaVEtvS2QtQTNTcTZodzlVVXVmSDVsc1lNVUVZLTR4QmFvV1NVVVJTWm5SeGRKbU0yTXNRaWs3Yzg3Q0c2V2M4WUZ4RG1PeGdsQXRvR3dObDh1WGlfVUl0TEFoWnd0ckFKVGRnbDVQQ0NRT3A3emFrVXFqcTBSaGlMNXAyaVptTlM4X0dOS3NpU3Y?oc=5",
    "level": "yellow",
    "why": "Taiwan Strait escalation or major exercise",
    "targets": [
@@ -313,10 +362,13 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-09T23:25+00:00",
- "sourcesChecked": 871,
+ "checkedAt": "2026-12-10T08:48+00:00",
+ "sourcesChecked": 844,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
-  "ASD's ACSC advisories: TimeoutError"
+  "ASD's ACSC advisories: TimeoutError",
+  "News AU: HTTPError",
+  "News CH: HTTPError",
+  "News widespread: HTTPError"
  ]
 }
