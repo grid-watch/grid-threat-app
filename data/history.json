@@ -7,17 +7,17 @@
   "countries": {
    "US": "yellow",
    "FR": "yellow",
-   "PT": "yellow",
-   "GB": "yellow",
    "ES": "yellow",
+   "PT": "yellow",
    "TW": "yellow",
    "AU": "yellow",
    "JP": "yellow",
    "PH": "yellow",
    "KR": "yellow",
    "NZ": "yellow",
-   "SG": "yellow",
    "PL": "yellow",
+   "SG": "yellow",
+   "GB": "yellow",
    "IT": "yellow"
   },
   "regions": {},
@@ -56,6 +56,56 @@
     ]
    },
    {
+    "text": "Múltiples vulnerabilidades en PowerPanel Business Edition de CyberPower",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-powerpanel-business-edition-de-cyberpower",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en SkyView HDX EFIS de Dynon",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-skyview-hdx-efis-de-dynon",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en Logger1000A de Sungrow",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-logger1000a-de-sungrow",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en SureLine de Sunhillo",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-sureline-de-sunhillo",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Janitza",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-janitza",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
     "text": "當AI駭客蜂群來襲，電網撐得了幾分鐘？ - 想想Thinking Taiwan - 想想台灣，想想未來 - 想想論壇",
     "source": "想想論壇",
     "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zelVodzh2ZjVwVEMybV92Z1dwVWNQaHdlSnQ0M1lBR2FLay1VNjZaejl2b19DOF9aelJqWWFiS2Fxa3BoUm90a0pjU0R1eXhBWmJGSkMxRng?oc=5",
@@ -79,22 +129,6 @@
     "text": "Taiwan to Hold Live-Fire Military Exercises Next Week With US-Made Tanks - Latin Times",
     "source": "Latin Times",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORUpxV3NZQmd2WXV4YVQ3aEhycEVVX3Y3a2o0Tmcwc2J6N2lhdmVYdHBka2luUi1qbmVVb0xoNGlHcTUwbGJ1X05aMVBLNHVuNjJhWDh0UkRXV25JYW91d0NxUC01NjdCZjV1QmRSOWFFczBma3poeWk5M2hmWFZEZU5mMlUxZw?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
-    ]
-   },
-   {
-    "text": "Taiwan stages live-fire drills in Penghu - Taiwan News",
-    "source": "Taiwan News",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zT2hiZDJuNGR2S1JPT2JKdTdTaHBILU9SUVFSaWZHalJMejJLZl9WY0Y5bDZIaFZ6U3RabUExYktWcHdBUlc0YXJLRXZjOVk3UGJKbzBEcS0?oc=5",
     "level": "yellow",
     "why": "Taiwan Strait escalation or major exercise",
     "targets": [
@@ -135,6 +169,16 @@
     "why": "CISA advisories: critical infrastructure advisory",
     "targets": [
      "US"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en HikCentral Professional de Hikvision",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-hikcentral-professional-de-hikvision",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
     ]
    },
    {
@@ -180,17 +224,27 @@
     "level": "yellow",
     "why": "Cyber attack attempt on energy infrastructure reported",
     "targets": [
-     "GB"
+     "US"
     ]
    },
    {
-    "text": "UK NCAP: A New Era of Collective Defence - Palo Alto Networks",
-    "source": "Palo Alto Networks",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1VSRmJPdlVYVWN6d3hVRktQZUdqWmpuZlp4aENkMjBQZm1GdTBsbHBGX1A3NTlQMnZQZDBQdmQybWFXdVdIUEpBeVBoVjVZOG5CeS1XY25ULWhseVB1SHJONTRSRVc1aF9DZkgzUlZSOWdFNURjbllmVU9fMHJtckplMmVSMU5DSjFBeHJ4NA?oc=5",
+    "text": "'Dune: Part Three' is a sandworm-sized disappointment – Review - USA Today",
+    "source": "USA Today",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORFM0elRzN21OalVmaDFGTnpuWWpiTnoyandoQXhFaHRVQW45Q1JSdk5aSE56QVc5MWZtMGZxS00yVkgzYjY2SmRxUmcxZTAwNUxvODZjSDJwVEt3bVRhY2FEU2trUkNyQ2ItLW8ydS1oR053RkEwd2dQRG45N2Vvcy1mVUd5UlNPWUZmTUZ3a1EwRm1adDZTS0ZKQlY4MnBvWkpQOG51dld4anNRYXVvV3dR?oc=5",
     "level": "yellow",
     "why": "State hacking group linked to infrastructure in this country",
     "targets": [
-     "GB"
+     "US"
+    ]
+   },
+   {
+    "text": "Dragos says July's water utility hacks came in two waves, with new malware - MLQ.ai",
+    "source": "MLQ.ai",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlJESVpiajkzRXFFZENUV2M1LWFWa2Z5WmpqUFpQdnVITVhkdW9rQXY0dHl4WWNpTGh6cVF4WWN2blVNdGM2blBMaG1TalRYNm1yamdJOVlMVjFpdWNzdHdUblZyS1dycVdFOE9XMTZyR3ZlVWxnS05oZFNVTjNhWjctSDdjV0Yzdm04ZzRqNWpDNlhqaFlKRw?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "US"
     ]
    },
    {
@@ -240,13 +294,43 @@
     ]
    },
    {
-    "text": "Electrum to build 467 MWh of BESS at Energa sites in Poland - Solarbytes",
-    "source": "Solarbytes",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSHFEU053NVZ6QWNWVi1UUjVYWmZFUzNoZXE5Tm02Vlg4elRwZWdTY3VhS1ZmcTJ1azVjSHZHXzl0Q1VUd0QzMXgxdzZVUTFPUXdaalp1QWZaNGRRandkNzhZOXhuUldsaW15QkR0VVV0YnRGTXJQN1Q3bjBTc3FzV29GN2pNMTd0ajFxcW0ydTJVbXMwTlhmVUhRbE1saVd3SnE1dUdQVmRpbFpqTDI1RkJBdzd2NEhsZzhRWWJhMEw2RUds?oc=5",
+    "text": "Boletín de seguridad de Siemens: diciembre de 2026",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-siemens",
     "level": "yellow",
-    "why": "State hacking group linked to infrastructure in this country",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
     "targets": [
-     "PL"
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de METZ CONNECT",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-metz-connect",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Wiesemann & Theis",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-wiesemann-theis-0",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Schneider Electric",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-schneider-15",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
     ]
    },
    {
@@ -296,13 +380,12 @@
    "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
    "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
   },
-  "checkedAt": "2026-12-11T01:31+00:00",
-  "sourcesChecked": 884,
+  "checkedAt": "2026-12-11T10:08+00:00",
+  "sourcesChecked": 886,
   "sourceErrors": [
    "ASD's ACSC alerts: TimeoutError",
    "ASD's ACSC advisories: TimeoutError",
-   "INCIBE-CERT avisos: TimeoutError",
-   "INCIBE-CERT avisos SCI: TimeoutError"
+   "News CL: HTTPError"
   ]
  },
  {
