@@ -8,29 +8,26 @@
    "US": "yellow",
    "FR": "yellow",
    "ES": "yellow",
-   "PT": "yellow",
    "TW": "yellow",
    "AU": "yellow",
    "JP": "yellow",
    "PH": "yellow",
    "KR": "yellow",
    "NZ": "yellow",
-   "SG": "yellow",
-   "IT": "yellow"
+   "GB": "yellow"
   },
   "regions": {},
   "eu": "green",
   "headline": "Reported cyber disruption of the power grid",
   "items": [
    {
-    "text": "Blackout in mare aperto, gli Usa accusano Teheran - CyberSecurity Italia",
-    "source": "CyberSecurity Italia",
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRzZ2RnJWOGxlZzNLSTM3Vmx6Y1ljRTBBTjBEUWtJWUVGSlYtMVhZd2E1NjRyV21uclpjSlM2dTktemctMWE1T2x2NFU3czlnemhkZ3k4RG9GV2dUUHFMdlNzd0lIYldJZV9iZHVzLTZ4T1FSWmJMTFltY0tuVTc5MU9fM2I4SXZUcC1OVmZCV3NLMEo1bzIzZGNFWmNQT01Bb3IzTGJmTWNYODBnN3pEeEphZ0JwbnNwakNiUU1QNzMwMFN5TFBocUQ3SzJiR1ZwQ3ZWYVk0SnQtY2VUUS1kUEhuQXB2d3F6Ykhtd243TFRsa1ZzS1NydQ?oc=5",
+    "text": "UK says it could bring back homing pigeons to survive cyber blackouts - Cybernews",
+    "source": "Cybernews",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LdjlmTjZPUFo5ZXhxSFJhZUo2S2F4RE9hcXlwdEk3bEs0Q0dfUkpuS0V1WlU1WlBlYU5seDhaOEs3bC1oV202M29LZmpfSHpNODdBVzI0TjY5T3VCUWIzanljdFg?oc=5",
     "level": "orange",
     "why": "Reported cyber disruption of the power grid",
     "targets": [
-     "US",
-     "IT"
+     "GB"
     ]
    },
    {
@@ -130,22 +127,6 @@
     ]
    },
    {
-    "text": "Taiwan stages live-fire drills in Penghu - Taiwan News",
-    "source": "Taiwan News",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zT2hiZDJuNGR2S1JPT2JKdTdTaHBILU9SUVFSaWZHalJMejJLZl9WY0Y5bDZIaFZ6U3RabUExYktWcHdBUlc0YXJLRXZjOVk3UGJKbzBEcS0?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
-    ]
-   },
-   {
     "text": "Systerel S2OPC",
     "source": "CISA advisories",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
@@ -183,42 +164,6 @@
     "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
     "targets": [
      "ES"
-    ]
-   },
-   {
-    "text": "China says ends two-day Taiwan drills with simulated strikes on key ports, energy sites - Sydney Times",
-    "source": "Sydney Times",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd2dnYzl3Mzh0N0M2M3FoMDZCWGJFOTVwVk9FQjhTR1lHZk9laDVpZ0lMRkRfZjZXWkVqSGctUGM4VndTZk9tU2VYTFB2VTU2cG5GZHMzTmotUTViWHpGZ3Bvb3dWYUo0OGtwRW9HUndIRDVLenAwSldhTTFsNWstLTRySHpRWXN0Qm1QaHg2cUFOTUgwZmVQZmItbVNiQnhyMlRUOWpQTHJhaVhOWDJLU2VaVHVVc3VDU0YybHJobnV1ajNqeGdpekp4QUU3NnBqSUFPRA?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
-    ]
-   },
-   {
-    "text": "Shai-Hulud Lands In The World Of Bricks: All About The LEGO ‘Dune’ Sandworm Set - AugustMan Singapore",
-    "source": "AugustMan Singapore",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEdCMXU2azFzV25uWnBrRjdZeWQxV0pYZVVHME8xVlg2dTVpaWRFVXpfbWh1bUJOUkhXU3FOQU81blBReWduZGhjNDJaclZna183OWVTdXA3eDAyWU5md1I3OW0ySHh1NDdtMTNWNjVIT1NIdHB0WUhiY2ZsWVhjS3VhREY0Ql84VUFxYmg5TnlMUThRZHptTzE3M1RkallRTExZTXBKQ2hGeDFUdW53WlZtOXVnZlXSAbcBQVVfeXFMTTBHQjF1Nmsxc1dublpwa0Y3WXlkMVdKWGVVRzBPMVZYNnU1aWlkRVV6X21odW1CTlJIV1NxTkFPNW5QUXlnbmRoYzQyWnJWZ2tfNzllU3VwN3gwMllOZndSNzltMkh4dTQ3bTEzVjY1SE9TSHRwdFlIYmNmbFlYY0t1YURGNEJfOFVBcWJoOU55TFE4UWR6bU8xNzNUZGpZUUxMWU1wSkNoRngxVHVud1pWbTl1Z2ZV?oc=5",
-    "level": "yellow",
-    "why": "State hacking group linked to infrastructure in this country",
-    "targets": [
-     "SG"
-    ]
-   },
-   {
-    "text": "Portugal hit by cyberattacks targeting Justice Ministry and largest water utility - Escudo Digital",
-    "source": "Escudo Digital",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ1IxclplMTF6c01ObVdsRDhsTmt2Y3FMSy1wRU5BaXBVd0dLTDRjSXFMSEpiMlFxU3A3dkNyMnJtTTJoRE40eUJ6Q2lSY0NsMmRhTjRhOTdLaWxFSE5PSjFVZ2l4U3RJWldreTdwV1ExaGlqYUNjMktTMVpYclNCTHgxczdCOGhMcmlVTkRjaWFlNmNJQXhicjFjNTVtVWJQWEpZTENvQkdfdVNqTEk5aXZjSGxubnl5N283cVRiVmd1Z1lvREVJZ3U2SDFCdw?oc=5",
-    "level": "yellow",
-    "why": "Cyber attack attempt on energy infrastructure reported",
-    "targets": [
-     "PT"
     ]
    },
    {
@@ -308,11 +253,16 @@
    "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
    "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
   },
-  "checkedAt": "2026-12-12T01:28+00:00",
-  "sourcesChecked": 892,
+  "checkedAt": "2026-12-12T10:29+00:00",
+  "sourcesChecked": 845,
   "sourceErrors": [
    "ASD's ACSC alerts: TimeoutError",
-   "ASD's ACSC advisories: TimeoutError"
+   "ASD's ACSC advisories: TimeoutError",
+   "News ZA: HTTPError",
+   "News FR: HTTPError",
+   "News BE: HTTPError",
+   "News DK: HTTPError",
+   "News JP: HTTPError"
   ]
  },
  {
