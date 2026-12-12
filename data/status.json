@@ -1,6 +1,6 @@
 {
- "id": "2026-12-11",
- "date": "2026-12-11",
+ "id": "2026-12-12",
+ "date": "2026-12-12",
  "auto": true,
  "level": "green",
  "countries": {
@@ -14,25 +14,13 @@
   "PH": "yellow",
   "KR": "yellow",
   "NZ": "yellow",
-  "PL": "yellow",
   "SG": "yellow",
-  "GB": "yellow",
   "IT": "yellow"
  },
  "regions": {},
  "eu": "green",
  "headline": "Reported cyber disruption of the power grid",
  "items": [
-  {
-   "text": "UK cyber blackout fears revive homing pigeon backup - Cybernews",
-   "source": "Cybernews",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LdjlmTjZPUFo5ZXhxSFJhZUo2S2F4RE9hcXlwdEk3bEs0Q0dfUkpuS0V1WlU1WlBlYU5seDhaOEs3bC1oV202M29LZmpfSHpNODdBVzI0TjY5T3VCUWIzanljdFg?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "GB"
-   ]
-  },
   {
    "text": "Blackout in mare aperto, gli Usa accusano Teheran - CyberSecurity Italia",
    "source": "CyberSecurity Italia",
@@ -45,13 +33,13 @@
    ]
   },
   {
-   "text": "Reino Unido lança plano contra ciberataques e medo de apagão total; ministro fala em \"acerto de contas nacional\" - bra1.com.br",
-   "source": "bra1.com.br",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNUjZqTW52VUNCMTRoUGZzdHZLc2RibjFaekhDSGRNbjBXVm1PN3lxRndIZ0NKWWpHcjFGaVVONENGR2FIWDhtWW94cmdLQ0Z6dzlmWEJEV1RCOHlhN3YwVG1HS0lfbUJpeTlFUHpxal9ibzhyMGpvWWtIYTN0b1JUWXpqTFRpYkUwMThUOTUzOFpJTkk5ZnhlNV9renN1Q3lPT01ZRmRzbHgwdFR0RkR1b0VwMWdQMGEzNkJxWGk5bExMUm1qSGFDRUROdUludWkwQUNZbllfMzhjZVVuczcxVmlTbnRlV09aN25ZQVVEcDVJUVZ3ZzNrUldINA?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
+   "text": "LA utility shuts down bill payments after cyberattack scare - AOL.com",
+   "source": "AOL.com",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QcTdaWl85OHpGR1UxU3ZiY0xzcFg0b18wMW44eUc4bkxHazVRd05ITDFoV1cwSHRRZm5nYVM2MTAxUkx2R1FZTlR3STdrZVNtZWtIMnNROFpHbEw4OUJXWnJQZHBxbjJVTGtRTVpyb204aG9BR0RvZFRB?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
    "targets": [
-    "PT"
+    "US"
    ]
   },
   {
@@ -141,6 +129,22 @@
    ]
   },
   {
+   "text": "Taiwan stages live-fire drills in Penghu - Taiwan News",
+   "source": "Taiwan News",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zT2hiZDJuNGR2S1JPT2JKdTdTaHBILU9SUVFSaWZHalJMejJLZl9WY0Y5bDZIaFZ6U3RabUExYktWcHdBUlc0YXJLRXZjOVk3UGJKbzBEcS0?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
    "text": "Systerel S2OPC",
    "source": "CISA advisories",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
@@ -181,16 +185,6 @@
    ]
   },
   {
-   "text": "Shai-Hulud Lands In The World Of Bricks: All About The LEGO ‘Dune’ Sandworm Set - AugustMan Singapore",
-   "source": "AugustMan Singapore",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaklLZ2lzQmJFSDZCQm80NmhhVGRxRGM5aVZ3WjhtSHVQTnE3dW51TFNVSnpQZmZkOVpOLTYycFBqOGd4NTc0cm1TeTZiX1Y2bXlIaFBWMjdzakhQRTVEZWx6SzRjSHhRdEFXUUw0WDY5Sm03TVdKX1ZGQnJxYlNINWFUWmk3Z2trLUMyYmcwRWlkRERCWTZzRnRSeFZfb1dIUU9BaG1uXy1VR05EUkZ4Z25R0gG3AUFVX3lxTE0wR0IxdTZrMXNXbm5acGtGN1l5ZDFXSlhlVUcwTzFWWDZ1NWlpZEVVel9taHVtQk5SSFdTcU5BTzVuUFF5Z25kaGM0MlpyVmdrXzc5ZVN1cDd4MDJZTmZ3Ujc5bTJIeHU0N20xM1Y2NUhPU0h0cHRZSGJjZmxZWGNLdWFERjRCXzhVQXFiaDlOeUxROFFkem1PMTczVGRqWVFMTFlNcEpDaEZ4MVR1bndaVm05dWdmVQ?oc=5",
-   "level": "yellow",
-   "why": "State hacking group linked to infrastructure in this country",
-   "targets": [
-    "SG"
-   ]
-  },
-  {
    "text": "China says ends two-day Taiwan drills with simulated strikes on key ports, energy sites - Sydney Times",
    "source": "Sydney Times",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd2dnYzl3Mzh0N0M2M3FoMDZCWGJFOTVwVk9FQjhTR1lHZk9laDVpZ0lMRkRfZjZXWkVqSGctUGM4VndTZk9tU2VYTFB2VTU2cG5GZHMzTmotUTViWHpGZ3Bvb3dWYUo0OGtwRW9HUndIRDVLenAwSldhTTFsNWstLTRySHpRWXN0Qm1QaHg2cUFOTUgwZmVQZmItbVNiQnhyMlRUOWpQTHJhaVhOWDJLU2VaVHVVc3VDU0YybHJobnV1ajNqeGdpekp4QUU3NnBqSUFPRA?oc=5",
@@ -207,6 +201,16 @@
    ]
   },
   {
+   "text": "Shai-Hulud Lands In The World Of Bricks: All About The LEGO ‘Dune’ Sandworm Set - AugustMan Singapore",
+   "source": "AugustMan Singapore",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEdCMXU2azFzV25uWnBrRjdZeWQxV0pYZVVHME8xVlg2dTVpaWRFVXpfbWh1bUJOUkhXU3FOQU81blBReWduZGhjNDJaclZna183OWVTdXA3eDAyWU5md1I3OW0ySHh1NDdtMTNWNjVIT1NIdHB0WUhiY2ZsWVhjS3VhREY0Ql84VUFxYmg5TnlMUThRZHptTzE3M1RkallRTExZTXBKQ2hGeDFUdW53WlZtOXVnZlXSAbcBQVVfeXFMTTBHQjF1Nmsxc1dublpwa0Y3WXlkMVdKWGVVRzBPMVZYNnU1aWlkRVV6X21odW1CTlJIV1NxTkFPNW5QUXlnbmRoYzQyWnJWZ2tfNzllU3VwN3gwMllOZndSNzltMkh4dTQ3bTEzVjY1SE9TSHRwdFlIYmNmbFlYY0t1YURGNEJfOFVBcWJoOU55TFE4UWR6bU8xNzNUZGpZUUxMWU1wSkNoRngxVHVud1pWbTl1Z2ZV?oc=5",
+   "level": "yellow",
+   "why": "State hacking group linked to infrastructure in this country",
+   "targets": [
+    "SG"
+   ]
+  },
+  {
    "text": "Portugal hit by cyberattacks targeting Justice Ministry and largest water utility - Escudo Digital",
    "source": "Escudo Digital",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ1IxclplMTF6c01ObVdsRDhsTmt2Y3FMSy1wRU5BaXBVd0dLTDRjSXFMSEpiMlFxU3A3dkNyMnJtTTJoRE40eUJ6Q2lSY0NsMmRhTjRhOTdLaWxFSE5PSjFVZ2l4U3RJWldreTdwV1ExaGlqYUNjMktTMVpYclNCTHgxczdCOGhMcmlVTkRjaWFlNmNJQXhicjFjNTVtVWJQWEpZTENvQkdfdVNqTEk5aXZjSGxubnl5N283cVRiVmd1Z1lvREVJZ3U2SDFCdw?oc=5",
@@ -214,82 +218,6 @@
    "why": "Cyber attack attempt on energy infrastructure reported",
    "targets": [
     "PT"
-   ]
-  },
-  {
-   "text": "Is my tap water safe after the water utility hacks? What the new research on July's attacks found - Nacionale",
-   "source": "Nacionale",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaVFqR3kxZjZHS3Z4Zi1nblBacWN6SnMzOFFkM2xBVllYUDJTQVR5RW5lbk4xUmd1dkdRejREV1NUcEQxSlRZTXVBazlVMjZ1V0ZTekpZNk5NYk5vNi03WXVteUxHUUVkdEJfV1VSeHhRY2U4d0lYSGdpS2xpaHBaT0thTklwcDZSOVFQZHdsdzdMR08yUFpqaTN5ZnByQ3JUOGhBMVQyX1YyYlZUN3ZaX01B?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "'Dune: Part Three' is a sandworm-sized disappointment – Review - USA Today",
-   "source": "USA Today",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORFM0elRzN21OalVmaDFGTnpuWWpiTnoyandoQXhFaHRVQW45Q1JSdk5aSE56QVc5MWZtMGZxS00yVkgzYjY2SmRxUmcxZTAwNUxvODZjSDJwVEt3bVRhY2FEU2trUkNyQ2ItLW8ydS1oR053RkEwd2dQRG45N2Vvcy1mVUd5UlNPWUZmTUZ3a1EwRm1adDZTS0ZKQlY4MnBvWkpQOG51dld4anNRYXVvV3dR?oc=5",
-   "level": "yellow",
-   "why": "State hacking group linked to infrastructure in this country",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Dragos says July's water utility hacks came in two waves, with new malware - MLQ.ai",
-   "source": "MLQ.ai",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTlJESVpiajkzRXFFZENUV2M1LWFWa2Z5WmpqUFpQdnVITVhkdW9rQXY0dHl4WWNpTGh6cVF4WWN2blVNdGM2blBMaG1TalRYNm1yamdJOVlMVjFpdWNzdHdUblZyS1dycVdFOE9XMTZyR3ZlVWxnS05oZFNVTjNhWjctSDdjV0Yzdm04ZzRqNWpDNlhqaFlKRw?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "U.S. Pacific Commander Warns China's Taiwan Invasion Confidence Grows - 조선일보",
-   "source": "조선일보",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVXZJS09LekxBU2RDTk1SZkR0V3JjZWJRd044YWtINGVBLW44RTdaYjNOZTRsVFA5UUliRUk4NVR0VnA2djJySTBXSUJUcjlqbnBCd04tVTVfeG02dkcwMVdRZDIwMW9QYlNZekNKVUoxbGdUdXlnRGlRZENTT1dnbnp4a0U?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
-   "text": "Hackers behind summer water utility intrusions used automated, low-sophistication malware, cybersecurity firm says - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNVJzT2Myc2pZM0RYVWh3YnJYZGVMOTd5TzlwdkU0Z3RPN0tTREZPQjM1ZXoxYU00akJJYl9VbmtfeTdycVhSN0UzSGZ4RkhaU0RQRzhsSi12bHRBUzZ5X2ZHQVZBSHBub1NHTzF0dkRQYUhFcVN0R3BKNGI5SHFPaVNqckRBcDQzbERfY1FVQmdUYURGdXozUUFVakZrYmRIM1FCRS0zSjN4S1NCaV9vUDdMbVJUajZ1eE5GTy1QbWFZMHlvc25oY0d2SjR6dw?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Electrum wins offshore wind contract for Baltic Power off Poland - Renewables Now",
-   "source": "Renewables Now",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMkdGVmpVVVc4RXZRejU2M1M3NlVGVXN0X3NGN2dFcFozdG5JVnM5eC14U2dyZFlDc1QzQmNwRTJmMWJTS19vbTYya2RCMEVfRVpQakhWYmN6SzFMYm1ESThBRDY1NWhwTUFKb0NKSnBqbEIydkxOQXNOLWdrZnVNRG0xUDBhRGRsMUFjQTdLNXNkMnVLWHZKaEg4eEdBYnl0NDJHNl9XQQ?oc=5",
-   "level": "yellow",
-   "why": "State hacking group linked to infrastructure in this country",
-   "targets": [
-    "PL"
-   ]
-  },
-  {
-   "text": "Dragos says Iran's water utility malware was simple and likely AI-written - Startup Fortune",
-   "source": "Startup Fortune",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWm03NTdiNEdHcVdKbm1DM2R0UXdTU2hCVGpFakg1T0g4WEthck1xM082NGZhNjRLWDZOQkFIMHBlWTM4TEFlVC0tS0pUemgzZ0lhdUN0VHVaUTlVUi10a2hlNFNZeUxURU1pZ3ktdVM0b0Y5STRoX0dQRlJUelhSRndGZ1N4WVNLR3FhSUp4a2J6Yy1LQWk2dndzVEFZWmFHMWc?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "US"
    ]
   },
   {
@@ -379,11 +307,10 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-11T10:08+00:00",
- "sourcesChecked": 886,
+ "checkedAt": "2026-12-12T01:28+00:00",
+ "sourcesChecked": 892,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
-  "ASD's ACSC advisories: TimeoutError",
-  "News CL: HTTPError"
+  "ASD's ACSC advisories: TimeoutError"
  ]
 }

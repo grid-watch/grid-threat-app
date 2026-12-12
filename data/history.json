@@ -1,5 +1,321 @@
 [
  {
+  "id": "2026-12-12",
+  "date": "2026-12-12",
+  "auto": true,
+  "level": "green",
+  "countries": {
+   "US": "yellow",
+   "FR": "yellow",
+   "ES": "yellow",
+   "PT": "yellow",
+   "TW": "yellow",
+   "AU": "yellow",
+   "JP": "yellow",
+   "PH": "yellow",
+   "KR": "yellow",
+   "NZ": "yellow",
+   "SG": "yellow",
+   "IT": "yellow"
+  },
+  "regions": {},
+  "eu": "green",
+  "headline": "Reported cyber disruption of the power grid",
+  "items": [
+   {
+    "text": "Blackout in mare aperto, gli Usa accusano Teheran - CyberSecurity Italia",
+    "source": "CyberSecurity Italia",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRzZ2RnJWOGxlZzNLSTM3Vmx6Y1ljRTBBTjBEUWtJWUVGSlYtMVhZd2E1NjRyV21uclpjSlM2dTktemctMWE1T2x2NFU3czlnemhkZ3k4RG9GV2dUUHFMdlNzd0lIYldJZV9iZHVzLTZ4T1FSWmJMTFltY0tuVTc5MU9fM2I4SXZUcC1OVmZCV3NLMEo1bzIzZGNFWmNQT01Bb3IzTGJmTWNYODBnN3pEeEphZ0JwbnNwakNiUU1QNzMwMFN5TFBocUQ3SzJiR1ZwQ3ZWYVk0SnQtY2VUUS1kUEhuQXB2d3F6Ykhtd243TFRsa1ZzS1NydQ?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "US",
+     "IT"
+    ]
+   },
+   {
+    "text": "LA utility shuts down bill payments after cyberattack scare - AOL.com",
+    "source": "AOL.com",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QcTdaWl85OHpGR1UxU3ZiY0xzcFg0b18wMW44eUc4bkxHazVRd05ITDFoV1cwSHRRZm5nYVM2MTAxUkx2R1FZTlR3STdrZVNtZWtIMnNROFpHbEw4OUJXWnJQZHBxbjJVTGtRTVpyb204aG9BR0RvZFRB?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en PowerPanel Business Edition de CyberPower",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-powerpanel-business-edition-de-cyberpower",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en SkyView HDX EFIS de Dynon",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-skyview-hdx-efis-de-dynon",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en Logger1000A de Sungrow",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-logger1000a-de-sungrow",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en SureLine de Sunhillo",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-sureline-de-sunhillo",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Janitza",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-janitza",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "當AI駭客蜂群來襲，電網撐得了幾分鐘？ - 想想Thinking Taiwan - 想想台灣，想想未來 - 想想論壇",
+    "source": "想想論壇",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5zelVodzh2ZjVwVEMybV92Z1dwVWNQaHdlSnQ0M1lBR2FLay1VNjZaejl2b19DOF9aelJqWWFiS2Fxa3BoUm90a0pjU0R1eXhBWmJGSkMxRng?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "TW"
+    ]
+   },
+   {
+    "text": "Ciberataque en Huatacondo y la seguridad de la red eléctrica - Portal Innova",
+    "source": "Portal Innova",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMkY1WU1KVXk3OWpualcyWU5qUDgwQkVDcGVrMXZDQVRobEwzVTYwbi1tbDRYRWRrS1JtdVpmYkZQWFp5WEI2YUdDX0g4RGhVcG1LWGtjTTItUGhoVnZRMktWZ0pkM1duMXZ1bXZGaHNTdkZydjU4MWRiZURPYXdQSTllVVd5RnFyNmc?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Taiwan to Hold Live-Fire Military Exercises Next Week With US-Made Tanks - Latin Times",
+    "source": "Latin Times",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORUpxV3NZQmd2WXV4YVQ3aEhycEVVX3Y3a2o0Tmcwc2J6N2lhdmVYdHBka2luUi1qbmVVb0xoNGlHcTUwbGJ1X05aMVBLNHVuNjJhWDh0UkRXV25JYW91d0NxUC01NjdCZjV1QmRSOWFFczBma3poeWk5M2hmWFZEZU5mMlUxZw?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Taiwan stages live-fire drills in Penghu - Taiwan News",
+    "source": "Taiwan News",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zT2hiZDJuNGR2S1JPT2JKdTdTaHBILU9SUVFSaWZHalJMejJLZl9WY0Y5bDZIaFZ6U3RabUExYktWcHdBUlc0YXJLRXZjOVk3UGJKbzBEcS0?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Systerel S2OPC",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Sungrow Logger1000A",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en HikCentral Professional de Hikvision",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-hikcentral-professional-de-hikvision",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "China says ends two-day Taiwan drills with simulated strikes on key ports, energy sites - Sydney Times",
+    "source": "Sydney Times",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd2dnYzl3Mzh0N0M2M3FoMDZCWGJFOTVwVk9FQjhTR1lHZk9laDVpZ0lMRkRfZjZXWkVqSGctUGM4VndTZk9tU2VYTFB2VTU2cG5GZHMzTmotUTViWHpGZ3Bvb3dWYUo0OGtwRW9HUndIRDVLenAwSldhTTFsNWstLTRySHpRWXN0Qm1QaHg2cUFOTUgwZmVQZmItbVNiQnhyMlRUOWpQTHJhaVhOWDJLU2VaVHVVc3VDU0YybHJobnV1ajNqeGdpekp4QUU3NnBqSUFPRA?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Shai-Hulud Lands In The World Of Bricks: All About The LEGO ‘Dune’ Sandworm Set - AugustMan Singapore",
+    "source": "AugustMan Singapore",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMEdCMXU2azFzV25uWnBrRjdZeWQxV0pYZVVHME8xVlg2dTVpaWRFVXpfbWh1bUJOUkhXU3FOQU81blBReWduZGhjNDJaclZna183OWVTdXA3eDAyWU5md1I3OW0ySHh1NDdtMTNWNjVIT1NIdHB0WUhiY2ZsWVhjS3VhREY0Ql84VUFxYmg5TnlMUThRZHptTzE3M1RkallRTExZTXBKQ2hGeDFUdW53WlZtOXVnZlXSAbcBQVVfeXFMTTBHQjF1Nmsxc1dublpwa0Y3WXlkMVdKWGVVRzBPMVZYNnU1aWlkRVV6X21odW1CTlJIV1NxTkFPNW5QUXlnbmRoYzQyWnJWZ2tfNzllU3VwN3gwMllOZndSNzltMkh4dTQ3bTEzVjY1SE9TSHRwdFlIYmNmbFlYY0t1YURGNEJfOFVBcWJoOU55TFE4UWR6bU8xNzNUZGpZUUxMWU1wSkNoRngxVHVud1pWbTl1Z2ZV?oc=5",
+    "level": "yellow",
+    "why": "State hacking group linked to infrastructure in this country",
+    "targets": [
+     "SG"
+    ]
+   },
+   {
+    "text": "Portugal hit by cyberattacks targeting Justice Ministry and largest water utility - Escudo Digital",
+    "source": "Escudo Digital",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ1IxclplMTF6c01ObVdsRDhsTmt2Y3FMSy1wRU5BaXBVd0dLTDRjSXFMSEpiMlFxU3A3dkNyMnJtTTJoRE40eUJ6Q2lSY0NsMmRhTjRhOTdLaWxFSE5PSjFVZ2l4U3RJWldreTdwV1ExaGlqYUNjMktTMVpYclNCTHgxczdCOGhMcmlVTkRjaWFlNmNJQXhicjFjNTVtVWJQWEpZTENvQkdfdVNqTEk5aXZjSGxubnl5N283cVRiVmd1Z1lvREVJZ3U2SDFCdw?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "PT"
+    ]
+   },
+   {
+    "text": "Boletín de seguridad de Siemens: diciembre de 2026",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-siemens",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de METZ CONNECT",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-metz-connect",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Wiesemann & Theis",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-wiesemann-theis-0",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Schneider Electric",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-schneider-15",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Schneider Electric Oracle Java SE and OpenJDK",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Hitachi Energy RTU500 series CMU",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "CEFALY Connected",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
+    "source": "CERT-FR SCADA",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+    "level": "yellow",
+    "why": "CERT-FR SCADA: critical infrastructure advisory",
+    "targets": [
+     "FR"
+    ]
+   }
+  ],
+  "actions": {
+   "green": "No material change. Keep supplies rotated.",
+   "yellow": "Strategic warning sign. Top up and rotate water, food and batteries.",
+   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
+   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
+  },
+  "checkedAt": "2026-12-12T01:28+00:00",
+  "sourcesChecked": 892,
+  "sourceErrors": [
+   "ASD's ACSC alerts: TimeoutError",
+   "ASD's ACSC advisories: TimeoutError"
+  ]
+ },
+ {
   "id": "2026-12-11",
   "date": "2026-12-11",
   "auto": true,
