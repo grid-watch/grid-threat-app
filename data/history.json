@@ -1,5 +1,147 @@
 [
  {
+  "id": "2026-12-13",
+  "date": "2026-12-13",
+  "auto": true,
+  "level": "green",
+  "countries": {
+   "US": "yellow",
+   "FR": "yellow",
+   "IN": "yellow",
+   "JP": "yellow",
+   "GB": "yellow"
+  },
+  "regions": {},
+  "eu": "green",
+  "headline": "Widespread blackout reported",
+  "items": [
+   {
+    "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
+    "source": "Herald.Wales",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+    "level": "orange",
+    "why": "Widespread blackout reported",
+    "targets": [
+     "GB"
+    ]
+   },
+   {
+    "text": "【病院、銀行、水道システム、電力網】ビル・ゲイツ氏が警告 「来年はサイバー攻撃の件数が高い水準になる。毎週何かが起きるだろう。重要なデータを失ったり、事業停止に追い込まれたりする企業が出る恐れがある」 | Tweeter BreakingＮews－ツイッ速！ - Howl.Link",
+    "source": "Howl.Link",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8yRGJrMk8yMXR3TWUtREM1emdRTkFaTE5ESnlfVHM5QWNXcXBqSkFvcGdObjREWmF5Y2pj?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "JP"
+    ]
+   },
+   {
+    "text": "LA utility shuts down bill payments after cyberattack scare - NewsNation",
+    "source": "NewsNation",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONlFBMmM1M1FlSFA4ZTEwMnFTVWhmS3R6cFpJNlAxVktCVlZYeE1ac2hSUHpLTU9CakFuZnhpR0o5eENMQjJaMmxFM3J1MmlfTGZtX21JRjJzLW1xNklpaTBLaXpjcm5rMENvTWtPZnFZTFB3UV94NTdYNTRZVDR2Q09QUnIzbHlyNWlN0gGQAUFVX3lxTE1aZzlPTUlLeEpkUzZ1clFyYTR5bVpvUmhCU2Q2dzRUa0s4MmJuMklRN0k3a1pDdHdoQ3VOMXBESy1ZejRCaXVObTRvV0FjQ1I0R1lodXNBNDdnZ0xvN1g3QXRwUXItdTd2R2NsWXlhcWxUczlfMWVkVHJUbWV0czJQLVllaWFxdmg0NThyb0JyZQ?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Microsoft's president says AI could cause a major cyberattack on the power grid within 60 days - TechSpot",
+    "source": "TechSpot",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVWtXUlYyVzY4akk4R3EwYkZBYlJlNlBZLVVfM3JKOTZpNHM5Mll4TGNnOGlHWUtmMkJFQWRkTkNsRWVHcWExNjlqZHNKRTV6TG9SWFMzTDVvVVRVX1E2VGNwaEZwUmoxV2p1d1ltZXBnUTlHVkxwaDZIWWVuWGJGa1NfSTB1b29rb295blhxRnpGeUFBSXF5dW9UYmp4eGFxM0E?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "IN"
+    ]
+   },
+   {
+    "text": "Systerel S2OPC",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Sungrow Logger1000A",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Schneider Electric Oracle Java SE and OpenJDK",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Hitachi Energy RTU500 series CMU",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "CEFALY Connected",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Multiples vulnérabilités dans les produits Schneider Electric (08 décembre 2026)",
+    "source": "CERT-FR SCADA",
+    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1689/",
+    "level": "yellow",
+    "why": "CERT-FR SCADA: critical infrastructure advisory",
+    "targets": [
+     "FR"
+    ]
+   }
+  ],
+  "actions": {
+   "green": "No material change. Keep supplies rotated.",
+   "yellow": "Strategic warning sign. Top up and rotate water, food and batteries.",
+   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
+   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
+  },
+  "checkedAt": "2026-12-13T00:02+00:00",
+  "sourcesChecked": 842,
+  "sourceErrors": [
+   "ASD's ACSC alerts: TimeoutError",
+   "ASD's ACSC advisories: TimeoutError",
+   "CERT-EU: TimeoutError",
+   "INCIBE-CERT avisos SCI: TimeoutError"
+  ]
+ },
+ {
   "id": "2026-12-12",
   "date": "2026-12-12",
   "auto": true,
