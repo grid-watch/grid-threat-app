@@ -8,7 +8,6 @@
    "US": "yellow",
    "FR": "yellow",
    "IN": "yellow",
-   "JP": "yellow",
    "GB": "yellow"
   },
   "regions": {},
@@ -23,16 +22,6 @@
     "why": "Widespread blackout reported",
     "targets": [
      "GB"
-    ]
-   },
-   {
-    "text": "【病院、銀行、水道システム、電力網】ビル・ゲイツ氏が警告 「来年はサイバー攻撃の件数が高い水準になる。毎週何かが起きるだろう。重要なデータを失ったり、事業停止に追い込まれたりする企業が出る恐れがある」 | Tweeter BreakingＮews－ツイッ速！ - Howl.Link",
-    "source": "Howl.Link",
-    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8yRGJrMk8yMXR3TWUtREM1emdRTkFaTE5ESnlfVHM5QWNXcXBqSkFvcGdObjREWmF5Y2pj?oc=5",
-    "level": "yellow",
-    "why": "Cyber attack attempt on energy infrastructure reported",
-    "targets": [
-     "JP"
     ]
    },
    {
@@ -132,12 +121,11 @@
    "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
    "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
   },
-  "checkedAt": "2026-12-13T00:02+00:00",
-  "sourcesChecked": 842,
+  "checkedAt": "2026-12-13T08:30+00:00",
+  "sourcesChecked": 843,
   "sourceErrors": [
    "ASD's ACSC alerts: TimeoutError",
    "ASD's ACSC advisories: TimeoutError",
-   "CERT-EU: TimeoutError",
    "INCIBE-CERT avisos SCI: TimeoutError"
   ]
  },
