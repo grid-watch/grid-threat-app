@@ -1,37 +1,54 @@
 {
- "id": "2026-12-15",
- "date": "2026-12-15",
+ "id": "2026-12-16",
+ "date": "2026-12-16",
  "auto": true,
  "level": "green",
  "countries": {
   "US": "yellow",
   "ES": "yellow",
-  "GB": "yellow",
   "FR": "yellow",
-  "AU": "yellow"
+  "KR": "yellow",
+  "AU": "yellow",
+  "JP": "yellow",
+  "TW": "yellow",
+  "PH": "yellow",
+  "NZ": "yellow",
+  "GB": "yellow",
+  "BE": "yellow",
+  "IT": "yellow"
  },
  "regions": {},
  "eu": "green",
  "headline": "Reported cyber disruption of the power grid",
  "items": [
   {
-   "text": "Principal Financial Cyberattack: More Major Companies Report 401(k) Blackouts - Forbes",
+   "text": "Blog | Internet a Cuba: blackout, Starlink e hacker tra apagones e reti artigianali - Il Fatto Quotidiano",
+   "source": "Il Fatto Quotidiano",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOODdPb1IzaS1IMWVZaWFQS1VaRDRhN3N1N25FcDdsUzl3MVBsRUozaElYLUM4NkZxYjBibDlyaDJvc2Y2SG9seHd3aGJud3hCaVFRd2lIVGljejlJUTRSUmJOMTVORFNtSzBsRGY4VF9yQXdvSk5QdlVMcWFXdU9LT2xFV1hqOXBSOFlpX2JWVE52aDZSdTJVRU9Kcw?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "IT"
+   ]
+  },
+  {
+   "text": "Meta révèle la raison de la panne d'Instagram, Facebook et WhatsApp et nie avoir été victime d'une cyberattaque - arabcanadanews.ca",
+   "source": "arabcanadanews.ca",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLVdZVmtnV24zWGg3NUZCR1dINm44NGMxVjJMdFNmVUxZaWxsbThvLW1rWHd4NXlQM0laaEJhYXQ0RG5oM2dmdXlnVEk5SGpYaFZZVG9uV3p1N2xGMXUxYndyVGFZVFZVNWVYRU1FNDFndTY5LWdzc3Foem1tYnRobC0zajFEaU16eFlkaExuQ2dIeVJzaXFmNUU4eHdHM0NsZnl5dHR3NXhRaHUxeFNSTVNxMXM2OWRaMmVSLWNDTVllbzVWdmFIZ0U1c0xwNHExY0FmNmNQSTZUNEdfMUE?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "BE"
+   ]
+  },
+  {
+   "text": "More Major Companies Report Retirement-Plan Blackouts After Principal Financial Hack - Forbes",
    "source": "Forbes",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV3hwYVRySDRPYjNyRVlKVURFUmtTVmY5ejFWcVBEWGlUNlVEN3RVQU5wZGl5UjFBUmVHN0g4a2ZkSk5EbGdHbDRUM3RFSGhHRHJ4QmlyYmxCR3U1UmhicFFMOENtY2NhR3NVYkxaVWplejl0QXltV1AzTVVheG5RYlFIVmZsUjdaQWNuaVNYejgzZUhyU0lTTE5OaW1qaUN4a203aFM5Z0NZUHBrNzZDSEp3S1F3ZnBRR0t3VVd5dkNaeEFWLUxJZlZXSDVZT0pNNHlwUg?oc=5",
    "level": "orange",
    "why": "Reported cyber disruption of the power grid",
    "targets": [
     "US"
-   ]
-  },
-  {
-   "text": "Ovintiv Retirement Plan Blackout Triggered by Principal Financial Cyberattack - kalkine.com",
-   "source": "kalkine.com",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN3dlTGcyMGFtU1hqR1F6Rm5xcVRIRUZGLWxuaVNrSXJSZjRoamd4UFY1V3N0Qkp4dTg5OWFuWng0MGpZQTI3Z19qUko0U1dQVTc2NXRpR1Nndm5EcHlLVW9ZZGhzdzVhbnhpRDB3R2U0ZGNzRzNqZ2FKcmw3UnVpR0lQTDNya3FKTXF5X2oydExEeEktYXRmSGk4NGxVX2NNZVk5a2FoWkRNYmQ1SUdpNnVLZ21MRkk?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "AU"
    ]
   },
   {
@@ -65,6 +82,52 @@
    ]
   },
   {
+   "text": "MS, AI 해킹 경고...“60일 내 식량·수도·전력망 마비될 수도” - 한스경제",
+   "source": "한스경제",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzemRaSm1uejl6M1k1b01QaTVqUWpIcXVlY1NJc1p4QTNaY0Z1WjdOb3BCUnhkcTlWaUVyR0EwVjZqMFlFblljMlpYeEVaZWlWdGxYU3V1ZllfYk5EOVpJRjhNZFJLdlNndmdV0gFvQVVfeXFMTTNzUmNoWjRtLUVHazZiTVZ5LVhDVW4wNmZBQy1sWmhEUFhOZUZrd1FrR2ExWlJoZVJrVVpIT3FWS1NnZFJTWEw3dE5OMmlGZC0wUjR6Qk9sd29EVEYtcnk5S1FmRHJCZ0c5NU82aXhF?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
+   "targets": [
+    "KR"
+   ]
+  },
+  {
+   "text": "Evasión de autenticación en GX Works3 de Mitsubishi Electric",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/evasion-de-autenticacion-en-gx-works3-de-mitsubishi-electric",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
+   ]
+  },
+  {
+   "text": "Múltiples vulnerabilidades en productos de Siemens",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-siemens-2",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
+   ]
+  },
+  {
+   "text": "Taiwan energy study projects 250 days of power under blockade conditions - Taiwan News",
+   "source": "Taiwan News",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6SHIyMzJEanczQ09zclBOOG1hcWtQbjBjenk1S1pYelNtNkVLZzQwTk9TQWFsMWFCRjhsUlRKZnhVN09EQjV2SUhVYUI2N1lueVBmaENrejU?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
    "text": "Comment le réseau électrique britannique a frôlé le black-out face aux hackers russes - Génération NT",
    "source": "Génération NT",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOUFRM1pMSGFuMmhuTW1kdXJwM0FhUTZXMXpIb0VOODhKekkxaFNqMFBRTnl3Uy1Yc0RIZUN3N1Bpd3hFRTlpRUtkVWdWR1NTVFdsS2JnTUpkdkp2dWtCRG5Ud2VtUDJSbHBDVmxSN2llUmMyMEJUZ3ZVVEZLVjdYOW9PZlM2ZTJDc0E0R0xMVmtKblZrTGfSAZsBQVVfeXFMTUh1b01LZzNOenRZaTJLSU13YWhQcFkzckVfeXEwc19YRmlyajBIY0J1U3pOcklrX3Bmd3F4YXpDZjFLRVVldzRwYWRTS2xzdTBvUmVPRk1qLUl5LXYzQzRfX1lCRHpwbzVuS3hLbUU4cWl4eXRRbGFVSHRJSTU5MzgtVVZ4ckcwVFo3RUhEUlp3YVRQMFdNQ3hwT2M?oc=5",
@@ -85,17 +148,7 @@
    ]
   },
   {
-   "text": "UK Sanctions Russian FSB Cyber Unit Over Energy Grid Attacks - Oj - Odessa Journal",
-   "source": "Odessa Journal",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSS1ETGpsSTYzWUVsdjNFM2xuOEtQWW01eWI4dUI3V0FmMmNIQVQ4V1ZKSjZMeEJTamxHTTBIczdGb20takN6RGVhcXZPamR4NXY4X0EtNjVLNXpIMk9XZWpDZ1RWamdjTnY0ZWg2TUN6NVJjaGdLMi1tVnJvZHA1b19XRmlXc0dDalpWbnNpQzF0cUVfaThZOHNFV1l2aFg5?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "GB"
-   ]
-  },
-  {
-   "text": "Inyección de código en FactoryTalk Services Platform de Rockwell Automation",
+   "text": "[Actualización 15/12/2026] Inyección de código en FactoryTalk Services Platform de Rockwell Automation",
    "source": "INCIBE-CERT avisos SCI",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/inyeccion-de-codigo-en-factorytalk-services-platform-de-rockwell-automation",
    "level": "yellow",
@@ -213,56 +266,6 @@
    "targets": [
     "ES"
    ]
-  },
-  {
-   "text": "Múltiples vulnerabilidades en productos de METZ CONNECT",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-metz-connect",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "Múltiples vulnerabilidades en productos de Wiesemann & Theis",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-wiesemann-theis-0",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "Schneider Electric Oracle Java SE and OpenJDK",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Hitachi Energy RTU500 series CMU",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "CEFALY Connected",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
   }
  ],
  "actions": {
@@ -271,11 +274,10 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-15T05:01+00:00",
- "sourcesChecked": 919,
+ "checkedAt": "2026-12-15T14:57+00:00",
+ "sourcesChecked": 933,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
-  "ASD's ACSC advisories: TimeoutError",
-  "INCIBE-CERT avisos: TimeoutError"
+  "ASD's ACSC advisories: TimeoutError"
  ]
 }
