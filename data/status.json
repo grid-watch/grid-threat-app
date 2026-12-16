@@ -2,7 +2,7 @@
  "id": "2026-12-16",
  "date": "2026-12-16",
  "auto": true,
- "level": "green",
+ "level": "yellow",
  "countries": {
   "US": "yellow",
   "ES": "yellow",
@@ -14,11 +14,14 @@
   "TW": "yellow",
   "PH": "yellow",
   "NZ": "yellow",
-  "GB": "yellow",
+  "CA": "yellow",
   "BE": "yellow",
-  "IT": "yellow"
+  "IT": "yellow",
+  "GB": "yellow"
  },
- "regions": {},
+ "regions": {
+  "AU-QLD": "orange"
+ },
  "eu": "green",
  "headline": "Widespread blackout reported",
  "items": [
@@ -63,23 +66,23 @@
    ]
   },
   {
-   "text": "Panne Microsoft Azure : sans cyberattaque, qui va payer la facture ? - Economie Matin",
-   "source": "Economie Matin",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmtfQUlUX2dUX3BZUmlvd2Q4ZExtMmVESFZBZ3BvMmYxNUJVSHBCeUtKVmlzeVpqelMtV0h2RmIyX2haSmNmd19xbXFNSmFLNGRHa1R4SjVuMlgycExoc0hqcjlsekl5ZXlrdVQ4Mk5wLTlTczRtcTN5SlhXckZ0WlBYcVNlRlFlUzE4bmJudw?oc=5",
+   "text": "Non-credible contingency event - QLD region - 16/12/2026 [POWER SYSTEM EVENTS]",
+   "source": "AEMO",
+   "url": "https://nemweb.com.au/Reports/CURRENT/Market_Notice/NEMITWEB1_MKTNOTICE_20261216.R147311",
    "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
+   "why": "AEMO notice: load shedding or actual LOR3 (grid emergency)",
    "targets": [
-    "FR"
+    "AU-QLD"
    ]
   },
   {
-   "text": "España y el riesgo de apagón: las autoridades advierten del peligro de un ciberataque que paralice el país ... - OkDiario",
-   "source": "OkDiario",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOczFYNXREdllSV0dUWlVUT1pLOS02NjBTeFhLUUZkWjJrMHA5WVhadS0zZGtzRU8xeGpZbXB6ZU1XTGRWZ3JoLWV6VlFudl80NGp0RDNDcm5mazlDS3piZUFzcjBrOXE3SGFVcjliMEpQYUdmMWNkb1pKT3ZFNktadk0yeWgxcFZiMFV0Y2JzWEZTRmxSRFRCUlJ4Vm1BUUJTcHF3VHQ0UlRNVFFQX0EtOGw1R28wNDNIVjYyOS1Bak1TNFFudEQ5MTUtM2FtejNmNTBWbXBLZ9IB3AFBVV95cUxOM1pYNGtvR3RlV0FMQnZhVmNnQXM2MDZfeG5RTXZBYnR0WXE3T0NJaENJTXYtcEtmRjE5WmhRUGEwWGpQRXF1RUN1LVBZZDgwZkhTdktGS28zQmx1YjdvSXMzSzM5UXIxR2Y2eTZOdzE5VGw1Mi0xUFRyTXhGMnF2QVpOclEwelFOdUczSk5SZll0ampTNEdaY2Q3MUVrWnBEUElzQ0JVemNpYVBpanpIcFlhNDI2a0ZIV0N2UnNOVGszenVYNENyOVBOWHdGOE5VREVDM2Y4M3VUMUoz?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
+   "text": "What is Salt Typhoon, the Chinese hacking group in Canada's cyber threat report? - Nacionale",
+   "source": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPODRmeEJuUUhHblZUUlprZ1M5eklJNUlKd19rWGdvTHZ6UDgtUTVsS053V05vUWJHMU9xYzBXUXJNTkMxY08zT1NNZUl6SllYajFTZkdoRURIMkFnTlBkOHBqcVJhYUlCVGNLUldlWk1IYXhPRzdoeksxSExVQ2NycU56QjJJNjg4TjlYc0dueFJrcS1oUVctZE9SdE9VZjVfWUdkVkpCQTlGVnJu?oc=5",
+   "level": "yellow",
+   "why": "State hacking group linked to infrastructure in this country",
    "targets": [
-    "ES"
+    "CA"
    ]
   },
   {
@@ -195,7 +198,7 @@
    ]
   },
   {
-   "text": "Evasión de autenticación en GX Works3 de Mitsubishi Electric",
+   "text": "Omisión de autenticación en GX Works3 de Mitsubishi Electric",
    "source": "INCIBE-CERT avisos SCI",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/evasion-de-autenticacion-en-gx-works3-de-mitsubishi-electric",
    "level": "yellow",
@@ -258,16 +261,6 @@
    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
    "targets": [
     "ES"
-   ]
-  },
-  {
-   "text": "FSB Centre 16: Britain accuses Russia of energy attack - SecNews.gr",
-   "source": "SecNews.gr",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9KbExxajM3VWJ4RVR3dTZEdEVZNzFmdEtIZXIxbDdaZDZNZVRyQUxpS09GTE1hQW56N1YzT09IN0ktS1JMRWIzb01GU2RiYVlUWm5fS0tBSU5heW5oZmtIYzNrU0VWRk9zVHBOV0E1eXVmdE1tbkNWRGhR?oc=5",
-   "level": "yellow",
-   "why": "State hacking group linked to infrastructure in this country",
-   "targets": [
-    "GB"
    ]
   },
   {
@@ -377,8 +370,8 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-16T03:42+00:00",
- "sourcesChecked": 934,
+ "checkedAt": "2026-12-16T09:10+00:00",
+ "sourcesChecked": 931,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError"
