@@ -7,6 +7,7 @@
   "US": "yellow",
   "ES": "yellow",
   "FR": "yellow",
+  "PT": "yellow",
   "KR": "yellow",
   "AU": "yellow",
   "JP": "yellow",
@@ -19,8 +20,18 @@
  },
  "regions": {},
  "eu": "green",
- "headline": "Reported cyber disruption of the power grid",
+ "headline": "Widespread blackout reported",
  "items": [
+  {
+   "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
+   "source": "Herald.Wales",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+   "level": "orange",
+   "why": "Widespread blackout reported",
+   "targets": [
+    "GB"
+   ]
+  },
   {
    "text": "Blog | Internet a Cuba: blackout, Starlink e hacker tra apagones e reti artigianali - Il Fatto Quotidiano",
    "source": "Il Fatto Quotidiano",
@@ -52,16 +63,6 @@
    ]
   },
   {
-   "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
-   "source": "Herald.Wales",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
-   "level": "orange",
-   "why": "Widespread blackout reported",
-   "targets": [
-    "GB"
-   ]
-  },
-  {
    "text": "Panne Microsoft Azure : sans cyberattaque, qui va payer la facture ? - Economie Matin",
    "source": "Economie Matin",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmtfQUlUX2dUX3BZUmlvd2Q4ZExtMmVESFZBZ3BvMmYxNUJVSHBCeUtKVmlzeVpqelMtV0h2RmIyX2haSmNmd19xbXFNSmFLNGRHa1R4SjVuMlgycExoc0hqcjlsekl5ZXlrdVQ4Mk5wLTlTczRtcTN5SlhXckZ0WlBYcVNlRlFlUzE4bmJudw?oc=5",
@@ -79,6 +80,108 @@
    "why": "Reported cyber disruption of the power grid",
    "targets": [
     "ES"
+   ]
+  },
+  {
+   "text": "M1A2Ts, helicopters demonstrate marksmanship during live-fire exercises - Focus Taiwan",
+   "source": "Focus Taiwan",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKajRaekNnaFFZRklxYVJZc1I2ek5mMHd0LTE3WlBNQ3cwUkJRQUpuS1FraUxmbUI1UUtiYlVDc1hNQ291NTNwbW9iMU9Xcmc?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "M1A2T Abrams tanks gear up for live-fire drills - Focus Taiwan",
+   "source": "Focus Taiwan",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qX1JSWDBHRUJ0M1B4eThQRlZzd1ZERHBJM1E5M2FPTHNvODZuLW5QeUp2WUxjbnJyVUdKdVNBNmtqUUlhU0Nja2drZkNWbVE?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "A guerra que corre pela rede elétrica: por que hackers miram usinas e distribuidoras - CidadeVerde.com",
+   "source": "CidadeVerde.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHBEbWxUdS1ia1U1aFNzZVJHbGh5Uko0Y1ZEbHlVWGZIVjhpbGxocmVNbkhkQzBnZGNITzYwTXZIMHRROGdNUDJ2MElGMUJaaktueUZRV05RYVRQU3RZZnJKdHVkOUpyX3hsbU9aaEpUY3pya1FkX0UtSkpIYVlwcDNjS2tjdEZTSUZZWElKaVA1QjN6T0JWaldaMkxEb3lYdnh0WHhmRFo1YjFsVVNHaUtGQ2FMemxXVmhRREVqN0Nib096cmc?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
+   "targets": [
+    "PT"
+   ]
+  },
+  {
+   "text": "Schneider Electric PowerLogic Engineering Suite",
+   "source": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+   "level": "yellow",
+   "why": "CISA advisories: critical infrastructure advisory",
+   "targets": [
+    "US"
+   ]
+  },
+  {
+   "text": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+   "source": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+   "level": "yellow",
+   "why": "CISA advisories: critical infrastructure advisory",
+   "targets": [
+    "US"
+   ]
+  },
+  {
+   "text": "Schneider Electric Google Brotli Decoder",
+   "source": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+   "level": "yellow",
+   "why": "CISA advisories: critical infrastructure advisory",
+   "targets": [
+    "US"
+   ]
+  },
+  {
+   "text": "Advance Care IP Nurse Call System",
+   "source": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+   "level": "yellow",
+   "why": "CISA advisories: critical infrastructure advisory",
+   "targets": [
+    "US"
+   ]
+  },
+  {
+   "text": "Siemens SICAM FCM Configurator",
+   "source": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+   "level": "yellow",
+   "why": "CISA advisories: critical infrastructure advisory",
+   "targets": [
+    "US"
+   ]
+  },
+  {
+   "text": "Mitsubishi Electric GX Works3",
+   "source": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+   "level": "yellow",
+   "why": "CISA advisories: critical infrastructure advisory",
+   "targets": [
+    "US"
    ]
   },
   {
@@ -274,8 +377,8 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-15T14:57+00:00",
- "sourcesChecked": 933,
+ "checkedAt": "2026-12-16T03:42+00:00",
+ "sourcesChecked": 934,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError"
