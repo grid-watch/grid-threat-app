@@ -8,25 +8,45 @@
    "US": "yellow",
    "NL": "yellow",
    "PT": "yellow",
-   "KR": "yellow",
    "AU": "yellow",
    "JP": "yellow",
    "TW": "yellow",
    "PH": "yellow",
+   "KR": "yellow",
    "NZ": "yellow",
    "CA": "yellow",
    "CH": "yellow",
-   "FR": "yellow",
-   "BE": "yellow",
+   "FR": "orange",
    "IT": "orange",
    "GB": "yellow"
   },
   "regions": {
-   "AU-QLD": "orange"
+   "AU-QLD": "orange",
+   "AU-NSW": "orange"
   },
   "eu": "green",
   "headline": "Reported cyber disruption of the power grid",
   "items": [
+   {
+    "text": "Le PDG de Principal Financial déclare qu'il y a des signes d'IA dans la cyberattaque à l'origine de la panne de 12 jours. - Quartz en Français",
+    "source": "Quartz en Français",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DWW1NM0l2NEhsMzlnQ05ybUlRTmhsTlF3RThWaE5wNkFZb2NBc19HSC0zbm8wU1BIZmhLeHB6VjNmZXMtVGloUWl2N0ZNeWdYVE1kQ2lLYUJTRGM4NVFVdEczWHJSNEZEVWlJbno1bHJxanJUQnJyVWxR?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "FR"
+    ]
+   },
+   {
+    "text": "Netbeheerder Stedin ziet forse toename van cyberaanvallen. ‘We moeten ons massaal voorbereiden op een stroomstoring van 72 uur’ - Trouw",
+    "source": "Trouw",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOMkVJdHpqdXdWZzZZVk9GTDZlZzlVSndZTHR4eXU3bUpaWW9WLTJfc2dyM2Q4N09EellUWktPWGpSemVrTG04amM2OEYwNDNreEpEanRkdVZRcm1ibkthTTJQOXYwWFdYYTFyc3ZNS2VwYzdmOEJSNnV3Qk4xSEJOVjFwX3BRYVpRUWEtYTFRLVBheUpnM3JoS1QxSF9xNDlyRi1CaWNablU5OWJRTUNFQm9Pc2J0VVI0VlViZU8zMUlWWkJoc0h4NGlZMk1ZQzFuUDk5WFFxZERrcnlmV1VkREFMUHhYSTJhcGtaSExWV0VuYVctTVZWWF9VMjR2NnZ5eDZBZFRaN2g?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "NL"
+    ]
+   },
    {
     "text": "une cyberattaque provoque des pannes - La Télé",
     "source": "La Télé",
@@ -35,6 +55,16 @@
     "why": "Reported cyber disruption of the power grid",
     "targets": [
      "FR"
+    ]
+   },
+   {
+    "text": "Attempted cyber attack forces Feed-in Tariff Register offline - Utility Week",
+    "source": "Utility Week",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPakNxNjNNWE1paUlubXR5cElmbzJQYmhsYVgtOUhOV2ZUS0huRGZ5enFWOVRRM0U1MjR1RUZUVVp4YnRFVHpybHZ4QlRkQzJzSS1SRFhEZ05GQU5LdHJmUWEtdFFrNmdjTHdWM2hvVVpvX0hVdGVTazNYTHdmLTJFZkRXdWJlMFpPeGdEWkN5RnJXd9IBngFBVV95cUxPNktLN0I2c2Nva0NXSjhFcWZwdFZoQ1E2Sk5WMVVLMHlOdExQTXBYZHY5SW9DOGtLX0NuTTdZOGVRUTd4NXFWU1VaUUEwRkMxYVFhWnU0NV93eTJVVlNKY2h6VmFPalNpaDBqaXVIM0RrUjhMQ1pNVTR3dDlNNXBfMEJsVW9LcFA0NlhFMUoyMnhFWGxFeXE2bE5BMTlxQQ?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "PH"
     ]
    },
    {
@@ -78,16 +108,6 @@
     ]
    },
    {
-    "text": "Meta révèle la raison de la panne d'Instagram, Facebook et WhatsApp et nie avoir été victime d'une cyberattaque - arabcanadanews.ca",
-    "source": "arabcanadanews.ca",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLVdZVmtnV24zWGg3NUZCR1dINm44NGMxVjJMdFNmVUxZaWxsbThvLW1rWHd4NXlQM0laaEJhYXQ0RG5oM2dmdXlnVEk5SGpYaFZZVG9uV3p1N2xGMXUxYndyVGFZVFZVNWVYRU1FNDFndTY5LWdzc3Foem1tYnRobC0zajFEaU16eFlkaExuQ2dIeVJzaXFmNUU4eHdHM0NsZnl5dHR3NXhRaHUxeFNSTVNxMXM2OWRaMmVSLWNDTVllbzVWdmFIZ0U1c0xwNHExY0FmNmNQSTZUNEdfMUE?oc=5",
-    "level": "orange",
-    "why": "Reported cyber disruption of the power grid",
-    "targets": [
-     "BE"
-    ]
-   },
-   {
     "text": "Non-credible contingency event - QLD region - 16/12/2026 [POWER SYSTEM EVENTS]",
     "source": "AEMO",
     "url": "https://nemweb.com.au/Reports/CURRENT/Market_Notice/NEMITWEB1_MKTNOTICE_20261216.R147311",
@@ -98,6 +118,26 @@
     ]
    },
    {
+    "text": "Non-credible contingency event - NSW region - 17/12/2026 [POWER SYSTEM EVENTS]",
+    "source": "AEMO",
+    "url": "https://nemweb.com.au/Reports/CURRENT/Market_Notice/NEMITWEB1_MKTNOTICE_20261217.R147321",
+    "level": "orange",
+    "why": "AEMO notice: load shedding or actual LOR3 (grid emergency)",
+    "targets": [
+     "AU-NSW"
+    ]
+   },
+   {
+    "text": "Non-credible contingency event - NSW region - 17/12/2026 - Event 2 [POWER SYSTEM EVENTS]",
+    "source": "AEMO",
+    "url": "https://nemweb.com.au/Reports/CURRENT/Market_Notice/NEMITWEB1_MKTNOTICE_20261217.R147322",
+    "level": "orange",
+    "why": "AEMO notice: load shedding or actual LOR3 (grid emergency)",
+    "targets": [
+     "AU-NSW"
+    ]
+   },
+   {
     "text": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
     "source": "NCSC-NL",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
@@ -105,6 +145,22 @@
     "why": "NCSC-NL: critical infrastructure advisory",
     "targets": [
      "NL"
+    ]
+   },
+   {
+    "text": "How Taiwan learnt from Russia's invasion of Ukraine - and why it hopes SA will help it against China - The Citizen",
+    "source": "The Citizen",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOVEyZWN3WnNGelB2bmJsaENLTHVmRndJRVY4UmVLVFFqZWZTMDFCZ2wtM1NCNjRybjdTMWVpSjd0NGE0MThLRHJpNnJvZzdIMS1PREUtSkNlOG5vUmpPOXBQTUdsWUg5QmM5YnMxSHV5NFNxWHhLeVZhbzJiZ21YR0xDYkZEUUVBb0JrMlJTaVowRjktN1hJdU4wMVQ1aFU4UURmN0ZWNjZSeElGaTNqVVF0VFM2NXFkbEZzaWVnZ1pxNEdpR3FXZw?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
     ]
    },
    {
@@ -214,16 +270,6 @@
     ]
    },
    {
-    "text": "MS, AI 해킹 경고...“60일 내 식량·수도·전력망 마비될 수도” - 한스경제",
-    "source": "한스경제",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzemRaSm1uejl6M1k1b01QaTVqUWpIcXVlY1NJc1p4QTNaY0Z1WjdOb3BCUnhkcTlWaUVyR0EwVjZqMFlFblljMlpYeEVaZWlWdGxYU3V1ZllfYk5EOVpJRjhNZFJLdlNndmdV0gFvQVVfeXFMTTNzUmNoWjRtLUVHazZiTVZ5LVhDVW4wNmZBQy1sWmhEUFhOZUZrd1FrR2ExWlJoZVJrVVpIT3FWS1NnZFJTWEw3dE5OMmlGZC0wUjR6Qk9sd29EVEYtcnk5S1FmRHJCZ0c5NU82aXhF?oc=5",
-    "level": "yellow",
-    "why": "Cyber attack attempt on energy infrastructure reported",
-    "targets": [
-     "KR"
-    ]
-   },
-   {
     "text": "Systerel S2OPC",
     "source": "CISA advisories",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
@@ -260,14 +306,13 @@
    "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
    "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
   },
-  "checkedAt": "2026-12-16T18:55+00:00",
-  "sourcesChecked": 706,
+  "checkedAt": "2026-12-17T01:23+00:00",
+  "sourcesChecked": 913,
   "sourceErrors": [
    "ASD's ACSC alerts: TimeoutError",
    "ASD's ACSC advisories: TimeoutError",
-   "INCIBE-CERT avisos: TimeoutError",
-   "INCIBE-CERT avisos SCI: HTTPError",
-   "NCSC-FI: URLError"
+   "INCIBE-CERT avisos: URLError",
+   "INCIBE-CERT avisos SCI: URLError"
   ]
  },
  {
