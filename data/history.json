@@ -8,14 +8,18 @@
    "US": "yellow",
    "NL": "yellow",
    "ES": "yellow",
-   "PT": "yellow",
-   "IT": "yellow",
-   "CA": "yellow",
-   "CH": "yellow",
-   "NZ": "yellow",
-   "FR": "orange",
+   "IT": "orange",
+   "AU": "yellow",
    "JP": "orange",
-   "GB": "yellow"
+   "TW": "yellow",
+   "PH": "yellow",
+   "KR": "yellow",
+   "NZ": "yellow",
+   "CA": "yellow",
+   "GB": "orange",
+   "FR": "orange",
+   "PT": "yellow",
+   "IN": "yellow"
   },
   "regions": {
    "AU-QLD": "orange",
@@ -24,6 +28,46 @@
   "eu": "green",
   "headline": "Reported cyber disruption of the power grid",
   "items": [
+   {
+    "text": "Can hackers shut down the US power grid? - globaloilshock.com",
+    "source": "globaloilshock.com",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGRCOU1EY0NiWjFXemhJZDBoUTd2OGhhVG5zdmhsRG9yTW9ZZGR6TjJIdU5pQmZXb3dQejhxVXp6bmJIN2E5V1g5c0JnUHc3RTdvWTlFZ3JXR0ExOV8xNnpDam5jZVZtRWgyZU1JUUdiOGg2X3ZKQWY2VkMyVjJwODVvOTdxSVh0UDVFS0t0NzFjZG1XbVE?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Benzina, gas e luce: ecco come gli hacker possono far saltare tutto (senza blackout) - Energia Oltre",
+    "source": "Energia Oltre",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRzZTbm5HbEY2Qy16dEh1Y2dCUGpnX3czekdUbEI0LTdDZ1FmZjZJU2RHM2dRRG90QXowVFhWLUpwMkJPaUh5SWY5OEgwT0lMVDRLUWhDLWhMX3JIUFVSV0hNOHlRYWRuYVNmdHVibGd6NUw2OTJ1Wk52bjZfeE5mZUlmTndpZm84ZW0wcV90dHpxZWVNc3YyRVV3RFowVDROQUQ4VUxsYVM?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "IT"
+    ]
+   },
+   {
+    "text": "New Look resumes online orders after cyber attack forced retailer into website blackout for a week - GB News",
+    "source": "GB News",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfUC1YaE5mRGhpdExaSnFTb1lFVHhRZXhnb253UFlLZjBNNnRhUHRLTk9JbXpwaFRLeFBfeWtKRkhsY0V0bHdBZXRmbnlQSm1ZNmxqNVpKYzhsNDR2?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "PH"
+    ]
+   },
+   {
+    "text": "After Cuba, Nigeria Hit By Nationwide Blackout As Power Grid Collapses For Second Time In 24 Hours - Outlook India",
+    "source": "Outlook India",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQazBNUWprVmx4R25XMHQ1TURqbnRmY2ptNEl2Q210SlZ2aVNJSUF5ZkV2QVVJN1JaMXJOMnRMeDlfYU9EWTBINnJiTEZ3b2JISWduWnZ2LVVzX2xFTUF2cWtEZzRQUUlOUVp5ODJRUTFyYS1pNi1XS3FFX2cwVlBOZkZtUTNLNV9zckxCZWhfbWxBRlREVDhGNXFOUGp0YWVGNEVKbkw1SVNzeE00LUFn0gG8AUFVX3lxTFAyTXhEd2xCWHRpTXZrQ2ZMeWNzX1Y2UDlScGxBY1ducVBCdDJmalEtRDR2Vy04dWI4Zkhvc2p3QkdxTHFlWVVQa2IyYUpSUnlUZm5QaHZwR2piZDZGUEw0eVlNR1lzeUJfZnFsb2xNQkpiSVBOaHFfRXFSUXdOa21ZRG1qTGZBWUV3T0ZBU1NpRzB5Q0F3aGpZY3VCM251Y19RSG05OTg4bUN0NkZKYnljV2lBOVlpR3dsSWFl?oc=5",
+    "level": "orange",
+    "why": "Widespread blackout reported",
+    "targets": [
+     "IN"
+    ]
+   },
    {
     "text": "最終話 さらば灯～大停電サイバー攻撃！それでも命を救う - TVer",
     "source": "TVer",
@@ -37,7 +81,7 @@
    {
     "text": "＜松下奈緒＞灯が契約打ち切りに サイバー攻撃と停電の危機 “までかよ”冨永愛の身にも異変 「アナログナース」最終話 - Yahoo!ニュース",
     "source": "Yahoo!ニュース",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYcnBiX21ITFAwUTlaUmYyUWZZa24zMmNGN0pkTm01N0l5MTliTzg3VnBaZ1RmNHdHaFlERnU3SDlZdkVNbTIxNmkzMnFicUhNVS1PLWlzY0Nzai1vbzlicVoxSGtGVlN6STdNdWd2czdXTXpSQ3dsckhMVWtmaHM?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOanRpNURTMjlVWVZlVktQeV9GbElEeWVJLTVQSzFzT2diTlJrRndnMjhQQU05M0ZYSzdNZV9KUE92aElIQXNtUHhMQm52RXJkaUk2eDlzTjN6NlJnQjRJaHdaYzhUZDcweTg2LXRUeVBIWTVLSnlXVGF5SW5lODV0QUJ6ejBkWUV1WmhMYXlR?oc=5",
     "level": "orange",
     "why": "Reported cyber disruption of the power grid",
     "targets": [
@@ -45,12 +89,23 @@
     ]
    },
    {
-    "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
-    "source": "Herald.Wales",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+    "text": "松下奈緒：灯が契約打ち切りに サイバー攻撃と停電の危機 “までかよ”冨永愛の身にも異変 「アナログナース」最終話 - 毎日キレイ",
+    "source": "毎日キレイ",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3d0hUZTJiUkUzR1d6LXFPdTY0b1lROEd6U2FKbm1CYXM4T2V5elo4d3BibzNyS2xTMEd6NktfSVh2R1g5QVBnMEhVS2pyWjdpMk5fYUl5LTJNVmstR01aZ1ppMjJPWlRGdzJLNnh2RQ?oc=5",
     "level": "orange",
-    "why": "Widespread blackout reported",
+    "why": "Reported cyber disruption of the power grid",
     "targets": [
+     "JP"
+    ]
+   },
+   {
+    "text": "Canada Issues Digital Blackout Guide as UK Warns Cyberattacks Could Leave People Unable to Withdraw Cash - www.techtimes.co.uk",
+    "source": "www.techtimes.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcFQxajNpcDEyMnMxMVVVUjAtLWRQMTJ6cXpxemZFSjVhcTl3WUlvT3J6eHNpbkNxM3FBTWRTcVhwbGpqLWR6YVdyOUJ2dHpySHNYVGZaeFpYdERZeGtGQ2dLMzBLcE5uZHlfRkVMaTNIb2loMEYxaGRLY01aSko0VFJJQXB4SGZ3NWlj?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "CA",
      "GB"
     ]
    },
@@ -85,16 +140,6 @@
     ]
    },
    {
-    "text": "【写真・画像 7/11枚】アナログナース：最終話 契約打ち切りの“灯”松下奈緒 サイバー攻撃と停電の危機 “までかよ”冨永愛の身にも異変 - MANTAN WEB",
-    "source": "MANTAN WEB",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pX09JNDRhQ0VvWVNiYVpMM0tzcUczUDYxY0tGcnYtNjB6c2ktNUVZdFZCQklVLTZzVXlLM3ZJTUo5TF9UdWdjOE9JNHRnN0pxUllYai1aM05LRXdGS3NiWXJjTGdrU0FYV3h6bldDQTRMVk1aR1c5eVUycmdCUQ?oc=5",
-    "level": "orange",
-    "why": "Reported cyber disruption of the power grid",
-    "targets": [
-     "JP"
-    ]
-   },
-   {
     "text": "Le PDG de Principal Financial déclare qu'il y a des signes d'IA dans la cyberattaque à l'origine de la panne de 12 jours. - Quartz en Français",
     "source": "Quartz en Français",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DWW1NM0l2NEhsMzlnQ05ybUlRTmhsTlF3RThWaE5wNkFZb2NBc19HSC0zbm8wU1BIZmhLeHB6VjNmZXMtVGloUWl2N0ZNeWdYVE1kQ2lLYUJTRGM4NVFVdEczWHJSNEZEVWlJbno1bHJxanJUQnJyVWxR?oc=5",
@@ -121,7 +166,7 @@
     "level": "orange",
     "why": "Reported cyber disruption of the power grid",
     "targets": [
-     "NZ"
+     "GB"
     ]
    },
    {
@@ -175,6 +220,26 @@
     ]
    },
    {
+    "text": "Microsoft’s Cyberattack Warning: Who Pays to Protect the Power Grid? - WIBC 93.1 FM",
+    "source": "WIBC 93.1 FM",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZk84bWZCOFlZUWcyZk9QRUJPNHdobmdLN1hpWEdTbkR3eHg0UEtNLWFXaF92U0gtek40OURaLXlKdnpGaERhalBfMURwbDVLNXZKa19JTnZvV094Q21WUU0xRUMzNHdVckYyYUdqYTVJZ0YwSkdZUmlEVElDZloxSkE3ejUwbU9nWFZQem9SODY2UjJv?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "The Utility of a Cyber Force - Royal United Services Institute (RUSI)",
+    "source": "Royal United Services Institute (RUSI)",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOdXc3blR4Y20ta1VFNFI3N19odjNPUm1ETGNZR0JMV2VzN1lsN00zYjZjVU5JSzNsUVVEdVVPQnlmTjZNNkxldFloY2lkeVBZMER5YnFTTTluZ2R0WjRKODR5bVBvT1RqMm96VkdBdw?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "US"
+    ]
+   },
+   {
     "text": "Smart grid, l’altra faccia della rivoluzione energetica: cresce il rischio hacker - DigiTech.News",
     "source": "DigiTech.News",
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUjA5TERNN25VdV9ibnhDeklLTlZ1NmVUYzA3MWw4WEF5MzBKR2tTZXFnTjNSTDBUY2pacU82cnplLVBkZTZHQlowWW9fYW0ycndGUzktS2JEcVlfdEZZZ3RZdXVzSkItVW9zcU5oNjk2bFJPTXFVdmcyNGdvalNEM2FwczZEVHBKNS14Q2ZpRHRaSmVTbFFiYkRCV1EtQXBwTkltbnZxbGlXN1NsUFREVXU0RjJHbVp1SS1Sdlpld2tGLW8?oc=5",
@@ -185,13 +250,103 @@
     ]
    },
    {
-    "text": "Los cinco puntos débiles de España ante un ciberataque: de la red eléctrica al suministro de agua - www.moncloa.com",
-    "source": "www.moncloa.com",
+    "text": "Los cinco puntos débiles de España ante un ciberataque: de la red eléctrica al suministro de agua - MONCLOA.COM",
+    "source": "MONCLOA.COM",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYmdLakV6VzhaRTlvYXFacGNzWVR6X05qRVVreDdFaTBIREJGNm9BSXhtbFdEWFJLR05ONE5vN1RPeG5RVXFRQTludDhCVWt0TEVIV0dycl8zQzdnNEhjTGJxUVkzSEJ2aExrZFNuUG5qRXJ0WUp6c29hNzVmSldlWjY3czlIUTJsbFU4U1dfNWhMblFjQ2c3ZVhvZE5kUTdQRk5peXpsMkVibkR5bXROY05BcmQ4NmNtdGltT0tGTTNUam5STV9IVGtRYi1oVkpweEtRUVpuYw?oc=5",
     "level": "yellow",
     "why": "Cyber attack attempt on energy infrastructure reported",
     "targets": [
      "ES"
+    ]
+   },
+   {
+    "text": "Inductive Automation Ignition",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Lantronix Inc. EDS5000",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Crebri Technologies ERP",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Tenda Technology Co. HG15",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Tozed Kangwei ZLT X300 5G CPE Router",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "OFFIS DCMTK",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Netis Systems MW5360",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+    "level": "yellow",
+    "why": "CISA advisories: alert on critical infrastructure",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Oxford Instruments Imaris Viewer",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "LPD-MAX LPD-503",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
     ]
    },
    {
@@ -205,6 +360,22 @@
     ]
    },
    {
+    "text": "How Taiwan learnt from Russia's invasion of Ukraine - and why it hopes SA will help it against China - The Citizen",
+    "source": "The Citizen",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOVEyZWN3WnNGelB2bmJsaENLTHVmRndJRVY4UmVLVFFqZWZTMDFCZ2wtM1NCNjRybjdTMWVpSjd0NGE0MThLRHJpNnJvZzdIMS1PREUtSkNlOG5vUmpPOXBQTUdsWUg5QmM5YnMxSHV5NFNxWHhLeVZhbzJiZ21YR0xDYkZEUUVBb0JrMlJTaVowRjktN1hJdU4wMVQ1aFU4UURmN0ZWNjZSeElGaTNqVVF0VFM2NXFkbEZzaWVnZ1pxNEdpR3FXZw?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
     "text": "What is Salt Typhoon, the Chinese hacking group in Canada's cyber threat report? - Nacionale",
     "source": "Nacionale",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPODRmeEJuUUhHblZUUlprZ1M5eklJNUlKd19rWGdvTHZ6UDgtUTVsS053V05vUWJHMU9xYzBXUXJNTkMxY08zT1NNZUl6SllYajFTZkdoRURIMkFnTlBkOHBqcVJhYUlCVGNLUldlWk1IYXhPRzdoeksxSExVQ2NycU56QjJJNjg4TjlYc0dueFJrcS1oUVctZE9SdE9VZjVfWUdkVkpCQTlGVnJu?oc=5",
@@ -215,29 +386,55 @@
     ]
    },
    {
-    "text": "A probe burrows through the sand like a sandworm from Dune - ETH Zürich",
-    "source": "ETH Zürich",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTWdGTXlhRWZEMVJ2blVkai0yNVpPakVOOFBQRnFBcTZ5MmlUbm00dUxBdWQ4OVJXR2lOVmV0Sm9jNHhaeEpfSFpldXFqZ3U0TDJJaV9wREpicnA2ZEtRU1R2Q21wdWFGbjJtaWJhSnZaY3ZXVGFKUGxFMXplNVN5OTYwNkh5elU4aXZ5MzRoRnpQTC1yb0lpZWlTUXBBQXBYRm9jVU5tRkVvZXllQ2NMdldIajc5QzA4ZHRPaWxfMkRsa2FD?oc=5",
+    "text": "M1A2T Abrams tanks gear up for live-fire drills - Focus Taiwan",
+    "source": "Focus Taiwan",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9qX1JSWDBHRUJ0M1B4eThQRlZzd1ZERHBJM1E5M2FPTHNvODZuLW5QeUp2WUxjbnJyVUdKdVNBNmtqUUlhU0Nja2drZkNWbVE?oc=5",
     "level": "yellow",
-    "why": "State hacking group linked to infrastructure in this country",
+    "why": "Taiwan Strait escalation or major exercise",
     "targets": [
-     "CH"
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
     ]
    },
    {
-    "text": "A guerra que corre pela rede elétrica: por que hackers miram usinas e distribuidoras - CidadeVerde.com",
-    "source": "CidadeVerde.com",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHBEbWxUdS1ia1U1aFNzZVJHbGh5Uko0Y1ZEbHlVWGZIVjhpbGxocmVNbkhkQzBnZGNITzYwTXZIMHRROGdNUDJ2MElGMUJaaktueUZRV05RYVRQU3RZZnJKdHVkOUpyX3hsbU9aaEpUY3pya1FkX0UtSkpIYVlwcDNjS2tjdEZTSUZZWElKaVA1QjN6T0JWaldaMkxEb3lYdnh0WHhmRFo1YjFsVVNHaUtGQ2FMemxXVmhRREVqN0Nib096cmc?oc=5",
+    "text": "Mitsubishi Electric GX Works3",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
     "level": "yellow",
-    "why": "Cyber attack attempt on energy infrastructure reported",
+    "why": "CISA advisories: critical infrastructure advisory",
     "targets": [
-     "PT"
+     "US"
+    ]
+   },
+   {
+    "text": "Siemens SICAM FCM Configurator",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
     ]
    },
    {
     "text": "Schneider Electric PowerLogic Engineering Suite",
     "source": "CISA advisories",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Advance Care IP Nurse Call System",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
     "level": "yellow",
     "why": "CISA advisories: critical infrastructure advisory",
     "targets": [
@@ -263,36 +460,6 @@
     "targets": [
      "US"
     ]
-   },
-   {
-    "text": "Advance Care IP Nurse Call System",
-    "source": "CISA advisories",
-    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-    "level": "yellow",
-    "why": "CISA advisories: critical infrastructure advisory",
-    "targets": [
-     "US"
-    ]
-   },
-   {
-    "text": "Siemens SICAM FCM Configurator",
-    "source": "CISA advisories",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
-    "level": "yellow",
-    "why": "CISA advisories: critical infrastructure advisory",
-    "targets": [
-     "US"
-    ]
-   },
-   {
-    "text": "Mitsubishi Electric GX Works3",
-    "source": "CISA advisories",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-    "level": "yellow",
-    "why": "CISA advisories: critical infrastructure advisory",
-    "targets": [
-     "US"
-    ]
    }
   ],
   "actions": {
@@ -301,17 +468,13 @@
    "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
    "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
   },
-  "checkedAt": "2026-12-17T15:03+00:00",
-  "sourcesChecked": 875,
+  "checkedAt": "2026-12-17T23:32+00:00",
+  "sourcesChecked": 913,
   "sourceErrors": [
    "ASD's ACSC alerts: TimeoutError",
    "ASD's ACSC advisories: TimeoutError",
-   "INCIBE-CERT avisos: TimeoutError",
-   "INCIBE-CERT avisos SCI: TimeoutError",
-   "News DK: HTTPError",
-   "News KR: HTTPError",
-   "News CL: HTTPError",
-   "News taiwan: HTTPError"
+   "INCIBE-CERT avisos: URLError",
+   "INCIBE-CERT avisos SCI: TimeoutError"
   ]
  },
  {
