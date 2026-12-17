@@ -1,22 +1,19 @@
 {
- "id": "2026-12-17",
- "date": "2026-12-17",
+ "id": "2026-12-18",
+ "date": "2026-12-18",
  "auto": true,
  "level": "yellow",
  "countries": {
   "US": "yellow",
   "NL": "yellow",
+  "ES": "yellow",
   "PT": "yellow",
-  "AU": "yellow",
-  "JP": "yellow",
-  "TW": "yellow",
-  "PH": "yellow",
-  "KR": "yellow",
-  "NZ": "yellow",
+  "IT": "yellow",
   "CA": "yellow",
   "CH": "yellow",
+  "NZ": "yellow",
   "FR": "orange",
-  "IT": "orange",
+  "JP": "orange",
   "GB": "yellow"
  },
  "regions": {
@@ -26,6 +23,76 @@
  "eu": "green",
  "headline": "Reported cyber disruption of the power grid",
  "items": [
+  {
+   "text": "最終話 さらば灯～大停電サイバー攻撃！それでも命を救う - TVer",
+   "source": "TVer",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0zOTRLQlItS0lMZVBkRTN2WWRDR1ZZT1JfYmNLMHNBMTlVZnZNNHV6cHM1ampUZnptS0RoNERzUnNYWm1fVGRRS2dGQQ?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "JP"
+   ]
+  },
+  {
+   "text": "＜松下奈緒＞灯が契約打ち切りに サイバー攻撃と停電の危機 “までかよ”冨永愛の身にも異変 「アナログナース」最終話 - Yahoo!ニュース",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYcnBiX21ITFAwUTlaUmYyUWZZa24zMmNGN0pkTm01N0l5MTliTzg3VnBaZ1RmNHdHaFlERnU3SDlZdkVNbTIxNmkzMnFicUhNVS1PLWlzY0Nzai1vbzlicVoxSGtGVlN6STdNdWd2czdXTXpSQ3dsckhMVWtmaHM?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "JP"
+   ]
+  },
+  {
+   "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
+   "source": "Herald.Wales",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+   "level": "orange",
+   "why": "Widespread blackout reported",
+   "targets": [
+    "GB"
+   ]
+  },
+  {
+   "text": "Panne Facebook et WhatsApp : Meta met en cause un système interne, pas une cyberattaque - Stéphane Larue News",
+   "source": "Stéphane Larue News",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY0l6UEJYaFZBUVJwczY4a0JlSzNNTFZkX3BBWnFFazh6VnUxVUlsdzRQa3U1R0pjTFREdzlVNUtDcGt5QzBPdDNvQnpPbEdWeEYzLTFZeDBVc1E3X3JKdDh0Z0ZxUWFJN2VhaVFwYWFuZ3FUOE1adDN3Y2xjQ3UwbHZRSFVsVzVnenpKdkRjLW9Zclo2ZGV1MGM4SXozNmhoQnBEaEZzMS1yVG9kMWNDSQ?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "FR"
+   ]
+  },
+  {
+   "text": "＜アナログナース＞最終話 契約打ち切りの“灯”松下奈緒 サイバー攻撃と停電の危機 “までかよ”冨永愛の身にも異変 - Yahoo!ニュース",
+   "source": "Yahoo!ニュース",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVl9uSnRyb1pDT2RmTlNxbHNrMVJ4SXhfVmswZGRqazRIckZfeEExcW1VSTZ5VW5rOV84amY1elQxLTBHM1p4ZnV5clh0WnZOdGpsd1RDWmo3WnNKanVLR3Fzdi1qRGVjTGdvLVpfbEU5WmlzUDFXb1hQYjc3aTVuNGJOOTAyRlZ1UVhSSUNn?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "JP"
+   ]
+  },
+  {
+   "text": "アナログナース：最終話 契約打ち切りの“灯”松下奈緒 サイバー攻撃と停電の危機 “までかよ”冨永愛の身にも異変 - MANTAN WEB",
+   "source": "MANTAN WEB",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aaHo3NkhLWjRzSENHclR0TkgyWFFjdXJpRkJkTndZSzI0Z2xMUjNnQzg1dFpGNGNUb0xqNGxiRmUxbTVuc1ZZVE12RkhvcHg5MzM3c0pQSXlPd2Z2dEZ1WV9wTi03M1haSzdJ?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "JP"
+   ]
+  },
+  {
+   "text": "【写真・画像 7/11枚】アナログナース：最終話 契約打ち切りの“灯”松下奈緒 サイバー攻撃と停電の危機 “までかよ”冨永愛の身にも異変 - MANTAN WEB",
+   "source": "MANTAN WEB",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pX09JNDRhQ0VvWVNiYVpMM0tzcUczUDYxY0tGcnYtNjB6c2ktNUVZdFZCQklVLTZzVXlLM3ZJTUo5TF9UdWdjOE9JNHRnN0pxUllYai1aM05LRXdGS3NiWXJjTGdrU0FYV3h6bldDQTRMVk1aR1c5eVUycmdCUQ?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "JP"
+   ]
+  },
   {
    "text": "Le PDG de Principal Financial déclare qu'il y a des signes d'IA dans la cyberattaque à l'origine de la panne de 12 jours. - Quartz en Français",
    "source": "Quartz en Français",
@@ -47,23 +114,13 @@
    ]
   },
   {
-   "text": "une cyberattaque provoque des pannes - La Télé",
-   "source": "La Télé",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFByeHpmajNPZFlSVGpVNEJxTnR2alphaGZmS0k2aUIyRUF6Tlp4V1JTQWRjODlNQmFfUWxzaldiQXlqelRMcFNtX1hpU0w3V0FraURGVlF3VVpseXpVLThJLVFlUV84Ui1wanhXbUJzc0J6dw?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "FR"
-   ]
-  },
-  {
    "text": "Attempted cyber attack forces Feed-in Tariff Register offline - Utility Week",
    "source": "Utility Week",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPakNxNjNNWE1paUlubXR5cElmbzJQYmhsYVgtOUhOV2ZUS0huRGZ5enFWOVRRM0U1MjR1RUZUVVp4YnRFVHpybHZ4QlRkQzJzSS1SRFhEZ05GQU5LdHJmUWEtdFFrNmdjTHdWM2hvVVpvX0hVdGVTazNYTHdmLTJFZkRXdWJlMFpPeGdEWkN5RnJXd9IBngFBVV95cUxPNktLN0I2c2Nva0NXSjhFcWZwdFZoQ1E2Sk5WMVVLMHlOdExQTXBYZHY5SW9DOGtLX0NuTTdZOGVRUTd4NXFWU1VaUUEwRkMxYVFhWnU0NV93eTJVVlNKY2h6VmFPalNpaDBqaXVIM0RrUjhMQ1pNVTR3dDlNNXBfMEJsVW9LcFA0NlhFMUoyMnhFWGxFeXE2bE5BMTlxQQ?oc=5",
    "level": "orange",
    "why": "Reported cyber disruption of the power grid",
    "targets": [
-    "PH"
+    "NZ"
    ]
   },
   {
@@ -77,16 +134,6 @@
    ]
   },
   {
-   "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
-   "source": "Herald.Wales",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
-   "level": "orange",
-   "why": "Widespread blackout reported",
-   "targets": [
-    "GB"
-   ]
-  },
-  {
    "text": "Apagão digital? Canadá recomenda aos cidadãos kit de emergência para ciberataques - SIC Notícias",
    "source": "SIC Notícias",
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNWM5N1B6NXRyMmZEN0F3VG9MME5VZzZhYnllOEZYX3EtdXVzVWQxMG9QdGlKVDBiYWJJVnNUV1E2TkNFQ2kyNVJEVG1FU2FRRXMwRElzbDczcWViUVctSUpIZmdnWG0xeXlxUlE3aWVBOTVhQTQzX0d3eWM4X19MVENOazdZN3dMZVR5TGRxVWFNY3B5U3N3VXZMUWo0a3FpbmJxLTAzTEViQnM1V2RIT3F5ajljQlRzdE1POEd2T21uWDJwS2JUNnln?oc=5",
@@ -94,16 +141,6 @@
    "why": "Reported cyber disruption of the power grid",
    "targets": [
     "PT"
-   ]
-  },
-  {
-   "text": "Blog | Internet a Cuba: blackout, Starlink e hacker tra apagones e reti artigianali - Il Fatto Quotidiano",
-   "source": "Il Fatto Quotidiano",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOODdPb1IzaS1IMWVZaWFQS1VaRDRhN3N1N25FcDdsUzl3MVBsRUozaElYLUM4NkZxYjBibDlyaDJvc2Y2SG9seHd3aGJud3hCaVFRd2lIVGljejlJUTRSUmJOMTVORFNtSzBsRGY4VF9yQXdvSk5QdlVMcWFXdU9LT2xFV1hqOXBSOFlpX2JWVE52aDZSdTJVRU9Kcw?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "IT"
    ]
   },
   {
@@ -137,6 +174,26 @@
    ]
   },
   {
+   "text": "Smart grid, l’altra faccia della rivoluzione energetica: cresce il rischio hacker - DigiTech.News",
+   "source": "DigiTech.News",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUjA5TERNN25VdV9ibnhDeklLTlZ1NmVUYzA3MWw4WEF5MzBKR2tTZXFnTjNSTDBUY2pacU82cnplLVBkZTZHQlowWW9fYW0ycndGUzktS2JEcVlfdEZZZ3RZdXVzSkItVW9zcU5oNjk2bFJPTXFVdmcyNGdvalNEM2FwczZEVHBKNS14Q2ZpRHRaSmVTbFFiYkRCV1EtQXBwTkltbnZxbGlXN1NsUFREVXU0RjJHbVp1SS1Sdlpld2tGLW8?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
+   "targets": [
+    "IT"
+   ]
+  },
+  {
+   "text": "Los cinco puntos débiles de España ante un ciberataque: de la red eléctrica al suministro de agua - www.moncloa.com",
+   "source": "www.moncloa.com",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYmdLakV6VzhaRTlvYXFacGNzWVR6X05qRVVreDdFaTBIREJGNm9BSXhtbFdEWFJLR05ONE5vN1RPeG5RVXFRQTludDhCVWt0TEVIV0dycl8zQzdnNEhjTGJxUVkzSEJ2aExrZFNuUG5qRXJ0WUp6c29hNzVmSldlWjY3czlIUTJsbFU4U1dfNWhMblFjQ2c3ZVhvZE5kUTdQRk5peXpsMkVibkR5bXROY05BcmQ4NmNtdGltT0tGTTNUam5STV9IVGtRYi1oVkpweEtRUVpuYw?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
+   "targets": [
+    "ES"
+   ]
+  },
+  {
    "text": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
    "source": "NCSC-NL",
    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
@@ -147,22 +204,6 @@
    ]
   },
   {
-   "text": "How Taiwan learnt from Russia's invasion of Ukraine - and why it hopes SA will help it against China - The Citizen",
-   "source": "The Citizen",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOVEyZWN3WnNGelB2bmJsaENLTHVmRndJRVY4UmVLVFFqZWZTMDFCZ2wtM1NCNjRybjdTMWVpSjd0NGE0MThLRHJpNnJvZzdIMS1PREUtSkNlOG5vUmpPOXBQTUdsWUg5QmM5YnMxSHV5NFNxWHhLeVZhbzJiZ21YR0xDYkZEUUVBb0JrMlJTaVowRjktN1hJdU4wMVQ1aFU4UURmN0ZWNjZSeElGaTNqVVF0VFM2NXFkbEZzaWVnZ1pxNEdpR3FXZw?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
    "text": "What is Salt Typhoon, the Chinese hacking group in Canada's cyber threat report? - Nacionale",
    "source": "Nacionale",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPODRmeEJuUUhHblZUUlprZ1M5eklJNUlKd19rWGdvTHZ6UDgtUTVsS053V05vUWJHMU9xYzBXUXJNTkMxY08zT1NNZUl6SllYajFTZkdoRURIMkFnTlBkOHBqcVJhYUlCVGNLUldlWk1IYXhPRzdoeksxSExVQ2NycU56QjJJNjg4TjlYc0dueFJrcS1oUVctZE9SdE9VZjVfWUdkVkpCQTlGVnJu?oc=5",
@@ -170,22 +211,6 @@
    "why": "State hacking group linked to infrastructure in this country",
    "targets": [
     "CA"
-   ]
-  },
-  {
-   "text": "M1A2Ts, helicopters demonstrate marksmanship during live-fire exercises - Focus Taiwan",
-   "source": "Focus Taiwan",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBKajRaekNnaFFZRklxYVJZc1I2ek5mMHd0LTE3WlBNQ3cwUkJRQUpuS1FraUxmbUI1UUtiYlVDc1hNQ291NTNwbW9iMU9Xcmc?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
    ]
   },
   {
@@ -267,36 +292,6 @@
    "targets": [
     "US"
    ]
-  },
-  {
-   "text": "Systerel S2OPC",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Sungrow Logger1000A",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "CyberPower Systems PowerPanel Business Edition (PPBE)",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
   }
  ],
  "actions": {
@@ -305,12 +300,16 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-17T01:23+00:00",
- "sourcesChecked": 913,
+ "checkedAt": "2026-12-17T15:03+00:00",
+ "sourcesChecked": 875,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError",
-  "INCIBE-CERT avisos: URLError",
-  "INCIBE-CERT avisos SCI: URLError"
+  "INCIBE-CERT avisos: TimeoutError",
+  "INCIBE-CERT avisos SCI: TimeoutError",
+  "News DK: HTTPError",
+  "News KR: HTTPError",
+  "News CL: HTTPError",
+  "News taiwan: HTTPError"
  ]
 }
