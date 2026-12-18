@@ -1,5 +1,483 @@
 [
  {
+  "id": "2026-12-19",
+  "date": "2026-12-19",
+  "auto": true,
+  "level": "yellow",
+  "countries": {
+   "US": "yellow",
+   "NL": "yellow",
+   "ES": "orange",
+   "GB": "orange",
+   "CA": "yellow",
+   "FR": "orange",
+   "IN": "yellow",
+   "IE": "yellow"
+  },
+  "regions": {
+   "AU-QLD": "orange",
+   "AU-NSW": "orange"
+  },
+  "eu": "green",
+  "headline": "Widespread blackout reported",
+  "items": [
+   {
+    "text": "What we know as Nigeria power grid collapse plunges millions into darkness - Irish Independent",
+    "source": "Irish Independent",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYjlWeDNBTF93dFMzZ2NadVVseTFrLVVhX0l5dkNQSEw3bkhUMk9HX2dnX3daU2xuazF4bDUyTmZRTnBXZEFidURrRXRjLXdrWHZqMXVtcTZIZ05vOEFkdW5OLWxtMERWRklKV3d3OWdOMEF1M0NTYTBzMElLM1RTNWlIT0NZY3V2YUc4TjRLUXFuQzVQNHplZ1pSSWVqOVAyb2dzUHlpWGFaaHRST1NJMGI1VEhWRU9QbzF0SkI0Ny1PM3ZudlBtYw?oc=5",
+    "level": "orange",
+    "why": "Widespread blackout reported",
+    "targets": [
+     "IE"
+    ]
+   },
+   {
+    "text": "This is how Spanish healthcare prepares for another blackout, a cyberattack, or a drop in the e-prescription - Demócrata",
+    "source": "Demócrata",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNDVxbmllTGZCQ0N4NzF2RjE4bEswZ09WMUZKdzZES3dLNDZnaUc4OGxaT1dSLXF6SUFuTzBWYi1xeXJ6b2lJQy1pT3lFRWVEMnlnSVE3VnVmVVBHY0ZiNmhsYlFOa1F3U1FLVzdINndjSkVtVlZXcmpuajRXR2tNbExrZGxHTFpwR3VFQmduQkI5dUp1M0JaZVh3eHE4ZFRUazBDTUR4SU1HenM3Q1FVUmVqSy1mR29WN1FIemZ6WGR2U2thOGNRZHFKY19oTHFUNkkwWmdTVlV1Z9IB3wFBVV95cUxPODl4X1NESkpER2pHVDNuVllJUWZ1SXBfUjJIVlZFTzRsZ0tvRUZjZXh3akxoODFzNHBoazZaSTBMUzZNLTlUaUVoTThyNGI0ME5sVFhxTGtxMmtsVjU3OS1YRHF3VGFVLXRqazk3TXNqUlctRGZ3NlBuckprOGZxQVBhVXZMUmR1WF9mN29rcEM3c0wyWWczUlcwUWFQcmNqcjcxZ0l5dDVENG5PUUlHWGtIY1NORUh2MUNCd01uWDViM0F0X0dtbG5ReHpmRFNEbng4S2VFbHNSTGVLRkVn?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Ainsi se prépare la santé publique espagnole face à une autre coupure de courant, une cyberattaque ou une panne de la prescription électronique - Demócrata",
+    "source": "Demócrata",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOX1c5MmpXUTlfakwwdXZZWkdEQVZwRTNsdW9YV2w3ODVJVUdvWGtIVUgzQ0VlRTBoTHNyNnpHbnBSazcySU14UkdCcWd3TGt0S0twMFYtV2xMMktDRmpMc3NUckNJM3RGWUNNajJJR1FOUWNqV2RtN0FhWGpSNGRDWlVOMFA3blZpakFVQlNsYWliQUNVMFN4dHdwcGNzdFZ5Nl9PaUlKTmxoa2hmSVF2UVZoQ240dzZ1X2VDc2xFT09nRFNGMzllMXN3bXZ0UzAxNURRVmo0WDdXV2VqR3kyakQ3VHp2NXlTWVgteG5jdjQzNEpWMjlWZjU0dzd4VmhkWGxlQmVQembSAY4CQVVfeXFMUGNQandYMUdfOEV1VHVKUWdPSm4yTTNLSUxJYjRkQWtKY0RyT0taR3N5N2NJY3Z4YnVZeHNsTXhSV0NhbDNQTUlVZ0ZTOV94c0FTWWZBNlVTNUNhWFRDckRoLUxlNVAta0NZMDF0bHg3MFctanNkZVZfRG40MmxOYUwxMmxtQ3RRaVlMZHZ2YW4xcXdxZlZrOVRNeFRvLV8yNnJOUGFUdFh0aEZXVVJKVTB3LXZJYXozY05nZGpuQngyN0c5TFlOVVZid3VZakdVYURqY19HSnFBdEVVREdFQWFEeDFhRTg5bTY5TGRMdGtIZEx5Nk9hQnN3V1k0LXlSdWdyV3g4RElwU0ZidFdR?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "FR"
+    ]
+   },
+   {
+    "text": "Así se prepara la sanidad española ante otro apagón, un ciberataque o una caída de la receta electrónica - Demócrata",
+    "source": "Demócrata",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPakZpUkVPa1YzT1ByeF9MUERlQ2FBTHVzWDA1WVlwZ1V0OWdRRS01NWJKazFQUXcwejJYbzVtMGNsa3dDbGU2YlZuVEZzSDBYOXVOcS1WNEhnRm5UV1owSTk4VzlKd0xHMHBSWWhTQlIzbjVPQkZlSDJ5SU83eWR1Q2prSWl6aHloOFpHaGtjZnDSAZYBQVVfeXFMT1lUZnJLUmphSkVzYTVXY2NxVk1NVExTRVo1NXdVS25Fa2E5ajFRQkxzUG1oUmxzRlRWeHY4ZGpCVV9TT2xxU0xNQUQtb1M4WkxPN0l3X1lpcHhMRHZQN3M3VEJ5aFF4c0xqMEJPUExIY3k5Y29MMGxHYTgyeS1zdUVsQ2hPYU9PTEdRQ0tzRVNMWnMwQmtR?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Nigeria Faces Second Widespread Blackout in 24 Hours - The New York Times",
+    "source": "The New York Times",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTE9hRURldFhWVmxFczNGb05fSUdfbXVQM3VhSUNSdlB4dEhOYnBjeGRRMWRtUy0wWTAyWG1PUFQ3akRVdGRxYkdWb05FbHBMczJmd2dzaE9CZmtxUlFzZVZrMGVvUlZVRGRXaVY2VUdobkhkTjRCQ2xRTzBUaDBaMFR4QQ?oc=5",
+    "level": "orange",
+    "why": "Widespread blackout reported",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Can hackers shut down the US power grid? - globaloilshock.com",
+    "source": "globaloilshock.com",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGRCOU1EY0NiWjFXemhJZDBoUTd2OGhhVG5zdmhsRG9yTW9ZZGR6TjJIdU5pQmZXb3dQejhxVXp6bmJIN2E5V1g5c0JnUHc3RTdvWTlFZ3JXR0ExOV8xNnpDam5jZVZtRWgyZU1JUUdiOGg2X3ZKQWY2VkMyVjJwODVvOTdxSVh0UDVFS0t0NzFjZG1XbVE?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "GB"
+    ]
+   },
+   {
+    "text": "After Cuba, Nigeria Hit By Nationwide Blackout As Power Grid Collapses For Second Time In 24 Hours - Outlook India",
+    "source": "Outlook India",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQazBNUWprVmx4R25XMHQ1TURqbnRmY2ptNEl2Q210SlZ2aVNJSUF5ZkV2QVVJN1JaMXJOMnRMeDlfYU9EWTBINnJiTEZ3b2JISWduWnZ2LVVzX2xFTUF2cWtEZzRQUUlOUVp5ODJRUTFyYS1pNi1XS3FFX2cwVlBOZkZtUTNLNV9zckxCZWhfbWxBRlREVDhGNXFOUGp0YWVGNEVKbkw1SVNzeE00LUFn0gG8AUFVX3lxTFAyTXhEd2xCWHRpTXZrQ2ZMeWNzX1Y2UDlScGxBY1ducVBCdDJmalEtRDR2Vy04dWI4Zkhvc2p3QkdxTHFlWVVQa2IyYUpSUnlUZm5QaHZwR2piZDZGUEw0eVlNR1lzeUJfZnFsb2xNQkpiSVBOaHFfRXFSUXdOa21ZRG1qTGZBWUV3T0ZBU1NpRzB5Q0F3aGpZY3VCM251Y19RSG05OTg4bUN0NkZKYnljV2lBOVlpR3dsSWFl?oc=5",
+    "level": "orange",
+    "why": "Widespread blackout reported",
+    "targets": [
+     "IN"
+    ]
+   },
+   {
+    "text": "Canada Issues Digital Blackout Guide as UK Warns Cyberattacks Could Leave People Unable to Withdraw Cash - www.techtimes.co.uk",
+    "source": "www.techtimes.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcFQxajNpcDEyMnMxMVVVUjAtLWRQMTJ6cXpxemZFSjVhcTl3WUlvT3J6eHNpbkNxM3FBTWRTcVhwbGpqLWR6YVdyOUJ2dHpySHNYVGZaeFpYdERZeGtGQ2dLMzBLcE5uZHlfRkVMaTNIb2loMEYxaGRLY01aSko0VFJJQXB4SGZ3NWlj?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "CA",
+     "GB"
+    ]
+   },
+   {
+    "text": "Panne Facebook et WhatsApp : Meta met en cause un système interne, pas une cyberattaque - Stéphane Larue News",
+    "source": "Stéphane Larue News",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY0l6UEJYaFZBUVJwczY4a0JlSzNNTFZkX3BBWnFFazh6VnUxVUlsdzRQa3U1R0pjTFREdzlVNUtDcGt5QzBPdDNvQnpPbEdWeEYzLTFZeDBVc1E3X3JKdDh0Z0ZxUWFJN2VhaVFwYWFuZ3FUOE1adDN3Y2xjQ3UwbHZRSFVsVzVnenpKdkRjLW9Zclo2ZGV1MGM4SXozNmhoQnBEaEZzMS1yVG9kMWNDSQ?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "FR"
+    ]
+   },
+   {
+    "text": "Le PDG de Principal Financial déclare qu'il y a des signes d'IA dans la cyberattaque à l'origine de la panne de 12 jours. - Quartz en Français",
+    "source": "Quartz en Français",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DWW1NM0l2NEhsMzlnQ05ybUlRTmhsTlF3RThWaE5wNkFZb2NBc19HSC0zbm8wU1BIZmhLeHB6VjNmZXMtVGloUWl2N0ZNeWdYVE1kQ2lLYUJTRGM4NVFVdEczWHJSNEZEVWlJbno1bHJxanJUQnJyVWxR?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "FR"
+    ]
+   },
+   {
+    "text": "Netbeheerder Stedin ziet forse toename van cyberaanvallen. ‘We moeten ons massaal voorbereiden op een stroomstoring van 72 uur’ - Trouw",
+    "source": "Trouw",
+    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOMkVJdHpqdXdWZzZZVk9GTDZlZzlVSndZTHR4eXU3bUpaWW9WLTJfc2dyM2Q4N09EellUWktPWGpSemVrTG04amM2OEYwNDNreEpEanRkdVZRcm1ibkthTTJQOXYwWFdYYTFyc3ZNS2VwYzdmOEJSNnV3Qk4xSEJOVjFwX3BRYVpRUWEtYTFRLVBheUpnM3JoS1QxSF9xNDlyRi1CaWNablU5OWJRTUNFQm9Pc2J0VVI0VlViZU8zMUlWWkJoc0h4NGlZMk1ZQzFuUDk5WFFxZERrcnlmV1VkREFMUHhYSTJhcGtaSExWV0VuYVctTVZWWF9VMjR2NnZ5eDZBZFRaN2g?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "NL"
+    ]
+   },
+   {
+    "text": "Attempted cyber attack forces Feed-in Tariff Register offline - Utility Week",
+    "source": "Utility Week",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPakNxNjNNWE1paUlubXR5cElmbzJQYmhsYVgtOUhOV2ZUS0huRGZ5enFWOVRRM0U1MjR1RUZUVVp4YnRFVHpybHZ4QlRkQzJzSS1SRFhEZ05GQU5LdHJmUWEtdFFrNmdjTHdWM2hvVVpvX0hVdGVTazNYTHdmLTJFZkRXdWJlMFpPeGdEWkN5RnJXd9IBngFBVV95cUxPNktLN0I2c2Nva0NXSjhFcWZwdFZoQ1E2Sk5WMVVLMHlOdExQTXBYZHY5SW9DOGtLX0NuTTdZOGVRUTd4NXFWU1VaUUEwRkMxYVFhWnU0NV93eTJVVlNKY2h6VmFPalNpaDBqaXVIM0RrUjhMQ1pNVTR3dDlNNXBfMEJsVW9LcFA0NlhFMUoyMnhFWGxFeXE2bE5BMTlxQQ?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "GB"
+    ]
+   },
+   {
+    "text": "Non-credible contingency event - QLD region - 16/12/2026 [POWER SYSTEM EVENTS]",
+    "source": "AEMO",
+    "url": "https://nemweb.com.au/Reports/CURRENT/Market_Notice/NEMITWEB1_MKTNOTICE_20261216.R147311",
+    "level": "orange",
+    "why": "AEMO notice: load shedding or actual LOR3 (grid emergency)",
+    "targets": [
+     "AU-QLD"
+    ]
+   },
+   {
+    "text": "Non-credible contingency event - NSW region - 17/12/2026 [POWER SYSTEM EVENTS]",
+    "source": "AEMO",
+    "url": "https://nemweb.com.au/Reports/CURRENT/Market_Notice/NEMITWEB1_MKTNOTICE_20261217.R147321",
+    "level": "orange",
+    "why": "AEMO notice: load shedding or actual LOR3 (grid emergency)",
+    "targets": [
+     "AU-NSW"
+    ]
+   },
+   {
+    "text": "Non-credible contingency event - NSW region - 17/12/2026 - Event 2 [POWER SYSTEM EVENTS]",
+    "source": "AEMO",
+    "url": "https://nemweb.com.au/Reports/CURRENT/Market_Notice/NEMITWEB1_MKTNOTICE_20261217.R147322",
+    "level": "orange",
+    "why": "AEMO notice: load shedding or actual LOR3 (grid emergency)",
+    "targets": [
+     "AU-NSW"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Siemens",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-siemens-3",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en TPDIN-SC48-20 de Tycon Systems",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Escritura fuera de límites en productos de Sprecher Automation",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/escritura-fuera-de-limites-en-productos-de-sprecher-automation",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en HG15 de Tenda Technology Co.",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-hg15-de-tenda-technology-co",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Microsoft’s Cyberattack Warning: Who Pays to Protect the Power Grid? - WIBC 93.1 FM",
+    "source": "WIBC 93.1 FM",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZk84bWZCOFlZUWcyZk9QRUJPNHdobmdLN1hpWEdTbkR3eHg0UEtNLWFXaF92U0gtek40OURaLXlKdnpGaERhalBfMURwbDVLNXZKa19JTnZvV094Q21WUU0xRUMzNHdVckYyYUdqYTVJZ0YwSkdZUmlEVElDZloxSkE3ejUwbU9nWFZQem9SODY2UjJv?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "GB"
+    ]
+   },
+   {
+    "text": "Los cinco puntos débiles de España ante un ciberataque: de la red eléctrica al suministro de agua - MONCLOA.COM",
+    "source": "MONCLOA.COM",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYmdLakV6VzhaRTlvYXFacGNzWVR6X05qRVVreDdFaTBIREJGNm9BSXhtbFdEWFJLR05ONE5vN1RPeG5RVXFRQTludDhCVWt0TEVIV0dycl8zQzdnNEhjTGJxUVkzSEJ2aExrZFNuUG5qRXJ0WUp6c29hNzVmSldlWjY3czlIUTJsbFU4U1dfNWhMblFjQ2c3ZVhvZE5kUTdQRk5peXpsMkVibkR5bXROY05BcmQ4NmNtdGltT0tGTTNUam5STV9IVGtRYi1oVkpweEtRUVpuYw?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Inductive Automation Ignition",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Lantronix Inc. EDS5000",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Crebri Technologies ERP",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Tenda Technology Co. HG15",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Tozed Kangwei ZLT X300 5G CPE Router",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "OFFIS DCMTK",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Netis Systems MW5360",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+    "level": "yellow",
+    "why": "CISA advisories: alert on critical infrastructure",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Oxford Instruments Imaris Viewer",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "LPD-MAX LPD-503",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Protección insuficiente de la contraseña de administrador en productos de Econolite",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/proteccion-insuficiente-de-la-contrasena-de-administrador-en-productos-de",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Uso de credenciales codificadas en SICAM FSI Manager de Siemens",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-codificadas-en-sicam-fsi-manager-de-siemens",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "AN ICONIC DUNE SANDWORM COMES TO LIFE IN ABU DHABI'S LIWA DESERT, HOME OF ARRAKIS - ACROFAN USA",
+    "source": "ACROFAN USA",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PZHJ4ZDV3UUhxZEVqLVU3UGhCTVFNb1hNa2szVkhrQ1Rrb1BwMVZab3lrRUx2bWJHWHpXUTMtd1pSM2ZZQXhWdUwwajVZYjROVUhoUFQ2Nmp3cUlW?oc=5",
+    "level": "yellow",
+    "why": "State hacking group linked to infrastructure in this country",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
+    "source": "NCSC-NL",
+    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
+    "level": "yellow",
+    "why": "NCSC-NL: critical infrastructure advisory",
+    "targets": [
+     "NL"
+    ]
+   },
+   {
+    "text": "Escritura fuera de límites en Smart Home Controller II de Bosch",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/escritura-fuera-de-limites-en-smart-home-controller-ii-de-bosch",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Mitsubishi Electric GX Works3",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Siemens SICAM FCM Configurator",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Schneider Electric PowerLogic Engineering Suite",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Advance Care IP Nurse Call System",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Schneider Electric Google Brotli Decoder",
+    "source": "CISA advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+    "level": "yellow",
+    "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Omisión de autenticación en GX Works3 de Mitsubishi Electric",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/evasion-de-autenticacion-en-gx-works3-de-mitsubishi-electric",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "[Actualización 15/12/2026] Inyección de código en FactoryTalk Services Platform de Rockwell Automation",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/inyeccion-de-codigo-en-factorytalk-services-platform-de-rockwell-automation",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   }
+  ],
+  "actions": {
+   "green": "No material change. Keep supplies rotated.",
+   "yellow": "Strategic warning sign. Top up and rotate water, food and batteries.",
+   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
+   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
+  },
+  "checkedAt": "2026-12-18T14:58+00:00",
+  "sourcesChecked": 854,
+  "sourceErrors": [
+   "ASD's ACSC alerts: TimeoutError",
+   "ASD's ACSC advisories: TimeoutError",
+   "INCIBE-CERT avisos: TimeoutError",
+   "News US: HTTPError",
+   "News IE: HTTPError",
+   "News ZA: HTTPError",
+   "News PT: HTTPError",
+   "News IT: HTTPError",
+   "News UA: HTTPError",
+   "News FI: HTTPError",
+   "News JP: HTTPError",
+   "News BR: HTTPError",
+   "News IL: HTTPError"
+  ]
+ },
+ {
   "id": "2026-12-18",
   "date": "2026-12-18",
   "auto": true,
