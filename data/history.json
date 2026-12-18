@@ -5,32 +5,24 @@
   "auto": true,
   "level": "yellow",
   "countries": {
-   "US": "yellow",
+   "US": "orange",
    "NL": "yellow",
    "ES": "orange",
-   "GB": "orange",
+   "IT": "yellow",
    "CA": "yellow",
+   "GB": "yellow",
    "FR": "orange",
-   "IN": "yellow",
-   "IE": "yellow"
+   "PT": "yellow",
+   "JP": "orange",
+   "IN": "yellow"
   },
   "regions": {
    "AU-QLD": "orange",
    "AU-NSW": "orange"
   },
   "eu": "green",
-  "headline": "Widespread blackout reported",
+  "headline": "Reported cyber disruption of the power grid",
   "items": [
-   {
-    "text": "What we know as Nigeria power grid collapse plunges millions into darkness - Irish Independent",
-    "source": "Irish Independent",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYjlWeDNBTF93dFMzZ2NadVVseTFrLVVhX0l5dkNQSEw3bkhUMk9HX2dnX3daU2xuazF4bDUyTmZRTnBXZEFidURrRXRjLXdrWHZqMXVtcTZIZ05vOEFkdW5OLWxtMERWRklKV3d3OWdOMEF1M0NTYTBzMElLM1RTNWlIT0NZY3V2YUc4TjRLUXFuQzVQNHplZ1pSSWVqOVAyb2dzUHlpWGFaaHRST1NJMGI1VEhWRU9QbzF0SkI0Ny1PM3ZudlBtYw?oc=5",
-    "level": "orange",
-    "why": "Widespread blackout reported",
-    "targets": [
-     "IE"
-    ]
-   },
    {
     "text": "This is how Spanish healthcare prepares for another blackout, a cyberattack, or a drop in the e-prescription - Demócrata",
     "source": "Demócrata",
@@ -62,6 +54,16 @@
     ]
    },
    {
+    "text": "Assim se prepara a saúde espanhola diante de outro apagão, um ciberataque ou uma queda da receita eletrônica - Demócrata",
+    "source": "Demócrata",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSUliUVl3U2RoUjNkNWhpc2ozN2JMTHpnNG9xMEVkME9OVk1nb2JIUll4cnZsOElUYjlBSEcyeENNSWNURjVkRm42ZUFONTZHUmZ3NkVSY2xtbFRsWWJMUVA2c0xwZHVzRDUwcWZTM2tUNmpIdnliUmVNVkc2YXNyenhJd2xrdkZkRG5TTC1ZZXp1VmZuMk02UEtIZFJiYkxiUk5sU3ZmNW5RTC01QVRFSzZkM05JTWRUWUdLZWs4aFJrclJRWHdHUUJyOUtaa2NwR2RpX1hnOXUtUdIB3wFBVV95cUxQaFBLR2xlbHZpWnRHc3plTlA3NU5tNUxVbmp3LXBmTVVSRGlTR2NoYTFwZVBxUVlBLW5lR2tLdW1sbmVuNGFnb2RlM3dfZW8zLXJOa0JNTnVEMWRKalZrT2VfMFBEZmRaNHJnYlEtQk5VWEloYWoyclNuLWZ3RU5DdFpBWEdSckI5UG9kcUp1S2RXS1B6VXo1UzVNdVlEMEMzbm1xbGotN253WnBYamRFUml6Z0JvN0ZxeWI4SGRUWDI0Z0FFMUlsQXQ1YkNGYjdtM2JTaHdvTHEzYV9DMTlV?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "PT"
+    ]
+   },
+   {
     "text": "Nigeria Faces Second Widespread Blackout in 24 Hours - The New York Times",
     "source": "The New York Times",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTE9hRURldFhWVmxFczNGb05fSUdfbXVQM3VhSUNSdlB4dEhOYnBjeGRRMWRtUy0wWTAyWG1PUFQ3akRVdGRxYkdWb05FbHBMczJmd2dzaE9CZmtxUlFzZVZrMGVvUlZVRGRXaVY2VUdobkhkTjRCQ2xRTzBUaDBaMFR4QQ?oc=5",
@@ -78,7 +80,17 @@
     "level": "orange",
     "why": "Reported cyber disruption of the power grid",
     "targets": [
-     "GB"
+     "US"
+    ]
+   },
+   {
+    "text": "Benzina, gas e luce: ecco come gli hacker possono far saltare tutto (senza blackout) - Energia Oltre",
+    "source": "Energia Oltre",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRzZTbm5HbEY2Qy16dEh1Y2dCUGpnX3czekdUbEI0LTdDZ1FmZjZJU2RHM2dRRG90QXowVFhWLUpwMkJPaUh5SWY5OEgwT0lMVDRLUWhDLWhMX3JIUFVSV0hNOHlRYWRuYVNmdHVibGd6NUw2OTJ1Wk52bjZfeE5mZUlmTndpZm84ZW0wcV90dHpxZWVNc3YyRVV3RFowVDROQUQ4VUxsYVM?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "IT"
     ]
    },
    {
@@ -89,6 +101,26 @@
     "why": "Widespread blackout reported",
     "targets": [
      "IN"
+    ]
+   },
+   {
+    "text": "＜松下奈緒＞灯が契約打ち切りに サイバー攻撃と停電の危機 “までかよ”冨永愛の身にも異変 「アナログナース」最終話 - Yahoo!ニュース",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOanRpNURTMjlVWVZlVktQeV9GbElEeWVJLTVQSzFzT2diTlJrRndnMjhQQU05M0ZYSzdNZV9KUE92aElIQXNtUHhMQm52RXJkaUk2eDlzTjN6NlJnQjRJaHdaYzhUZDcweTg2LXRUeVBIWTVLSnlXVGF5SW5lODV0QUJ6ejBkWUV1WmhMYXlR?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "JP"
+    ]
+   },
+   {
+    "text": "松下奈緒：灯が契約打ち切りに サイバー攻撃と停電の危機 “までかよ”冨永愛の身にも異変 「アナログナース」最終話 - 毎日キレイ",
+    "source": "毎日キレイ",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3d0hUZTJiUkUzR1d6LXFPdTY0b1lROEd6U2FKbm1CYXM4T2V5elo4d3BibzNyS2xTMEd6NktfSVh2R1g5QVBnMEhVS2pyWjdpMk5fYUl5LTJNVmstR01aZ1ppMjJPWlRGdzJLNnh2RQ?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "JP"
     ]
    },
    {
@@ -113,33 +145,23 @@
     ]
    },
    {
-    "text": "Le PDG de Principal Financial déclare qu'il y a des signes d'IA dans la cyberattaque à l'origine de la panne de 12 jours. - Quartz en Français",
-    "source": "Quartz en Français",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DWW1NM0l2NEhsMzlnQ05ybUlRTmhsTlF3RThWaE5wNkFZb2NBc19HSC0zbm8wU1BIZmhLeHB6VjNmZXMtVGloUWl2N0ZNeWdYVE1kQ2lLYUJTRGM4NVFVdEczWHJSNEZEVWlJbno1bHJxanJUQnJyVWxR?oc=5",
+    "text": "＜アナログナース＞最終話 契約打ち切りの“灯”松下奈緒 サイバー攻撃と停電の危機 “までかよ”冨永愛の身にも異変 - Yahoo!ニュース",
+    "source": "Yahoo!ニュース",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVl9uSnRyb1pDT2RmTlNxbHNrMVJ4SXhfVmswZGRqazRIckZfeEExcW1VSTZ5VW5rOV84amY1elQxLTBHM1p4ZnV5clh0WnZOdGpsd1RDWmo3WnNKanVLR3Fzdi1qRGVjTGdvLVpfbEU5WmlzUDFXb1hQYjc3aTVuNGJOOTAyRlZ1UVhSSUNn?oc=5",
     "level": "orange",
     "why": "Reported cyber disruption of the power grid",
     "targets": [
-     "FR"
+     "JP"
     ]
    },
    {
-    "text": "Netbeheerder Stedin ziet forse toename van cyberaanvallen. ‘We moeten ons massaal voorbereiden op een stroomstoring van 72 uur’ - Trouw",
-    "source": "Trouw",
-    "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOMkVJdHpqdXdWZzZZVk9GTDZlZzlVSndZTHR4eXU3bUpaWW9WLTJfc2dyM2Q4N09EellUWktPWGpSemVrTG04amM2OEYwNDNreEpEanRkdVZRcm1ibkthTTJQOXYwWFdYYTFyc3ZNS2VwYzdmOEJSNnV3Qk4xSEJOVjFwX3BRYVpRUWEtYTFRLVBheUpnM3JoS1QxSF9xNDlyRi1CaWNablU5OWJRTUNFQm9Pc2J0VVI0VlViZU8zMUlWWkJoc0h4NGlZMk1ZQzFuUDk5WFFxZERrcnlmV1VkREFMUHhYSTJhcGtaSExWV0VuYVctTVZWWF9VMjR2NnZ5eDZBZFRaN2g?oc=5",
+    "text": "アナログナース：最終話 契約打ち切りの“灯”松下奈緒 サイバー攻撃と停電の危機 “までかよ”冨永愛の身にも異変 - MANTAN WEB",
+    "source": "MANTAN WEB",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aaHo3NkhLWjRzSENHclR0TkgyWFFjdXJpRkJkTndZSzI0Z2xMUjNnQzg1dFpGNGNUb0xqNGxiRmUxbTVuc1ZZVE12RkhvcHg5MzM3c0pQSXlPd2Z2dEZ1WV9wTi03M1haSzdJ?oc=5",
     "level": "orange",
     "why": "Reported cyber disruption of the power grid",
     "targets": [
-     "NL"
-    ]
-   },
-   {
-    "text": "Attempted cyber attack forces Feed-in Tariff Register offline - Utility Week",
-    "source": "Utility Week",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPakNxNjNNWE1paUlubXR5cElmbzJQYmhsYVgtOUhOV2ZUS0huRGZ5enFWOVRRM0U1MjR1RUZUVVp4YnRFVHpybHZ4QlRkQzJzSS1SRFhEZ05GQU5LdHJmUWEtdFFrNmdjTHdWM2hvVVpvX0hVdGVTazNYTHdmLTJFZkRXdWJlMFpPeGdEWkN5RnJXd9IBngFBVV95cUxPNktLN0I2c2Nva0NXSjhFcWZwdFZoQ1E2Sk5WMVVLMHlOdExQTXBYZHY5SW9DOGtLX0NuTTdZOGVRUTd4NXFWU1VaUUEwRkMxYVFhWnU0NV93eTJVVlNKY2h6VmFPalNpaDBqaXVIM0RrUjhMQ1pNVTR3dDlNNXBfMEJsVW9LcFA0NlhFMUoyMnhFWGxFeXE2bE5BMTlxQQ?oc=5",
-    "level": "orange",
-    "why": "Reported cyber disruption of the power grid",
-    "targets": [
-     "GB"
+     "JP"
     ]
    },
    {
@@ -219,17 +241,27 @@
     "level": "yellow",
     "why": "Cyber attack attempt on energy infrastructure reported",
     "targets": [
-     "GB"
+     "US"
     ]
    },
    {
-    "text": "Los cinco puntos débiles de España ante un ciberataque: de la red eléctrica al suministro de agua - MONCLOA.COM",
-    "source": "MONCLOA.COM",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYmdLakV6VzhaRTlvYXFacGNzWVR6X05qRVVreDdFaTBIREJGNm9BSXhtbFdEWFJLR05ONE5vN1RPeG5RVXFRQTludDhCVWt0TEVIV0dycl8zQzdnNEhjTGJxUVkzSEJ2aExrZFNuUG5qRXJ0WUp6c29hNzVmSldlWjY3czlIUTJsbFU4U1dfNWhMblFjQ2c3ZVhvZE5kUTdQRk5peXpsMkVibkR5bXROY05BcmQ4NmNtdGltT0tGTTNUam5STV9IVGtRYi1oVkpweEtRUVpuYw?oc=5",
+    "text": "The Utility of a Cyber Force - Royal United Services Institute (RUSI)",
+    "source": "Royal United Services Institute (RUSI)",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOdXc3blR4Y20ta1VFNFI3N19odjNPUm1ETGNZR0JMV2VzN1lsN00zYjZjVU5JSzNsUVVEdVVPQnlmTjZNNkxldFloY2lkeVBZMER5YnFTTTluZ2R0WjRKODR5bVBvT1RqMm96VkdBdw?oc=5",
     "level": "yellow",
     "why": "Cyber attack attempt on energy infrastructure reported",
     "targets": [
-     "ES"
+     "US"
+    ]
+   },
+   {
+    "text": "Smart grid, l’altra faccia della rivoluzione energetica: cresce il rischio hacker - DigiTech.News",
+    "source": "DigiTech.News",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUjA5TERNN25VdV9ibnhDeklLTlZ1NmVUYzA3MWw4WEF5MzBKR2tTZXFnTjNSTDBUY2pacU82cnplLVBkZTZHQlowWW9fYW0ycndGUzktS2JEcVlfdEZZZ3RZdXVzSkItVW9zcU5oNjk2bFJPTXFVdmcyNGdvalNEM2FwczZEVHBKNS14Q2ZpRHRaSmVTbFFiYkRCV1EtQXBwTkltbnZxbGlXN1NsUFREVXU0RjJHbVp1SS1Sdlpld2tGLW8?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "IT"
     ]
    },
    {
@@ -303,9 +335,9 @@
     ]
    },
    {
-    "text": "Oxford Instruments Imaris Viewer",
+    "text": "LPD-MAX LPD-503",
     "source": "CISA advisories",
-    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
     "level": "yellow",
     "why": "CISA advisories: critical infrastructure advisory",
     "targets": [
@@ -313,9 +345,9 @@
     ]
    },
    {
-    "text": "LPD-MAX LPD-503",
+    "text": "Oxford Instruments Imaris Viewer",
     "source": "CISA advisories",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
     "level": "yellow",
     "why": "CISA advisories: critical infrastructure advisory",
     "targets": [
@@ -343,16 +375,6 @@
     ]
    },
    {
-    "text": "AN ICONIC DUNE SANDWORM COMES TO LIFE IN ABU DHABI'S LIWA DESERT, HOME OF ARRAKIS - ACROFAN USA",
-    "source": "ACROFAN USA",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PZHJ4ZDV3UUhxZEVqLVU3UGhCTVFNb1hNa2szVkhrQ1Rrb1BwMVZab3lrRUx2bWJHWHpXUTMtd1pSM2ZZQXhWdUwwajVZYjROVUhoUFQ2Nmp3cUlW?oc=5",
-    "level": "yellow",
-    "why": "State hacking group linked to infrastructure in this country",
-    "targets": [
-     "US"
-    ]
-   },
-   {
     "text": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
     "source": "NCSC-NL",
     "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
@@ -373,16 +395,6 @@
     ]
    },
    {
-    "text": "Mitsubishi Electric GX Works3",
-    "source": "CISA advisories",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-    "level": "yellow",
-    "why": "CISA advisories: critical infrastructure advisory",
-    "targets": [
-     "US"
-    ]
-   },
-   {
     "text": "Siemens SICAM FCM Configurator",
     "source": "CISA advisories",
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
@@ -393,9 +405,9 @@
     ]
    },
    {
-    "text": "Schneider Electric PowerLogic Engineering Suite",
+    "text": "Advance Care IP Nurse Call System",
     "source": "CISA advisories",
-    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
     "level": "yellow",
     "why": "CISA advisories: critical infrastructure advisory",
     "targets": [
@@ -403,9 +415,9 @@
     ]
    },
    {
-    "text": "Advance Care IP Nurse Call System",
+    "text": "Schneider Electric PowerLogic Engineering Suite",
     "source": "CISA advisories",
-    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
     "level": "yellow",
     "why": "CISA advisories: critical infrastructure advisory",
     "targets": [
@@ -428,6 +440,16 @@
     "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
     "level": "yellow",
     "why": "CISA advisories: critical infrastructure advisory",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Mitsubishi Electric GX Works3",
+    "source": "CISA ICS advisories",
+    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+    "level": "yellow",
+    "why": "CISA ICS advisories: critical infrastructure advisory",
     "targets": [
      "US"
     ]
@@ -459,22 +481,11 @@
    "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
    "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
   },
-  "checkedAt": "2026-12-18T14:58+00:00",
-  "sourcesChecked": 854,
+  "checkedAt": "2026-12-18T23:35+00:00",
+  "sourcesChecked": 925,
   "sourceErrors": [
    "ASD's ACSC alerts: TimeoutError",
-   "ASD's ACSC advisories: TimeoutError",
-   "INCIBE-CERT avisos: TimeoutError",
-   "News US: HTTPError",
-   "News IE: HTTPError",
-   "News ZA: HTTPError",
-   "News PT: HTTPError",
-   "News IT: HTTPError",
-   "News UA: HTTPError",
-   "News FI: HTTPError",
-   "News JP: HTTPError",
-   "News BR: HTTPError",
-   "News IL: HTTPError"
+   "ASD's ACSC advisories: TimeoutError"
   ]
  },
  {
