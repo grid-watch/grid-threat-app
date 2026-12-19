@@ -4,21 +4,18 @@
  "auto": true,
  "level": "yellow",
  "countries": {
-  "US": "orange",
+  "US": "yellow",
   "NL": "yellow",
   "ES": "orange",
   "PL": "yellow",
   "UA": "yellow",
-  "IT": "yellow",
+  "TW": "yellow",
   "AU": "yellow",
   "JP": "yellow",
-  "TW": "yellow",
   "PH": "yellow",
   "KR": "yellow",
   "NZ": "yellow",
-  "CZ": "yellow",
   "FR": "yellow",
-  "IN": "yellow",
   "GB": "yellow"
  },
  "regions": {
@@ -36,6 +33,16 @@
    "why": "Reported cyber disruption of the power grid",
    "targets": [
     "NL"
+   ]
+  },
+  {
+   "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
+   "source": "Herald.Wales",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+   "level": "orange",
+   "why": "Widespread blackout reported",
+   "targets": [
+    "GB"
    ]
   },
   {
@@ -79,46 +86,6 @@
    ]
   },
   {
-   "text": "Can hackers shut down the US power grid? - globaloilshock.com",
-   "source": "globaloilshock.com",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGRCOU1EY0NiWjFXemhJZDBoUTd2OGhhVG5zdmhsRG9yTW9ZZGR6TjJIdU5pQmZXb3dQejhxVXp6bmJIN2E5V1g5c0JnUHc3RTdvWTlFZ3JXR0ExOV8xNnpDam5jZVZtRWgyZU1JUUdiOGg2X3ZKQWY2VkMyVjJwODVvOTdxSVh0UDVFS0t0NzFjZG1XbVE?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Benzina, gas e luce: ecco come gli hacker possono far saltare tutto (senza blackout) - Energia Oltre",
-   "source": "Energia Oltre",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRzZTbm5HbEY2Qy16dEh1Y2dCUGpnX3czekdUbEI0LTdDZ1FmZjZJU2RHM2dRRG90QXowVFhWLUpwMkJPaUh5SWY5OEgwT0lMVDRLUWhDLWhMX3JIUFVSV0hNOHlRYWRuYVNmdHVibGd6NUw2OTJ1Wk52bjZfeE5mZUlmTndpZm84ZW0wcV90dHpxZWVNc3YyRVV3RFowVDROQUQ4VUxsYVM?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "IT"
-   ]
-  },
-  {
-   "text": "After Cuba, Nigeria Hit By Nationwide Blackout As Power Grid Collapses For Second Time In 24 Hours - Outlook India",
-   "source": "Outlook India",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQazBNUWprVmx4R25XMHQ1TURqbnRmY2ptNEl2Q210SlZ2aVNJSUF5ZkV2QVVJN1JaMXJOMnRMeDlfYU9EWTBINnJiTEZ3b2JISWduWnZ2LVVzX2xFTUF2cWtEZzRQUUlOUVp5ODJRUTFyYS1pNi1XS3FFX2cwVlBOZkZtUTNLNV9zckxCZWhfbWxBRlREVDhGNXFOUGp0YWVGNEVKbkw1SVNzeE00LUFn0gG8AUFVX3lxTFAyTXhEd2xCWHRpTXZrQ2ZMeWNzX1Y2UDlScGxBY1ducVBCdDJmalEtRDR2Vy04dWI4Zkhvc2p3QkdxTHFlWVVQa2IyYUpSUnlUZm5QaHZwR2piZDZGUEw0eVlNR1lzeUJfZnFsb2xNQkpiSVBOaHFfRXFSUXdOa21ZRG1qTGZBWUV3T0ZBU1NpRzB5Q0F3aGpZY3VCM251Y19RSG05OTg4bUN0NkZKYnljV2lBOVlpR3dsSWFl?oc=5",
-   "level": "orange",
-   "why": "Widespread blackout reported",
-   "targets": [
-    "IN"
-   ]
-  },
-  {
-   "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
-   "source": "Herald.Wales",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
-   "level": "orange",
-   "why": "Widespread blackout reported",
-   "targets": [
-    "GB"
-   ]
-  },
-  {
    "text": "Non-credible contingency event - QLD region - 16/12/2026 [POWER SYSTEM EVENTS]",
    "source": "AEMO",
    "url": "https://nemweb.com.au/Reports/CURRENT/Market_Notice/NEMITWEB1_MKTNOTICE_20261216.R147311",
@@ -159,29 +126,13 @@
    ]
   },
   {
-   "text": "Live-fire drills around Taiwan completed successfully: China - New Age BD",
-   "source": "New Age BD",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10MmNJNDlsWXBDWlRLZ1pLMGJlQ1BULXNDenctZm5xNU5GaTk5R01NbWMyOVFxc2JPWXB2MFZvZl9CSWNYNktnanZzYl96d0REbW0zalVjbzNmZ2dPZ0FtczFPNEZ6dkF1MDFV?oc=5",
+   "text": "當AI駭客蜂群來襲，電網撐得了幾分鐘？ - Yahoo新聞",
+   "source": "Yahoo新聞",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONXV3M1ZfXzRTb0VEbTAzS1MtVnY1NGE3M3Vrbmt5WU5VMkUya1ZsZXpKLXZIdGdYTG95bF9BbzRNMU9KUVhWY0wwSWZlWnY4Nm1OQkExWmlKMGM2TDAyTHFfbkl4VkVfNzBpMkpGWWlaSWVYVExNRy1najhLSDQ4cWJrMWIyQlJpbjhpWHZleU1qQTA4eTFvcVFGeGNZbFZ4ZHhWR1I3cVZfOXZ0bDhVWlhQLTJZWjZYbXAwMGVmbDJNcHU3NG1SRXVVTGRXc3dTWXVnT3Z1YjJCU1ROX2JteXowa2d0d0xnc1BfdXRic1l1aXNLc1VqV0RXVUY2YjhmdGpveHI3b19WcXc?oc=5",
    "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
+   "why": "Cyber attack attempt on energy infrastructure reported",
    "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
-   "text": "Why the Sandworms in Dune: Part Three Move Like Whales Through Sand - Around Prague",
-   "source": "Around Prague",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdFdMNV94dXNvZFFFSlZBdUZFNUJMOFQ3RTBwSVk1Q0x4aXlBSFAxR0dXWm4zSUVvX1poTU0tMnU1ZC1zc2cxdHFRcE9xQU9RamJERWJZNXhDLVdGaTBYbUFsSkZtQnB3dV9ScUloOHJXZEFSMjE4ZEFNbEhtTE9kZzJhdXhIaFBtY1BnTEdZSGZ1QUdUU2lzcURXYXZCcFQyNVMxRlJnaWZtQQ?oc=5",
-   "level": "yellow",
-   "why": "State hacking group linked to infrastructure in this country",
-   "targets": [
-    "CZ"
+    "TW"
    ]
   },
   {
@@ -265,23 +216,19 @@
    ]
   },
   {
-   "text": "Microsoft’s Cyberattack Warning: Who Pays to Protect the Power Grid? - WIBC 93.1 FM",
-   "source": "WIBC 93.1 FM",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZk84bWZCOFlZUWcyZk9QRUJPNHdobmdLN1hpWEdTbkR3eHg0UEtNLWFXaF92U0gtek40OURaLXlKdnpGaERhalBfMURwbDVLNXZKa19JTnZvV094Q21WUU0xRUMzNHdVckYyYUdqYTVJZ0YwSkdZUmlEVElDZloxSkE3ejUwbU9nWFZQem9SODY2UjJv?oc=5",
+   "text": "Taiwan kicks off military drills in face of China threat - New Age BD",
+   "source": "New Age BD",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeW9kMjc0TTlmRkIzRi1LTTFvRzJ5Z0hrVENYYTAzdTBwaEJEM0xkN2NVRTNxYVNEcWF6SnFuQTF5Z3czdV8tMkt4Ti0tUFZyd3EwWGljZ0dxLXZHVUUtRVRZdGhmSjBGZHJiMjBtVmdocjBkZWdqVW1Mc1I2V2ZOaHM3Yw?oc=5",
    "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
+   "why": "Taiwan Strait escalation or major exercise",
    "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Smart grid, l’altra faccia della rivoluzione energetica: cresce il rischio hacker - DigiTech.News",
-   "source": "DigiTech.News",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUjA5TERNN25VdV9ibnhDeklLTlZ1NmVUYzA3MWw4WEF5MzBKR2tTZXFnTjNSTDBUY2pacU82cnplLVBkZTZHQlowWW9fYW0ycndGUzktS2JEcVlfdEZZZ3RZdXVzSkItVW9zcU5oNjk2bFJPTXFVdmcyNGdvalNEM2FwczZEVHBKNS14Q2ZpRHRaSmVTbFFiYkRCV1EtQXBwTkltbnZxbGlXN1NsUFREVXU0RjJHbVp1SS1Sdlpld2tGLW8?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "IT"
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
    ]
   },
   {
@@ -501,11 +448,11 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-19T14:06+00:00",
- "sourcesChecked": 904,
+ "checkedAt": "2026-12-19T22:57+00:00",
+ "sourcesChecked": 907,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError",
-  "News CA: HTTPError"
+  "CERT-EU: HTTPError"
  ]
 }
