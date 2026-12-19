@@ -1,19 +1,25 @@
 {
- "id": "2026-12-19",
- "date": "2026-12-19",
+ "id": "2026-12-20",
+ "date": "2026-12-20",
  "auto": true,
  "level": "yellow",
  "countries": {
   "US": "orange",
   "NL": "yellow",
   "ES": "orange",
+  "PL": "yellow",
+  "UA": "yellow",
   "IT": "yellow",
-  "CA": "yellow",
-  "GB": "yellow",
-  "FR": "orange",
-  "PT": "yellow",
-  "JP": "orange",
-  "IN": "yellow"
+  "AU": "yellow",
+  "JP": "yellow",
+  "TW": "yellow",
+  "PH": "yellow",
+  "KR": "yellow",
+  "NZ": "yellow",
+  "CZ": "yellow",
+  "FR": "yellow",
+  "IN": "yellow",
+  "GB": "yellow"
  },
  "regions": {
   "AU-QLD": "orange",
@@ -23,9 +29,19 @@
  "headline": "Reported cyber disruption of the power grid",
  "items": [
   {
-   "text": "This is how Spanish healthcare prepares for another blackout, a cyberattack, or a drop in the e-prescription - Demócrata",
-   "source": "Demócrata",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNDVxbmllTGZCQ0N4NzF2RjE4bEswZ09WMUZKdzZES3dLNDZnaUc4OGxaT1dSLXF6SUFuTzBWYi1xeXJ6b2lJQy1pT3lFRWVEMnlnSVE3VnVmVVBHY0ZiNmhsYlFOa1F3U1FLVzdINndjSkVtVlZXcmpuajRXR2tNbExrZGxHTFpwR3VFQmduQkI5dUp1M0JaZVh3eHE4ZFRUazBDTUR4SU1HenM3Q1FVUmVqSy1mR29WN1FIemZ6WGR2U2thOGNRZHFKY19oTHFUNkkwWmdTVlV1Z9IB3wFBVV95cUxPODl4X1NESkpER2pHVDNuVllJUWZ1SXBfUjJIVlZFTzRsZ0tvRUZjZXh3akxoODFzNHBoazZaSTBMUzZNLTlUaUVoTThyNGI0ME5sVFhxTGtxMmtsVjU3OS1YRHF3VGFVLXRqazk3TXNqUlctRGZ3NlBuckprOGZxQVBhVXZMUmR1WF9mN29rcEM3c0wyWWczUlcwUWFQcmNqcjcxZ0l5dDVENG5PUUlHWGtIY1NORUh2MUNCd01uWDViM0F0X0dtbG5ReHpmRFNEbng4S2VFbHNSTGVLRkVn?oc=5",
+   "text": "Netbeheerder Stedin ziet forse toename van cyberaanvallen: „We moeten ons massaal voorbereiden op een stroomstoring van 72 uur” - Reformatorisch Dagblad",
+   "source": "Reformatorisch Dagblad",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZVFLZkMybWkyeEg3a3VJbzZQbEo5LUt0RGJVSUQtdUVhRjhDV1FseEJkbE90MkxBODFCemJILXlWWVdpYng3ODJkaTNxcjJtcWVkckwtbGY2c1VWZzUtTWY4clFkU1l1aWhWOXo4QlR4MkxCeGsxOUFHVmhEdW0wSWM0YkQ2MmZqMTduMkV6SW9RbkhrZ1VobFdhS2MzYlFfM1ZWbTNLelk1R01vbFlVaU5kRGsxNmlQeWloRXBOdWxYbkExSmxtZ2xNZkEtLUlhWFJ4alZQaHd0c2pv?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "NL"
+   ]
+  },
+  {
+   "text": "¿Y si el próximo apagón es por un ciberataque? Empieza la carrera de las energéticas para evitarlo - El Confidencial",
+   "source": "El Confidencial",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNd2Rjd1c3cjlwM09OLVFrOThPbEtCU3N5VnhpcUxoVHphTDFzUzlOU2pFbHpWaXp4Y1JwNjVULTIxUWRObzVXbjRfOUxjOVlIbFlNQldGVk56ZjlGRG9mWkJLa1BzaHI2M2tzZmVUdTROWEZJb2QzQkV0MUR5N3Y5bEk0dmlaQ3hjUGFjaElvUnVpU1FicXR3eDA0anlpS1RBcnB4MHVfWmUxZGZVYUY2bjBjUEZaUQ?oc=5",
    "level": "orange",
    "why": "Reported cyber disruption of the power grid",
    "targets": [
@@ -50,16 +66,6 @@
    "why": "Reported cyber disruption of the power grid",
    "targets": [
     "ES"
-   ]
-  },
-  {
-   "text": "Assim se prepara a saúde espanhola diante de outro apagão, um ciberataque ou uma queda da receita eletrônica - Demócrata",
-   "source": "Demócrata",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSUliUVl3U2RoUjNkNWhpc2ozN2JMTHpnNG9xMEVkME9OVk1nb2JIUll4cnZsOElUYjlBSEcyeENNSWNURjVkRm42ZUFONTZHUmZ3NkVSY2xtbFRsWWJMUVA2c0xwZHVzRDUwcWZTM2tUNmpIdnliUmVNVkc2YXNyenhJd2xrdkZkRG5TTC1ZZXp1VmZuMk02UEtIZFJiYkxiUk5sU3ZmNW5RTC01QVRFSzZkM05JTWRUWUdLZWs4aFJrclJRWHdHUUJyOUtaa2NwR2RpX1hnOXUtUdIB3wFBVV95cUxQaFBLR2xlbHZpWnRHc3plTlA3NU5tNUxVbmp3LXBmTVVSRGlTR2NoYTFwZVBxUVlBLW5lR2tLdW1sbmVuNGFnb2RlM3dfZW8zLXJOa0JNTnVEMWRKalZrT2VfMFBEZmRaNHJnYlEtQk5VWEloYWoyclNuLWZ3RU5DdFpBWEdSckI5UG9kcUp1S2RXS1B6VXo1UzVNdVlEMEMzbm1xbGotN253WnBYamRFUml6Z0JvN0ZxeWI4SGRUWDI0Z0FFMUlsQXQ1YkNGYjdtM2JTaHdvTHEzYV9DMTlV?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "PT"
    ]
   },
   {
@@ -103,64 +109,13 @@
    ]
   },
   {
-   "text": "＜松下奈緒＞灯が契約打ち切りに サイバー攻撃と停電の危機 “までかよ”冨永愛の身にも異変 「アナログナース」最終話 - Yahoo!ニュース",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOanRpNURTMjlVWVZlVktQeV9GbElEeWVJLTVQSzFzT2diTlJrRndnMjhQQU05M0ZYSzdNZV9KUE92aElIQXNtUHhMQm52RXJkaUk2eDlzTjN6NlJnQjRJaHdaYzhUZDcweTg2LXRUeVBIWTVLSnlXVGF5SW5lODV0QUJ6ejBkWUV1WmhMYXlR?oc=5",
+   "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
+   "source": "Herald.Wales",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
    "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
+   "why": "Widespread blackout reported",
    "targets": [
-    "JP"
-   ]
-  },
-  {
-   "text": "松下奈緒：灯が契約打ち切りに サイバー攻撃と停電の危機 “までかよ”冨永愛の身にも異変 「アナログナース」最終話 - 毎日キレイ",
-   "source": "毎日キレイ",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3d0hUZTJiUkUzR1d6LXFPdTY0b1lROEd6U2FKbm1CYXM4T2V5elo4d3BibzNyS2xTMEd6NktfSVh2R1g5QVBnMEhVS2pyWjdpMk5fYUl5LTJNVmstR01aZ1ppMjJPWlRGdzJLNnh2RQ?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "JP"
-   ]
-  },
-  {
-   "text": "Canada Issues Digital Blackout Guide as UK Warns Cyberattacks Could Leave People Unable to Withdraw Cash - www.techtimes.co.uk",
-   "source": "www.techtimes.co.uk",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcFQxajNpcDEyMnMxMVVVUjAtLWRQMTJ6cXpxemZFSjVhcTl3WUlvT3J6eHNpbkNxM3FBTWRTcVhwbGpqLWR6YVdyOUJ2dHpySHNYVGZaeFpYdERZeGtGQ2dLMzBLcE5uZHlfRkVMaTNIb2loMEYxaGRLY01aSko0VFJJQXB4SGZ3NWlj?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "CA",
     "GB"
-   ]
-  },
-  {
-   "text": "Panne Facebook et WhatsApp : Meta met en cause un système interne, pas une cyberattaque - Stéphane Larue News",
-   "source": "Stéphane Larue News",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY0l6UEJYaFZBUVJwczY4a0JlSzNNTFZkX3BBWnFFazh6VnUxVUlsdzRQa3U1R0pjTFREdzlVNUtDcGt5QzBPdDNvQnpPbEdWeEYzLTFZeDBVc1E3X3JKdDh0Z0ZxUWFJN2VhaVFwYWFuZ3FUOE1adDN3Y2xjQ3UwbHZRSFVsVzVnenpKdkRjLW9Zclo2ZGV1MGM4SXozNmhoQnBEaEZzMS1yVG9kMWNDSQ?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "FR"
-   ]
-  },
-  {
-   "text": "＜アナログナース＞最終話 契約打ち切りの“灯”松下奈緒 サイバー攻撃と停電の危機 “までかよ”冨永愛の身にも異変 - Yahoo!ニュース",
-   "source": "Yahoo!ニュース",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVl9uSnRyb1pDT2RmTlNxbHNrMVJ4SXhfVmswZGRqazRIckZfeEExcW1VSTZ5VW5rOV84amY1elQxLTBHM1p4ZnV5clh0WnZOdGpsd1RDWmo3WnNKanVLR3Fzdi1qRGVjTGdvLVpfbEU5WmlzUDFXb1hQYjc3aTVuNGJOOTAyRlZ1UVhSSUNn?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "JP"
-   ]
-  },
-  {
-   "text": "アナログナース：最終話 契約打ち切りの“灯”松下奈緒 サイバー攻撃と停電の危機 “までかよ”冨永愛の身にも異変 - MANTAN WEB",
-   "source": "MANTAN WEB",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aaHo3NkhLWjRzSENHclR0TkgyWFFjdXJpRkJkTndZSzI0Z2xMUjNnQzg1dFpGNGNUb0xqNGxiRmUxbTVuc1ZZVE12RkhvcHg5MzM3c0pQSXlPd2Z2dEZ1WV9wTi03M1haSzdJ?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "JP"
    ]
   },
   {
@@ -191,6 +146,82 @@
    "why": "AEMO notice: load shedding or actual LOR3 (grid emergency)",
    "targets": [
     "AU-NSW"
+   ]
+  },
+  {
+   "text": "Non-credible contingency event - NSW region - 19/12/2026 [POWER SYSTEM EVENTS]",
+   "source": "AEMO",
+   "url": "https://nemweb.com.au/Reports/CURRENT/Market_Notice/NEMITWEB1_MKTNOTICE_20261219.R147345",
+   "level": "orange",
+   "why": "AEMO notice: load shedding or actual LOR3 (grid emergency)",
+   "targets": [
+    "AU-NSW"
+   ]
+  },
+  {
+   "text": "Live-fire drills around Taiwan completed successfully: China - New Age BD",
+   "source": "New Age BD",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10MmNJNDlsWXBDWlRLZ1pLMGJlQ1BULXNDenctZm5xNU5GaTk5R01NbWMyOVFxc2JPWXB2MFZvZl9CSWNYNktnanZzYl96d0REbW0zalVjbzNmZ2dPZ0FtczFPNEZ6dkF1MDFV?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "Why the Sandworms in Dune: Part Three Move Like Whales Through Sand - Around Prague",
+   "source": "Around Prague",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdFdMNV94dXNvZFFFSlZBdUZFNUJMOFQ3RTBwSVk1Q0x4aXlBSFAxR0dXWm4zSUVvX1poTU0tMnU1ZC1zc2cxdHFRcE9xQU9RamJERWJZNXhDLVdGaTBYbUFsSkZtQnB3dV9ScUloOHJXZEFSMjE4ZEFNbEhtTE9kZzJhdXhIaFBtY1BnTEdZSGZ1QUdUU2lzcURXYXZCcFQyNVMxRlJnaWZtQQ?oc=5",
+   "level": "yellow",
+   "why": "State hacking group linked to infrastructure in this country",
+   "targets": [
+    "CZ"
+   ]
+  },
+  {
+   "text": "Ukraine Power Grid Cyberattacks: 2015, 2016, 2022 | GOS - globaloilshock.com",
+   "source": "globaloilshock.com",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXVya0Z1ZVhxcmtYdENBblV3LUVIZ1l0VzI3U0xnV013NVVWa0NBd1p4S3NrU3BJeGZ5QTNQTGx3TWQxaEtxZ3JtaXE2Mm1GN0JYMk9MUGhLSHNxVzA3c3NLemJPMVdSRDM4cEFKR0FuWFFtRjUzMl9CM08yOWRWNWxxY2cwNm1aNlE?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
+   "targets": [
+    "UA"
+   ]
+  },
+  {
+   "text": "Poland Power Grid Cyberattack 2025: What Happened | GOS - globaloilshock.com",
+   "source": "globaloilshock.com",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLVhQdzhDd1EtYUFzSkNqVHpncm5nNnliTmM1TVhnaDNfbmdLcnRvMUxjejUxaVUwdDhsQS1WTUpvUk45VlpOZFFmUUVza1h0Q1ZTaEp6blAteElsQWFja3lnVmNrcU82czQ4b1RER2VLVDZjN1l4ZVNmTWVnR2ZkV1ZwWUFlWFZ4TzAxTjVR?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
+   "targets": [
+    "PL"
+   ]
+  },
+  {
+   "text": "Potential False Alarms of Alien Life, the First New U.S. Land Mammal in 80 Years, and Real-Life 'Dune' Sandworms - Discover Magazine",
+   "source": "Discover Magazine",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbmZ1Tmo4V0JpY2pzWG9tZUI2ZkM0Zk1hWGR2SmMtbmVFT0tyc19QcDJ1QjF6QjFqWjFYanJNcmFFNmxIVk05RFpSZnplSzZOQVpUWmFPQ2JDZU45NTJNZFYzeXRvaWgtMDhGZnJtaWVfU2pENFVrbUdKVWJxUy1XTG9vWERpb2VnMzFMaVJyR3lBOGJ3M2JPX2pDekV6MFJZRFkyY2RYWF83SmVSR2E0Wm8wYko4ODA5Wkt4Vmdwb1p0SU9MeFNzYkt0QXJiTjZTb2Y5b3pRRW1aM0N1WDVB?oc=5",
+   "level": "yellow",
+   "why": "State hacking group linked to infrastructure in this country",
+   "targets": [
+    "US"
+   ]
+  },
+  {
+   "text": "У США засудили Артема Ревенського за кібератаки на енергосистеми України - reNews",
+   "source": "reNews",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CcVhlVjFvTUlaSzdaSUUzaHFfb3lUMnpyekl3VnBnNWsxQV9mX0hBMEdQbUJCTVBBT202TGxQMmVQcHZSNDRNT3BDREQwdnE0U25EMTZkNW4xRktlV3RlWTU5UEVnY3htSnBnQ2pqeFZXTkNMampMa01iRHBNeEE?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
+   "targets": [
+    "UA"
    ]
   },
   {
@@ -237,16 +268,6 @@
    "text": "Microsoft’s Cyberattack Warning: Who Pays to Protect the Power Grid? - WIBC 93.1 FM",
    "source": "WIBC 93.1 FM",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZk84bWZCOFlZUWcyZk9QRUJPNHdobmdLN1hpWEdTbkR3eHg0UEtNLWFXaF92U0gtek40OURaLXlKdnpGaERhalBfMURwbDVLNXZKa19JTnZvV094Q21WUU0xRUMzNHdVckYyYUdqYTVJZ0YwSkdZUmlEVElDZloxSkE3ejUwbU9nWFZQem9SODY2UjJv?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "The Utility of a Cyber Force - Royal United Services Institute (RUSI)",
-   "source": "Royal United Services Institute (RUSI)",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOdXc3blR4Y20ta1VFNFI3N19odjNPUm1ETGNZR0JMV2VzN1lsN00zYjZjVU5JSzNsUVVEdVVPQnlmTjZNNkxldFloY2lkeVBZMER5YnFTTTluZ2R0WjRKODR5bVBvT1RqMm96VkdBdw?oc=5",
    "level": "yellow",
    "why": "Cyber attack attempt on energy infrastructure reported",
    "targets": [
@@ -480,10 +501,11 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-18T23:35+00:00",
- "sourcesChecked": 925,
+ "checkedAt": "2026-12-19T14:06+00:00",
+ "sourcesChecked": 904,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
-  "ASD's ACSC advisories: TimeoutError"
+  "ASD's ACSC advisories: TimeoutError",
+  "News CA: HTTPError"
  ]
 }
