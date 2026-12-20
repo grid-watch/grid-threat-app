@@ -6,9 +6,6 @@
  "countries": {
   "US": "yellow",
   "NL": "yellow",
-  "ES": "yellow",
-  "PL": "yellow",
-  "UA": "yellow",
   "TW": "yellow",
   "AU": "yellow",
   "JP": "yellow",
@@ -16,6 +13,8 @@
   "KR": "yellow",
   "NZ": "yellow",
   "CZ": "yellow",
+  "ES": "yellow",
+  "IT": "yellow",
   "GB": "yellow"
  },
  "regions": {
@@ -25,13 +24,13 @@
  "headline": "Reported cyber disruption of the power grid",
  "items": [
   {
-   "text": "Netbeheerder Stedin ziet forse toename van cyberaanvallen: „We moeten ons massaal voorbereiden op een stroomstoring van 72 uur” - Reformatorisch Dagblad",
-   "source": "Reformatorisch Dagblad",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZVFLZkMybWkyeEg3a3VJbzZQbEo5LUt0RGJVSUQtdUVhRjhDV1FseEJkbE90MkxBODFCemJILXlWWVdpYng3ODJkaTNxcjJtcWVkckwtbGY2c1VWZzUtTWY4clFkU1l1aWhWOXo4QlR4MkxCeGsxOUFHVmhEdW0wSWM0YkQ2MmZqMTduMkV6SW9RbkhrZ1VobFdhS2MzYlFfM1ZWbTNLelk1R01vbFlVaU5kRGsxNmlQeWloRXBOdWxYbkExSmxtZ2xNZkEtLUlhWFJ4alZQaHd0c2pv?oc=5",
+   "text": "Allstate ammette l’attacco hacker dietro il blackout dei sistemi - TecnoAndroid",
+   "source": "TecnoAndroid",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSFlvb1BaYkVlVmN2c2xxX2FvdU1tQkhNVVNHSVdxV09sV3pRVTRzX3NEazhMdUU5SDBvcTdqS1l1WENFV3g2eWZ2Y3EzbDJqS1ctUWxBSXZJakk1UnVJRTRCcWdQZXVjRjZTbTF2eXc2OWVSb284MllTQkJRVDUtUENwZWEtbDhmTlhiQUw2anVKRWlTVnVKME1WUzVGSHQzMGlUbUh0dEY?oc=5",
    "level": "orange",
    "why": "Reported cyber disruption of the power grid",
    "targets": [
-    "NL"
+    "IT"
    ]
   },
   {
@@ -42,6 +41,16 @@
    "why": "Widespread blackout reported",
    "targets": [
     "GB"
+   ]
+  },
+  {
+   "text": "Netbeheerder Stedin ziet forse toename van cyberaanvallen: „We moeten ons massaal voorbereiden op een stroomstoring van 72 uur” - Reformatorisch Dagblad",
+   "source": "Reformatorisch Dagblad",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZVFLZkMybWkyeEg3a3VJbzZQbEo5LUt0RGJVSUQtdUVhRjhDV1FseEJkbE90MkxBODFCemJILXlWWVdpYng3ODJkaTNxcjJtcWVkckwtbGY2c1VWZzUtTWY4clFkU1l1aWhWOXo4QlR4MkxCeGsxOUFHVmhEdW0wSWM0YkQ2MmZqMTduMkV6SW9RbkhrZ1VobFdhS2MzYlFfM1ZWbTNLelk1R01vbFlVaU5kRGsxNmlQeWloRXBOdWxYbkExSmxtZ2xNZkEtLUlhWFJ4alZQaHd0c2pv?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "NL"
    ]
   },
   {
@@ -85,9 +94,9 @@
    ]
   },
   {
-   "text": "當AI駭客蜂群來襲，電網撐得了幾分鐘？ - Yahoo新聞",
-   "source": "Yahoo新聞",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONXV3M1ZfXzRTb0VEbTAzS1MtVnY1NGE3M3Vrbmt5WU5VMkUya1ZsZXpKLXZIdGdYTG95bF9BbzRNMU9KUVhWY0wwSWZlWnY4Nm1OQkExWmlKMGM2TDAyTHFfbkl4VkVfNzBpMkpGWWlaSWVYVExNRy1najhLSDQ4cWJrMWIyQlJpbjhpWHZleU1qQTA4eTFvcVFGeGNZbFZ4ZHhWR1I3cVZfOXZ0bDhVWlhQLTJZWjZYbXAwMGVmbDJNcHU3NG1SRXVVTGRXc3dTWXVnT3Z1YjJCU1ROX2JteXowa2d0d0xnc1BfdXRic1l1aXNLc1VqV0RXVUY2YjhmdGpveHI3b19WcXc?oc=5",
+   "text": "當AI駭客蜂群來襲，電網撐得了幾分鐘？ - 上報Up Media",
+   "source": "上報Up Media",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFByQXhSelhzbUtrUUZoVG54WTdqc2RHNVNEY2RCejBzS1MtZHNNaXJ5blBvbEw4V29GbWZlRGVUcVNhMHJOLVhVeVlLdWVmUkNnV0JFN1JfVHcyWFY1UVllUk9sOEhNY2Ju?oc=5",
    "level": "yellow",
    "why": "Cyber attack attempt on energy infrastructure reported",
    "targets": [
@@ -118,76 +127,6 @@
    "why": "State hacking group linked to infrastructure in this country",
    "targets": [
     "CZ"
-   ]
-  },
-  {
-   "text": "Ukraine Power Grid Cyberattacks: 2015, 2016, 2022 | GOS - globaloilshock.com",
-   "source": "globaloilshock.com",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXVya0Z1ZVhxcmtYdENBblV3LUVIZ1l0VzI3U0xnV013NVVWa0NBd1p4S3NrU3BJeGZ5QTNQTGx3TWQxaEtxZ3JtaXE2Mm1GN0JYMk9MUGhLSHNxVzA3c3NLemJPMVdSRDM4cEFKR0FuWFFtRjUzMl9CM08yOWRWNWxxY2cwNm1aNlE?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "UA"
-   ]
-  },
-  {
-   "text": "Poland Power Grid Cyberattack 2025: What Happened | GOS - globaloilshock.com",
-   "source": "globaloilshock.com",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLVhQdzhDd1EtYUFzSkNqVHpncm5nNnliTmM1TVhnaDNfbmdLcnRvMUxjejUxaVUwdDhsQS1WTUpvUk45VlpOZFFmUUVza1h0Q1ZTaEp6blAteElsQWFja3lnVmNrcU82czQ4b1RER2VLVDZjN1l4ZVNmTWVnR2ZkV1ZwWUFlWFZ4TzAxTjVR?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "PL"
-   ]
-  },
-  {
-   "text": "Potential False Alarms of Alien Life, the First New U.S. Land Mammal in 80 Years, and Real-Life 'Dune' Sandworms - Discover Magazine",
-   "source": "Discover Magazine",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbmZ1Tmo4V0JpY2pzWG9tZUI2ZkM0Zk1hWGR2SmMtbmVFT0tyc19QcDJ1QjF6QjFqWjFYanJNcmFFNmxIVk05RFpSZnplSzZOQVpUWmFPQ2JDZU45NTJNZFYzeXRvaWgtMDhGZnJtaWVfU2pENFVrbUdKVWJxUy1XTG9vWERpb2VnMzFMaVJyR3lBOGJ3M2JPX2pDekV6MFJZRFkyY2RYWF83SmVSR2E0Wm8wYko4ODA5Wkt4Vmdwb1p0SU9MeFNzYkt0QXJiTjZTb2Y5b3pRRW1aM0N1WDVB?oc=5",
-   "level": "yellow",
-   "why": "State hacking group linked to infrastructure in this country",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Múltiples vulnerabilidades en productos de Siemens",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-siemens-3",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "Múltiples vulnerabilidades en TPDIN-SC48-20 de Tycon Systems",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "Escritura fuera de límites en productos de Sprecher Automation",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/escritura-fuera-de-limites-en-productos-de-sprecher-automation",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "Múltiples vulnerabilidades en HG15 de Tenda Technology Co.",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-hg15-de-tenda-technology-co",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
    ]
   },
   {
@@ -281,26 +220,6 @@
    ]
   },
   {
-   "text": "Protección insuficiente de la contraseña de administrador en productos de Econolite",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/proteccion-insuficiente-de-la-contrasena-de-administrador-en-productos-de",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "Uso de credenciales codificadas en SICAM FSI Manager de Siemens",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-codificadas-en-sicam-fsi-manager-de-siemens",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
    "text": "NCSC-2026-0582 [1.00] [M/H] Kwetsbaarheden verholpen in diverse Oracle producten",
    "source": "NCSC-NL",
    "url": "https://advisories.ncsc.nl/advisory?id=NCSC-2026-0582",
@@ -308,16 +227,6 @@
    "why": "NCSC-NL: critical infrastructure advisory",
    "targets": [
     "NL"
-   ]
-  },
-  {
-   "text": "Escritura fuera de límites en Smart Home Controller II de Bosch",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/escritura-fuera-de-limites-en-smart-home-controller-ii-de-bosch",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
    ]
   },
   {
@@ -379,26 +288,6 @@
    "targets": [
     "US"
    ]
-  },
-  {
-   "text": "Omisión de autenticación en GX Works3 de Mitsubishi Electric",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/evasion-de-autenticacion-en-gx-works3-de-mitsubishi-electric",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "[Actualización 15/12/2026] Inyección de código en FactoryTalk Services Platform de Rockwell Automation",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/inyeccion-de-codigo-en-factorytalk-services-platform-de-rockwell-automation",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
   }
  ],
  "actions": {
@@ -407,13 +296,11 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-20T14:30+00:00",
- "sourcesChecked": 884,
+ "checkedAt": "2026-12-20T23:25+00:00",
+ "sourcesChecked": 871,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError",
-  "News ZA: HTTPError",
-  "News SE: HTTPError",
-  "News DK: HTTPError"
+  "INCIBE-CERT avisos SCI: TimeoutError"
  ]
 }
