@@ -1,12 +1,12 @@
 {
- "id": "2026-12-20",
- "date": "2026-12-20",
+ "id": "2026-12-21",
+ "date": "2026-12-21",
  "auto": true,
  "level": "yellow",
  "countries": {
   "US": "yellow",
   "NL": "yellow",
-  "ES": "orange",
+  "ES": "yellow",
   "PL": "yellow",
   "UA": "yellow",
   "TW": "yellow",
@@ -15,11 +15,10 @@
   "PH": "yellow",
   "KR": "yellow",
   "NZ": "yellow",
-  "FR": "yellow",
+  "CZ": "yellow",
   "GB": "yellow"
  },
  "regions": {
-  "AU-QLD": "orange",
   "AU-NSW": "orange"
  },
  "eu": "green",
@@ -53,46 +52,6 @@
    "why": "Reported cyber disruption of the power grid",
    "targets": [
     "ES"
-   ]
-  },
-  {
-   "text": "Ainsi se prépare la santé publique espagnole face à une autre coupure de courant, une cyberattaque ou une panne de la prescription électronique - Demócrata",
-   "source": "Demócrata",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOX1c5MmpXUTlfakwwdXZZWkdEQVZwRTNsdW9YV2w3ODVJVUdvWGtIVUgzQ0VlRTBoTHNyNnpHbnBSazcySU14UkdCcWd3TGt0S0twMFYtV2xMMktDRmpMc3NUckNJM3RGWUNNajJJR1FOUWNqV2RtN0FhWGpSNGRDWlVOMFA3blZpakFVQlNsYWliQUNVMFN4dHdwcGNzdFZ5Nl9PaUlKTmxoa2hmSVF2UVZoQ240dzZ1X2VDc2xFT09nRFNGMzllMXN3bXZ0UzAxNURRVmo0WDdXV2VqR3kyakQ3VHp2NXlTWVgteG5jdjQzNEpWMjlWZjU0dzd4VmhkWGxlQmVQembSAY4CQVVfeXFMUGNQandYMUdfOEV1VHVKUWdPSm4yTTNLSUxJYjRkQWtKY0RyT0taR3N5N2NJY3Z4YnVZeHNsTXhSV0NhbDNQTUlVZ0ZTOV94c0FTWWZBNlVTNUNhWFRDckRoLUxlNVAta0NZMDF0bHg3MFctanNkZVZfRG40MmxOYUwxMmxtQ3RRaVlMZHZ2YW4xcXdxZlZrOVRNeFRvLV8yNnJOUGFUdFh0aEZXVVJKVTB3LXZJYXozY05nZGpuQngyN0c5TFlOVVZid3VZakdVYURqY19HSnFBdEVVREdFQWFEeDFhRTg5bTY5TGRMdGtIZEx5Nk9hQnN3V1k0LXlSdWdyV3g4RElwU0ZidFdR?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "FR"
-   ]
-  },
-  {
-   "text": "Así se prepara la sanidad española ante otro apagón, un ciberataque o una caída de la receta electrónica - Demócrata",
-   "source": "Demócrata",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPakZpUkVPa1YzT1ByeF9MUERlQ2FBTHVzWDA1WVlwZ1V0OWdRRS01NWJKazFQUXcwejJYbzVtMGNsa3dDbGU2YlZuVEZzSDBYOXVOcS1WNEhnRm5UV1owSTk4VzlKd0xHMHBSWWhTQlIzbjVPQkZlSDJ5SU83eWR1Q2prSWl6aHloOFpHaGtjZnDSAZYBQVVfeXFMT1lUZnJLUmphSkVzYTVXY2NxVk1NVExTRVo1NXdVS25Fa2E5ajFRQkxzUG1oUmxzRlRWeHY4ZGpCVV9TT2xxU0xNQUQtb1M4WkxPN0l3X1lpcHhMRHZQN3M3VEJ5aFF4c0xqMEJPUExIY3k5Y29MMGxHYTgyeS1zdUVsQ2hPYU9PTEdRQ0tzRVNMWnMwQmtR?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "Nigeria Faces Second Widespread Blackout in 24 Hours - The New York Times",
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTE9hRURldFhWVmxFczNGb05fSUdfbXVQM3VhSUNSdlB4dEhOYnBjeGRRMWRtUy0wWTAyWG1PUFQ3akRVdGRxYkdWb05FbHBMczJmd2dzaE9CZmtxUlFzZVZrMGVvUlZVRGRXaVY2VUdobkhkTjRCQ2xRTzBUaDBaMFR4QQ?oc=5",
-   "level": "orange",
-   "why": "Widespread blackout reported",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Non-credible contingency event - QLD region - 16/12/2026 [POWER SYSTEM EVENTS]",
-   "source": "AEMO",
-   "url": "https://nemweb.com.au/Reports/CURRENT/Market_Notice/NEMITWEB1_MKTNOTICE_20261216.R147311",
-   "level": "orange",
-   "why": "AEMO notice: load shedding or actual LOR3 (grid emergency)",
-   "targets": [
-    "AU-QLD"
    ]
   },
   {
@@ -136,6 +95,32 @@
    ]
   },
   {
+   "text": "Live-fire drills around Taiwan completed successfully: China - New Age BD",
+   "source": "New Age BD",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE10MmNJNDlsWXBDWlRLZ1pLMGJlQ1BULXNDenctZm5xNU5GaTk5R01NbWMyOVFxc2JPWXB2MFZvZl9CSWNYNktnanZzYl96d0REbW0zalVjbzNmZ2dPZ0FtczFPNEZ6dkF1MDFV?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "Why the Sandworms in Dune: Part Three Move Like Whales Through Sand - Around Prague",
+   "source": "Around Prague",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdFdMNV94dXNvZFFFSlZBdUZFNUJMOFQ3RTBwSVk1Q0x4aXlBSFAxR0dXWm4zSUVvX1poTU0tMnU1ZC1zc2cxdHFRcE9xQU9RamJERWJZNXhDLVdGaTBYbUFsSkZtQnB3dV9ScUloOHJXZEFSMjE4ZEFNbEhtTE9kZzJhdXhIaFBtY1BnTEdZSGZ1QUdUU2lzcURXYXZCcFQyNVMxRlJnaWZtQQ?oc=5",
+   "level": "yellow",
+   "why": "State hacking group linked to infrastructure in this country",
+   "targets": [
+    "CZ"
+   ]
+  },
+  {
    "text": "Ukraine Power Grid Cyberattacks: 2015, 2016, 2022 | GOS - globaloilshock.com",
    "source": "globaloilshock.com",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdXVya0Z1ZVhxcmtYdENBblV3LUVIZ1l0VzI3U0xnV013NVVWa0NBd1p4S3NrU3BJeGZ5QTNQTGx3TWQxaEtxZ3JtaXE2Mm1GN0JYMk9MUGhLSHNxVzA3c3NLemJPMVdSRDM4cEFKR0FuWFFtRjUzMl9CM08yOWRWNWxxY2cwNm1aNlE?oc=5",
@@ -163,16 +148,6 @@
    "why": "State hacking group linked to infrastructure in this country",
    "targets": [
     "US"
-   ]
-  },
-  {
-   "text": "У США засудили Артема Ревенського за кібератаки на енергосистеми України - reNews",
-   "source": "reNews",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CcVhlVjFvTUlaSzdaSUUzaHFfb3lUMnpyekl3VnBnNWsxQV9mX0hBMEdQbUJCTVBBT202TGxQMmVQcHZSNDRNT3BDREQwdnE0U25EMTZkNW4xRktlV3RlWTU5UEVnY3htSnBnQ2pqeFZXTkNMampMa01iRHBNeEE?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "UA"
    ]
   },
   {
@@ -213,22 +188,6 @@
    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
    "targets": [
     "ES"
-   ]
-  },
-  {
-   "text": "Taiwan kicks off military drills in face of China threat - New Age BD",
-   "source": "New Age BD",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeW9kMjc0TTlmRkIzRi1LTTFvRzJ5Z0hrVENYYTAzdTBwaEJEM0xkN2NVRTNxYVNEcWF6SnFuQTF5Z3czdV8tMkt4Ti0tUFZyd3EwWGljZ0dxLXZHVUUtRVRZdGhmSjBGZHJiMjBtVmdocjBkZWdqVW1Mc1I2V2ZOaHM3Yw?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
    ]
   },
   {
@@ -448,11 +407,13 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-19T22:57+00:00",
- "sourcesChecked": 907,
+ "checkedAt": "2026-12-20T14:30+00:00",
+ "sourcesChecked": 884,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError",
-  "CERT-EU: HTTPError"
+  "News ZA: HTTPError",
+  "News SE: HTTPError",
+  "News DK: HTTPError"
  ]
 }
