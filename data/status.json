@@ -9,22 +9,42 @@
   "ES": "yellow",
   "PL": "yellow",
   "DE": "orange",
-  "IT": "yellow",
   "KR": "yellow",
   "AU": "yellow",
   "JP": "yellow",
   "TW": "yellow",
   "PH": "yellow",
   "NZ": "yellow",
-  "CA": "yellow",
   "FR": "orange",
   "CH": "yellow",
+  "BE": "yellow",
+  "GB": "yellow",
   "RO": "yellow"
  },
  "regions": {},
  "eu": "green",
  "headline": "Reported cyber disruption of the power grid",
  "items": [
+  {
+   "text": "\"Ayez toujours de l'argent liquide sur vous\" : combien d'espèces faut-il avoir chez soi en cas de panne bancaire ou de cyberattaque ? - RTL",
+   "source": "RTL",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQy1JeFg4U0hSUDdJR0R5Y0UzSHBwdUNpVS14b2VuZDh5SmYwYmlIdnFLLUMwYXQzMFdqa2Y3NWpBY3BTOXh6NVF1NnBSZUxPa3V6VWw3VC14cjE3U1VaZFhNSXducHl0eDNtR01ocVdRdmJQeWxRSXRGR214aXZTRER4d3BtVXpLQXVLckNDRWd6NWpJNnlJbjBicTNVaW5PLWhlUjc4ZVU5TjVsb0hrZ1pISkZUWjVVUldqaUNUSDZ0Y3o3d3FfZjJ3R2JFQ2x5T0EtbXkxZlJaRXhqcjNtS1VlUk1hSk41aXZnZGhHZVI3d1hQZ0dnUUxpOXR3c0puN2RneVo3Wk4zR0NEaWJtUW1R?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "FR"
+   ]
+  },
+  {
+   "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
+   "source": "Herald.Wales",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+   "level": "orange",
+   "why": "Widespread blackout reported",
+   "targets": [
+    "GB"
+   ]
+  },
   {
    "text": "APPEL À TÉMOIGNAGES Vous gardez de l’argent liquide chez vous par peur d’une cyberattaque ou d’une panne bancaire ? Racontez-nous - Midi Libre",
    "source": "Midi Libre",
@@ -33,6 +53,16 @@
    "why": "Reported cyber disruption of the power grid",
    "targets": [
     "FR"
+   ]
+  },
+  {
+   "text": "Cyberattack forces Polish power grid operator to shut down website - TVP World",
+   "source": "TVP World",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjh1bjZnenRJXzRtZkVZcy1GdXpzdEVRRDN6dTQ5OUhwYXJuSDVYRzNXb1FWbWstb2hXSHljenNpTmMtRFBqMEtRTEd0ZUNOWU9jTV9XajNqMmVpNDdRaWRSS0VldlExVk4yeGduVTBxbXZwand2djRyV2NScm9IeXhDdEFRQkd4dG1vRWhqNXVyeVExQkxRTVYzSEg?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "PL"
    ]
   },
   {
@@ -46,33 +76,13 @@
    ]
   },
   {
-   "text": "Where hackers can strike the energy sector – and the 2027 digital blackout nightmare - Crisis Monitor",
-   "source": "Crisis Monitor",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc3RUb05fYXYtRUZfdGZRVjZmS2pTUG1RUjJmZjlRdWJlRVdMZDRVVlp1VWRIT3llVXdrN3ZqbGtyTXNlVUp4SUM2WHNXLUR0SmVWV0FIT29UME1CS2FmeVNUaktOWkdEYUFSamp2UHhXNGctTmo5MVJRbENDZzhZZWNfOUpOTmNfanJqTkJOT3RmVnE4NTBOZEJQLWphcHRIRFE?oc=5",
+   "text": "Panne informatique aux HUG : soins vitaux assurés, sans cyberattaque - La Télé",
+   "source": "La Télé",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORlpNaUpqcnlHdzhqd1JJWEVTX09NMUh6ODE0SjBSTXBGSGJaSmIzVkY1OWgxOWZGZmY3YkVqSXlncHlpUFQ5a2xfTGFKZEU4WWRPR1Mtbk1CZi1HZ2U0a2p2bHRlaWVoWGZGRUtBWmVLaWQ4MVFWR1JqX0FPUlFzcUZmUVE?oc=5",
    "level": "orange",
    "why": "Reported cyber disruption of the power grid",
    "targets": [
-    "CA"
-   ]
-  },
-  {
-   "text": "年末年始にサイバー攻撃で停電したら？国とIPAが警戒呼びかけ、電気・ガスが止まったときの確認方法 - セレクトラ",
-   "source": "セレクトラ",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR2lFWW9IYTVMbHdaaXllbnBxb3M1blRqaHRoRU9JaTRmRzQ2Mnp5cDZjZ3Q0YnZkMTFzU0JIMHRBQ1o2MEMxRENzdWNETnppcVRHdzJZbzRCYS1tNE1MUVZ6TC10cnVCUmdXaUY1UnJ3NGpFa3ZJc1o1SjBjWjlaZUx6LUVaRUk?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "JP"
-   ]
-  },
-  {
-   "text": "Cyberattack forces Polish power grid operator to shut down website - TVP World",
-   "source": "TVP World",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQaUhaWGlEa0NPM1VwcWRGbEd0NE52OWxER1gzVmN3T2U1elQ3NU5XM2RyaE1hUVFVckRWWDRuWGlsYWlDMlFKdEU3Tl91SnlsZUZVWXFvbnV4eFdkM01vREJ0VzQ4dk92c3duczBPY1N3cERUM0EyVnR3THB4VEdXdkZMc0Q5MXZ3ZDQtbTc5VEl3NlctMHJhZWpmNjNEU2R4eVE0a2ZR?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "PL"
+    "BE"
    ]
   },
   {
@@ -126,16 +136,6 @@
    ]
   },
   {
-   "text": "Allstate ammette l’attacco hacker dietro il blackout dei sistemi - TecnoAndroid",
-   "source": "TecnoAndroid",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSFlvb1BaYkVlVmN2c2xxX2FvdU1tQkhNVVNHSVdxV09sV3pRVTRzX3NEazhMdUU5SDBvcTdqS1l1WENFV3g2eWZ2Y3EzbDJqS1ctUWxBSXZJakk1UnVJRTRCcWdQZXVjRjZTbTF2eXc2OWVSb284MllTQkJRVDUtUENwZWEtbDhmTlhiQUw2anVKRWlTVnVKME1WUzVGSHQzMGlUbUh0dEY?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "IT"
-   ]
-  },
-  {
    "text": "ESS 해킹 막는다···정부·민간, 생산부터 전력망까지 ‘철통 보안’ 점검 - ebiznews",
    "source": "ebiznews",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLUy1aWTdNUERwNG1qVGE3RmJ6TmdYdl9ITDIxT1V0cFhPQ1QtZFJuQTJzbGRDcVRTbUFLdEFQLWtXVXdzdml1Mjl0QjdNYkZ0eWFxMVlVSW9RTzBJQ2I5V3hWeFV3eDVTMndR?oc=5",
@@ -143,6 +143,16 @@
    "why": "Cyber attack attempt on energy infrastructure reported",
    "targets": [
     "KR"
+   ]
+  },
+  {
+   "text": "Cyberangriff auf PSE: Betreiber wehrt Angriff am Montag ab, Website im Notbetrieb, Stromnetz stabil - polskieradio.pl",
+   "source": "polskieradio.pl",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPal8xQ2JBTnVKNFJJR1pjOHpnRkxaaXMzN1YtT3NUc1d5MlFEeW16Y24tRFA1RXR2Umt0bkpvRnZKQU9xX1ZvWEp6MTdacWRLUlFRTHlxN3JfS2Q3UzQwWDltcEFPRFk0ZWxyblRCR3Q1ZHI1NzNiUGJNbDZSSmFGYkpvWlJvN0NmZ2QtTmZVcWhLbHpFQ0ZVU2QwUmxTTEg4LThKeE9kUDlkSVJmR0J5aFE2cUdxM05Hc0Q5RjFhQU1fa2tqMFdoaEduN1lRMmtGR3A1Rm5NUW1NSm1TZDVOcXJHcw?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
+   "targets": [
+    "DE"
    ]
   },
   {
@@ -189,16 +199,6 @@
    "why": "Cyber attack attempt on energy infrastructure reported",
    "targets": [
     "ES"
-   ]
-  },
-  {
-   "text": "Il gestore della rete elettrica nazionale polacca sospende il sito web dopo un attacco informatico - MarketScreener Italia",
-   "source": "MarketScreener Italia",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQbDV6ZFd4dHRwcUlhM0l1ZjRKVnp4bFFRM1FTU3lZYzRteVdKaWI3N3FYaDBIZ1RHMktmYWVDazlDdmE1Z0lleGE2ZUd4bHhXT040ZTdjVDRFa2xjdWFuclNwQmdRTUpxb3BYdEs0U0JPd0ZuLVBuckl6bjgzMS1zT2ZVcERiVVVCYm5mQmgyV181MV82dHhBWjV0WGpJcmJ0bklUalBmNnJZcThqTFJzX0lNeFFHWG9ZMDFtVUlNdE5qTEZRVU9nSHdTMnRhLWNUU2R4dzdVaENNOXBhaGk1ODJqV2ZzSkZ4?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "IT"
    ]
   },
   {
@@ -408,16 +408,6 @@
    ]
   },
   {
-   "text": "Netis Systems MW5360",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-   "level": "yellow",
-   "why": "CISA advisories: alert on critical infrastructure",
-   "targets": [
-    "US"
-   ]
-  },
-  {
    "text": "LPD-MAX LPD-503",
    "source": "CISA advisories",
    "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
@@ -433,6 +423,16 @@
    "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
    "level": "yellow",
    "why": "CISA advisories: critical infrastructure advisory",
+   "targets": [
+    "US"
+   ]
+  },
+  {
+   "text": "Netis Systems MW5360",
+   "source": "CISA advisories",
+   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+   "level": "yellow",
+   "why": "CISA advisories: alert on critical infrastructure",
    "targets": [
     "US"
    ]
@@ -484,12 +484,14 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-22T15:51+00:00",
- "sourcesChecked": 938,
+ "checkedAt": "2026-12-23T00:22+00:00",
+ "sourcesChecked": 919,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError",
   "INCIBE-CERT avisos: TimeoutError",
-  "News GB: HTTPError"
+  "News AT: HTTPError",
+  "News PT: HTTPError",
+  "News JP: HTTPError"
  ]
 }
