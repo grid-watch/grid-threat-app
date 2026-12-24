@@ -1,19 +1,18 @@
 {
- "id": "2026-12-24",
- "date": "2026-12-24",
+ "id": "2026-12-25",
+ "date": "2026-12-25",
  "auto": true,
  "level": "yellow",
  "countries": {
-  "US": "yellow",
-  "ES": "yellow",
-  "PL": "yellow",
-  "AU": "yellow",
+  "ES": "orange",
   "KR": "yellow",
-  "JP": "yellow",
+  "US": "yellow",
+  "AU": "yellow",
   "TW": "yellow",
+  "JP": "yellow",
   "PH": "yellow",
   "NZ": "yellow",
-  "DE": "orange",
+  "DE": "yellow",
   "FR": "orange",
   "GB": "yellow"
  },
@@ -21,6 +20,26 @@
  "eu": "green",
  "headline": "Reported cyber disruption of the power grid",
  "items": [
+  {
+   "text": "Face aux cyberattaques, la Banque centrale européenne recommande de garder de l'argent liquide chez soi en cas de panne bancaire - Le Temps",
+   "source": "Le Temps",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSXJmQXhkWVJkd2VkR1lQdEVfTmZWbUkxVDcyampXQTNadXdqUHpScmhzeFo0ZTJONi1seVE0dUV5VWxfVEZ2YlRpOC1FSmxjeGo1TW1uU2V1dzJTMV9RS1BtTWRHYk4yU1ZfSlE1T2RFempqOWVXQjczWmVoV28zNWsweHhxQXhEaWF0UVlXNWk1R3dZVTVVRWZ1LVFiN3dReER4ZHcxRGoydVFSell0b1hyd0ZMSGVNRktVdFM3ek05eE5kUWxtdmw5dkMwM3BvS2trZ3BoaUFHUF9jdHp0d3MyMUpETjNEY3NieXYzWV9BVnVCdXcwZXBTWXZyck0?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "FR"
+   ]
+  },
+  {
+   "text": "Interbank y Banco de la Nación en la mira: los ciberataques con IA y el riesgo de un apagón digital - Willax",
+   "source": "Willax",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMEJKbm9mMW8wS0R6bnF4Q0swVkJJVENKX3IyZGNhaV9GUFlqa202RlU0Mkd6Mk55Y3RtMWt5UEhRWktzVjMwLWFwYlpSUkFWUnFyV3VOVEswTVlSZEhPdkVWdnRlNWtQeHdZUVpxeGtmazM4VmtsRy1kUE5vcm9fTzdsblVWekpJYmFYQmxWOU9PQQ?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "ES"
+   ]
+  },
   {
    "text": "Interbank admite ciberataque con IA: apagón del 20 de diciembre no fue por 'trabajos preventivos' - Diario Altavoz",
    "source": "Diario Altavoz",
@@ -42,26 +61,6 @@
    ]
   },
   {
-   "text": "\"Ayez toujours de l'argent liquide sur vous\" : combien d'espèces faut-il avoir chez soi en cas de panne bancaire ou de cyberattaque ? - RTL",
-   "source": "RTL",
-   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQy1JeFg4U0hSUDdJR0R5Y0UzSHBwdUNpVS14b2VuZDh5SmYwYmlIdnFLLUMwYXQzMFdqa2Y3NWpBY3BTOXh6NVF1NnBSZUxPa3V6VWw3VC14cjE3U1VaZFhNSXducHl0eDNtR01ocVdRdmJQeWxRSXRGR214aXZTRER4d3BtVXpLQXVLckNDRWd6NWpJNnlJbjBicTNVaW5PLWhlUjc4ZVU5TjVsb0hrZ1pISkZUWjVVUldqaUNUSDZ0Y3o3d3FfZjJ3R2JFQ2x5T0EtbXkxZlJaRXhqcjNtS1VlUk1hSk41aXZnZGhHZVI3d1hQZ0dnUUxpOXR3c0puN2RneVo3Wk4zR0NEaWJtUW1R?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "FR"
-   ]
-  },
-  {
-   "text": "Face aux cyberattaques, la Banque centrale européenne recommande de garder de l'argent liquide chez soi en cas de panne bancaire - Le Temps",
-   "source": "Le Temps",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSXJmQXhkWVJkd2VkR1lQdEVfTmZWbUkxVDcyampXQTNadXdqUHpScmhzeFo0ZTJONi1seVE0dUV5VWxfVEZ2YlRpOC1FSmxjeGo1TW1uU2V1dzJTMV9RS1BtTWRHYk4yU1ZfSlE1T2RFempqOWVXQjczWmVoV28zNWsweHhxQXhEaWF0UVlXNWk1R3dZVTVVRWZ1LVFiN3dReER4ZHcxRGoydVFSell0b1hyd0ZMSGVNRktVdFM3ek05eE5kUWxtdmw5dkMwM3BvS2trZ3BoaUFHUF9jdHp0d3MyMUpETjNEY3NieXYzWV9BVnVCdXcwZXBTWXZyck0?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "FR"
-   ]
-  },
-  {
    "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
    "source": "Herald.Wales",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
@@ -72,9 +71,9 @@
    ]
   },
   {
-   "text": "APPEL À TÉMOIGNAGES Vous gardez de l’argent liquide chez vous par peur d’une cyberattaque ou d’une panne bancaire ? Racontez-nous - Midi Libre",
-   "source": "Midi Libre",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOUzhTREt4M0FfekkxRURfTGJFMjBGOFUzaXp5bEhhS3k0MUtLRmUtb3BvekVJbDNrXzdDZFJvTVR0cXFPZUphNmVxOHVnYzhuUFJ2TFdKcXNxLWQzSFFEYkRGQ0NsOWNRUVZnVTlNbEFDQi1aN3Q4eTVhREFRRndqd3NGWG1obG9KR0tLM0QwX1l1UmVyU3U0Wjl6Vi0teE44WldKakY0WXlLdXJhRXpwQ3VxUjdLdkdTX0QySzlCZEpTclZ4bTR3QUpjRW9WZnZtbC1yY2R6cHlPdElwa2FQczlZQ09DMlpCTEtlLU9lQzZQUGRhUXZaU1Fsd0JYdDlLOFVN?oc=5",
+   "text": "\"Ayez toujours de l'argent liquide sur vous\" : combien d'espèces faut-il avoir chez soi en cas de panne bancaire ou de cyberattaque ? - RTL",
+   "source": "RTL",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQy1JeFg4U0hSUDdJR0R5Y0UzSHBwdUNpVS14b2VuZDh5SmYwYmlIdnFLLUMwYXQzMFdqa2Y3NWpBY3BTOXh6NVF1NnBSZUxPa3V6VWw3VC14cjE3U1VaZFhNSXducHl0eDNtR01ocVdRdmJQeWxRSXRGR214aXZTRER4d3BtVXpLQXVLckNDRWd6NWpJNnlJbjBicTNVaW5PLWhlUjc4ZVU5TjVsb0hrZ1pISkZUWjVVUldqaUNUSDZ0Y3o3d3FfZjJ3R2JFQ2x5T0EtbXkxZlJaRXhqcjNtS1VlUk1hSk41aXZnZGhHZVI3d1hQZ0dnUUxpOXR3c0puN2RneVo3Wk4zR0NEaWJtUW1R?oc=5",
    "level": "orange",
    "why": "Reported cyber disruption of the power grid",
    "targets": [
@@ -82,29 +81,81 @@
    ]
   },
   {
-   "text": "Cyberattack forces Polish power grid operator to shut down website - TVP World",
-   "source": "TVP World",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWjh1bjZnenRJXzRtZkVZcy1GdXpzdEVRRDN6dTQ5OUhwYXJuSDVYRzNXb1FWbWstb2hXSHljenNpTmMtRFBqMEtRTEd0ZUNOWU9jTV9XajNqMmVpNDdRaWRSS0VldlExVk4yeGduVTBxbXZwand2djRyV2NScm9IeXhDdEFRQkd4dG1vRWhqNXVyeVExQkxRTVYzSEg?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
+   "text": "Trump Proposes New Rules To Shield US Power Grid From Cyberattacks - Newsweek",
+   "source": "Newsweek",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTlBkcUpGUTNueG03R3FrTTFWRUdvV1pleG1kNnRUOHZvR0FvNENMNmY3a2F1RE1lWVNKSmkxekN0T1V0bnpURXRacjNyQTNOU2IydFYtSmFjM184RzZiQ1puLWVkY0padkktdEt4Rlc5cHVUdjBBM205aG05MldBVzR2MDJoTUZWSzJhag?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
    "targets": [
-    "PL"
+    "US"
    ]
   },
   {
-   "text": "Blackout oder Hackerangriff? Die Gefahren für Krankenhäuser sind gewachsen - KU-Gesundheitsmanagement",
-   "source": "KU-Gesundheitsmanagement",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaGVydFVLSzJZYjNEM2E0UG9ISGdNYm9PWHNJdU9JaGpXY0VDLXRiM0U4OWRlaHFrOTNMRm4ya3VDeDYxSlFxSDBnWWVnaV92aHc4MFhVMy1CTVVhbU55aE5rMzIzM0tid0d1a2FRVVlNM3phSHlhYWhraHZjak1RNjNOcDZwQk1WQlMwTWdDYmo1WFk?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
+   "text": "DEFENSE President Lai invokes 'peace through strength' at joint military live-fire drill - Focus Taiwan",
+   "source": "Focus Taiwan",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zdzF0OHdWTGd3Q1p4VDBhQ0pGcmZuUUl6Zk5uZjlGNEtyYjZYaDFNVkJGZ2VKb0cyU1JUOGlHYjRsZXo0MWNBU1B6cnRiRGl1cUFTeWhMRQ?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
    "targets": [
-    "DE"
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "LG Energy Solution Hack Prompts Power Grid Security Review - THE ELEC, Korea Electronics Industry Media",
+   "source": "THE ELEC, Korea Electronics Industry Media",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lMTlSRUNEUkpMLTdVb0Y0ZGI0M3M5OHhvc2RXVGp5ektIQnBSV01aX1ZXem5MczhOOXBlZ3hDRkc1dVVlSzFoUWM5OUNnUE56V1JGTkhuWnVPV0ZVb3R4MzNBTW5FWnM?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
+   "targets": [
+    "US"
+   ]
+  },
+  {
+   "text": "South Korean utility confirms military document leak in November cyberattack - MLex",
+   "source": "MLex",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUFNwdnl5cGN2UjVmMDlUU0RySmlZTy1PUW9RU3I0aGxmSDJCdkdKWmpDUDM5cFZOTURkQmEwNnFFeUNsR3MwenptVW0yUnk0a0RXQ0lZRUhxaktyWDVTWlNBU1lLLU9fSjRaSkdHNmlsVlZ5Q1cycDdVYVhucG9XSzVMWk9qdzZqVGdMSVhZaVlFRy1RenhvUnZWQm9HM0xjeUl5Y0tFM3VFeU4xdFBTei1nak1iVG5DQTI00gFaQVVfeXFMTUlLMElpbWVHZnJVdmE3SFpaTUhTUHo2WGhROTllcDk2ckNidW1abEpDcUxVWE5OeTBXLWVmdy0yZDFFRkwzMGZ2Qk42VlFzZ1lOWWxXakROZlVR?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
+   "targets": [
+    "KR"
+   ]
+  },
+  {
+   "text": "防電網遭駭客破壞 美國能源部提案限制高風險外國設備 - 商傳媒 - SUN MEDIA",
+   "source": "商傳媒 - SUN MEDIA",
+   "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxPTTg2NVY0aUJEaWFfVml0ek9YTzdsRm9heGR5SFV3Y0lkbEJleHdIdmlmaVdFdDFxODdwN01rUXJOTllkbllrdHF5UFdNVkE3Q1kyT0ZBYndvcUJkZVBRNENaT3V0ZHpnOFdIVkR4RjVnOXVWd3p3aW03RU1sb2ZGbjN2aXozY1MtM29yN2hTV0t4R193Y3EtY0EyUFlCdzVKQ3E4eThPRlZyeWphaUYzMDNmeUNTZGltalNCV1ZmZU1YbVo3dkVlSTNIQXVGZGcxcEpaNW1YM0ZxMXdUQ1dwTEZsYk55VGx0ZzU2UkVMWWZGQXUyMmtXQ09ibVI3dWNEQjZFUnNfZld5aGRyWWF2cDJnNG0zOW1YV0dTYW8zY2NuWXF2TV9xNklfUHhHUE1yTG9saURaVko1NEduV25tT2lJTkdNNDFva0tPY1dQS0FmRm9YajBOX1E2ZW1vSEVwWmh2bE54UzhZWkpPbEV6OGJaczd0bnBpQ3M0RnE1YTJ6azNOa1VHVjBRTnhBb1ppbHhTMw?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
+   "targets": [
+    "TW"
    ]
   },
   {
    "text": "GlobalData links Taiwan’s $972m drone tender to blockade deterrence - Army Technology",
    "source": "Army Technology",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TNzViR3RjUlBuY3lPSTgyQ1pOWGFielRxbGFkYmw3d1YtTlNIMURvclRWUGJPaFZZeHJYcXVxdGNqd082TnRJYmdQUWZWSHoxUG9xU1BDalNNS0tLSXBHT1liS0U2amxDa2NBWGJTcExyVWNnZWU0?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "China fires missiles on 2nd day of military drills around Taiwan - New Age BD",
+   "source": "New Age BD",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wTklxYVdkQlhpeE9SN2EwQ0czWFlrekQ1VG9UcW9peTR6YVl5czhqTzctS1l3Sl8wZDQzWlRKbVFlUU11T3F1N3V6NHhVUUNkTmJQYlVMSGFrWGpRT0lHUmNYSENVQWtVeXF0TWFycw?oc=5",
    "level": "yellow",
    "why": "Taiwan Strait escalation or major exercise",
    "targets": [
@@ -178,85 +229,13 @@
    ]
   },
   {
-   "text": "이세돌 \"사이버공격, 먼나라 일 아냐…금융 넘어 전력망도 위협\" - 매일경제 마켓",
-   "source": "매일경제 마켓",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16NlpkaDV4VkxQbmp3bW9KNG81UWpGU2dzbEJNWXZDakVnRWpRZEZjbHZGQVN2Sld4bS1GdFNnSWhvZUM4UEY3VEFJU01MRU5wZEE?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "KR"
-   ]
-  },
-  {
-   "text": "Polish power grid operator hit by cyberattack - Anadolu Ajansı",
-   "source": "Anadolu Ajansı",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcUNYbERVXzBwQnQ2V2EwenEwcnBaNlQ3NmJrR3huMXZDdW9tMkdlRkVxVmg5RmNmSnUzYWdJMkxBcW9CalN6Y1BTdXVWSXhBNDVBWDk0RWp1UGttQ2NfRDlSaTR1MXR3amZPNlo1NTluMmJzdkF4ZHJvdDNNeWd5WGJNcDNVUDdIY3NUb2JB?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "PL"
-   ]
-  },
-  {
-   "text": "Taiwan Tightens Quarantine After MERS Cases Reported in Mainland China - news.sbs.co.kr",
-   "source": "news.sbs.co.kr",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02cFZKVkZFOXJKQktWYThpNEJDbUxadU9WSlFFWXhfNVowSU0xeVlNWU5HUzJBdEstdWRfUVhEZzJKLU9ObnZiMEVMRWNEcDhUaHE0VjJDOWtBOUFUMTBWUFd3R1RBS0pIaTJVNV9B?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
-   "text": "ESS 사이버공격 대비…기후부, 전력망 보안체계 점검 - 데일리안",
-   "source": "데일리안",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOZ0NRUkZZQlN3YVJzTGRRR0pwZWRUZlJzQUdEOWQ2YzBfQjVxNzc1N3VHdVN4ZEMyY0swLUJyOFhtVl9HTGtodnR1cDV1Y3dLdkF5Vkd3alhFNWxoVkgyN3NmMWhudllPZEtVYko2dUVzM3NwbjZJUEJrZVpZT2FFcTZzTkc2MEhLM0x3d3drSTZKTy1PUWtzR3hNTklySG9NcFdjejFEc0cyZjh2MjVYQ2Z4S0pJdHg0NloyMlBWeVpFOWVEQnU5eUxBNlhIakdNNXRJb0R0UkZpRUF4Y0V3czhTdmxYdWpETzNfTG5vVkZSc3lfV2pUNGxSQ3pFZUhKTWc?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "KR"
-   ]
-  },
-  {
-   "text": "El operador de la red eléctrica polaca suspende su página web tras sufrir un ciberataque - MarketScreener España",
-   "source": "MarketScreener España",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTnJLX0tocktPSmxtVXpDLVJwcnN1aTV6aVBEWG9lcDJsR0RqV3dMcXI2eFYwRjhNa3pjTU9RQm00VVV2eE1nREdvT0xYdnRGNXNTVFVUTnh0b2FTdDFKWUN5ai0yY2c1N0xhUTkxdklSMXE1S0pra2V3ZnByVUVDRW00bjF0Q2pwbDZnVnQ1a1JVcFVFZVhuTTJIOXk3SmU2TnB3NlNab1FCcjUtVHYwN2FRbWljUk9SRkE4QnJWd2p0UGhXODVONjVyejdTb3dkdnk3Z3dhenpEWG53?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "ESS 해킹 땐 전력망 흔들린다…기후부, 배터리 3사·VPP 기업과 보안 점검 - 파이낸셜뉴스",
+   "text": "이세돌 \"사이버공격, 먼나라 일 아냐…금융 넘어 전력망도 위협\" - 파이낸셜뉴스",
    "source": "파이낸셜뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VWlFHMWE0eHQxUk41b082UnFIdFRHNVlVMkZHanFhTDBhR0NZS2g5VGpqTjlFcTFYbDVuUVVkc1BtWmpRMWY5dGp1eVluTi1wR3NJWXZ5c2t6Zw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WQmllRHMxUmZmZjdqOTk1cWJ2NnJRbHE2cTJWRTlwcHNEc1U0b21PUlQ3SGVkb0tTcFlzTFVGZEtvODlxRDN5MldFRTZmZS1HN3NteGZfdnlMZw?oc=5",
    "level": "yellow",
    "why": "Cyber attack attempt on energy infrastructure reported",
    "targets": [
     "KR"
-   ]
-  },
-  {
-   "text": "Taiwan official says proposed Kinmen-Xiamen bridge designed for Chinese invasion - Taiwan News",
-   "source": "Taiwan News",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCRnRwZXR2ZXRXVUUxbjdkYVZOalo3M2RWVDNRUVQxM24tNG8wLUM0OHlyRGxHMFhjZ3NRaWU5WkNsVnd5R0Z1dVVwRTFzQU1aeXY0eQ?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
    ]
   },
   {
@@ -318,116 +297,6 @@
    "targets": [
     "ES"
    ]
-  },
-  {
-   "text": "Inductive Automation Ignition",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Lantronix Inc. EDS5000",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Crebri Technologies ERP",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Tenda Technology Co. HG15",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Tozed Kangwei ZLT X300 5G CPE Router",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "OFFIS DCMTK",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "LPD-MAX LPD-503",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Netis Systems MW5360",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-   "level": "yellow",
-   "why": "CISA advisories: alert on critical infrastructure",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Oxford Instruments Imaris Viewer",
-   "source": "CISA advisories",
-   "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-   "level": "yellow",
-   "why": "CISA advisories: critical infrastructure advisory",
-   "targets": [
-    "US"
-   ]
-  },
-  {
-   "text": "Protección insuficiente de la contraseña de administrador en productos de Econolite",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/proteccion-insuficiente-de-la-contrasena-de-administrador-en-productos-de",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "Uso de credenciales codificadas en SICAM FSI Manager de Siemens",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-codificadas-en-sicam-fsi-manager-de-siemens",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
   }
  ],
  "actions": {
@@ -436,8 +305,8 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-24T00:11+00:00",
- "sourcesChecked": 953,
+ "checkedAt": "2026-12-24T15:40+00:00",
+ "sourcesChecked": 938,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError"
