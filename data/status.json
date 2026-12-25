@@ -8,18 +8,35 @@
   "KR": "yellow",
   "US": "yellow",
   "TW": "yellow",
-  "AU": "yellow",
-  "JP": "yellow",
-  "PH": "yellow",
-  "NZ": "yellow",
+  "CH": "yellow",
   "FR": "orange",
-  "MX": "orange",
+  "PT": "yellow",
   "GB": "yellow"
  },
  "regions": {},
  "eu": "green",
- "headline": "Widespread blackout reported",
+ "headline": "Reported cyber disruption of the power grid",
  "items": [
+  {
+   "text": "U.S. Cyberattack Disrupts Rent and Utility Payments at Christmas - La Voce di New York",
+   "source": "La Voce di New York",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWU5MNXlTSUt0TG5Sbm4zeVVkNzgzdTBlbmF0YUZidWJQdzEtcm9uVjBDSHhmTGlVWHNyWjVvU3RGdFRjQ3o0Y0U2eEQ0WjFNdm1QQm5jMmpDSTF3cTZXaUpJWF9maUhTZldFOGY4V0pvS2c3ZHhKNlhlMEYwdXM2WVVHaUtNVHRQak9pZENpY3MwY1ZENS15ZHFXRnNSbTVIMHpGWHlHbVhWY1Uwbk1sQQ?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "US"
+   ]
+  },
+  {
+   "text": "Países investigam possível ciberataque após apagão na Europa - www.portalviu.com.br",
+   "source": "www.portalviu.com.br",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcmxxOExMQWJUb1BWQ2s4Y0std25vVHl0SDJDMjR6akdRYmZ4eTdNbzd1VkZKNHVzZEx6SWtHUllBOHhaMFBUUVVUUWVkaUJfTTVhd0l4Qm9aVHBFZG5IQWtKVHBBMXh5eFduN1hNdWNzdDEwQ3kwLWlJczlGVTRXYkVoaTlfdURNaTRlVkU4YnZ6TWNNbjM4OS1qaWlGa0ZmeGlVZUlR?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "PT"
+   ]
+  },
   {
    "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
    "source": "Herald.Wales",
@@ -57,17 +74,27 @@
    "level": "orange",
    "why": "Reported cyber disruption of the power grid",
    "targets": [
-    "MX"
+    "ES"
    ]
   },
   {
-   "text": "Interbank admite ciberataque con IA: apagón del 20 de diciembre no fue por 'trabajos preventivos' - Diario Altavoz",
-   "source": "Diario Altavoz",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWG8zdlFzcUZQZVNUTHUxM0RpbFZhX1Z0OWRsQnFvdC1ZekFYeE16dVRfVEU0S3JiVjJQa3hCUVZQR3c3RS1tWDZoN3VWTTlJeDFPR0Q3TXdCbm1HQjMzQ0NVMUNlYkl0N2xNVmNNSllkbE5lSmdtdDZmTmxQa0I1ZGhJY05lQ1B5UUtYbzlwYlQ3dEZobmFtMHBXRWJWbHlyaGZFbzhJV1ljUVllbGdSbENvQTBHX0JYbnZGU01YRDM?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
+   "text": "ETH Zurich's burrowing robot probe for soil surveys - KarloBag.eu",
+   "source": "KarloBag.eu",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV3NZdzF6Z3daalYwZnBmZU9CM1lkRHdmeWVrREpsaGNmejNUXzZQYnpleVpOb2ptMHVwT0ZCVXVKTkZEZ3ptVVZoSzFiLWF1MmxxVWdudzZjZUVWaXg3T01qX3dEX1dMUnBCOWdTTmJRaGFFaDBEQXJOVFB5TE16aVU3RGpIcUNrWXJPckFmRGlwQWtjeVNTYnliRmRBOU5LcnRMZEs0cnpWbkdDLWt6Q0VuZUdwdFNPQlRhVVdB?oc=5",
+   "level": "yellow",
+   "why": "State hacking group linked to infrastructure in this country",
    "targets": [
-    "MX"
+    "CH"
+   ]
+  },
+  {
+   "text": "Switzerland develops Dune-inspired soil research probe — Space.com - UA.NEWS",
+   "source": "UA.NEWS",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUG85UG45cmdrWjBWRUhKQjFJeWxyWmlXaEE1djE2VUVyU3RPUnZmRzJSd2JjN3NWb1R2Mkp1Z19jLVFCX0tiaWllWnZMZnFybFdvNzRvLTJ6UFhsU1hNVXg1WjMxUy1ZUnJmYV9xaXo4akJyWWs5VndwNnpUZXNiUG81anE0LWl0cGZ0allEZ2dudGdyZ0l0MmxaQzAtcGYyVHpmYXBLUDBibHhNMEdSaVVsRTBKUQ?oc=5",
+   "level": "yellow",
+   "why": "State hacking group linked to infrastructure in this country",
+   "targets": [
+    "CH"
    ]
   },
   {
@@ -101,22 +128,6 @@
    ]
   },
   {
-   "text": "DEFENSE President Lai invokes 'peace through strength' at joint military live-fire drill - Focus Taiwan",
-   "source": "Focus Taiwan",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zdzF0OHdWTGd3Q1p4VDBhQ0pGcmZuUUl6Zk5uZjlGNEtyYjZYaDFNVkJGZ2VKb0cyU1JUOGlHYjRsZXo0MWNBU1B6cnRiRGl1cUFTeWhMRQ?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
    "text": "LG Energy Solution Hack Prompts Power Grid Security Review - THE ELEC, Korea Electronics Industry Media",
    "source": "THE ELEC, Korea Electronics Industry Media",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lMTlSRUNEUkpMLTdVb0Y0ZGI0M3M5OHhvc2RXVGp5ektIQnBSV01aX1ZXem5MczhOOXBlZ3hDRkc1dVVlSzFoUWM5OUNnUE56V1JGTkhuWnVPV0ZVb3R4MzNBTW5FWnM?oc=5",
@@ -137,16 +148,6 @@
    ]
   },
   {
-   "text": "防電網遭駭客破壞 美國能源部提案限制高風險外國設備 - 商傳媒 - SUN MEDIA",
-   "source": "商傳媒 - SUN MEDIA",
-   "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxPTTg2NVY0aUJEaWFfVml0ek9YTzdsRm9heGR5SFV3Y0lkbEJleHdIdmlmaVdFdDFxODdwN01rUXJOTllkbllrdHF5UFdNVkE3Q1kyT0ZBYndvcUJkZVBRNENaT3V0ZHpnOFdIVkR4RjVnOXVWd3p3aW03RU1sb2ZGbjN2aXozY1MtM29yN2hTV0t4R193Y3EtY0EyUFlCdzVKQ3E4eThPRlZyeWphaUYzMDNmeUNTZGltalNCV1ZmZU1YbVo3dkVlSTNIQXVGZGcxcEpaNW1YM0ZxMXdUQ1dwTEZsYk55VGx0ZzU2UkVMWWZGQXUyMmtXQ09ibVI3dWNEQjZFUnNfZld5aGRyWWF2cDJnNG0zOW1YV0dTYW8zY2NuWXF2TV9xNklfUHhHUE1yTG9saURaVko1NEduV25tT2lJTkdNNDFva0tPY1dQS0FmRm9YajBOX1E2ZW1vSEVwWmh2bE54UzhZWkpPbEV6OGJaczd0bnBpQ3M0RnE1YTJ6azNOa1VHVjBRTnhBb1ppbHhTMw?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "TW"
-   ]
-  },
-  {
    "text": "防電網遭駭客破壞 美國能源部提案限制高風險外國設備 - 樂聯網",
    "source": "樂聯網",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iZ0ItZWJ4VUo5bk5nRmNCcXBSdmpkWWNJd0t6R1hHYUhZcDlFNVhwMm9UcHVPejdqa3lfcmFUOEtGYVRmUnVyTEpuWQ?oc=5",
@@ -157,61 +158,13 @@
    ]
   },
   {
-   "text": "GlobalData links Taiwan’s $972m drone tender to blockade deterrence - Army Technology",
-   "source": "Army Technology",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TNzViR3RjUlBuY3lPSTgyQ1pOWGFielRxbGFkYmw3d1YtTlNIMURvclRWUGJPaFZZeHJYcXVxdGNqd082TnRJYmdQUWZWSHoxUG9xU1BDalNNS0tLSXBHT1liS0U2amxDa2NBWGJTcExyVWNnZWU0?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
-   "text": "Live-fire drills around Taiwan completed successfully: China - New Age BD",
-   "source": "New Age BD",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vYXJtVkotSW10VVJ1WnM4cVZMWmFsVlRvbXJrZThWbnBENW4tRUR3MU1CRnpOUWFfWDg5aWpHS1NRQm1KbEpCOHZNUml4R1BPZ0Zkb1V4SWM4WkZxSmd5T1kwQllyT1B5RU5aX3RVRQ?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
-   "text": "China fires missiles on 2nd day of military drills around Taiwan - New Age BD",
-   "source": "New Age BD",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5wTklxYVdkQlhpeE9SN2EwQ0czWFlrekQ1VG9UcW9peTR6YVl5czhqTzctS1l3Sl8wZDQzWlRKbVFlUU11T3F1N3V6NHhVUUNkTmJQYlVMSGFrWGpRT0lHUmNYSENVQWtVeXF0TWFycw?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
-   "text": "Cyberattack delays some Smithfield utility bills - The Johnstonian News",
-   "source": "The Johnstonian News",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdWJUZjFDS3MxUFFmVVFHY2w0ajZOMGdJUHhRaDFjVkczTml5dzhhWU5vVzQxZllxRHp4VHo1TFZpblZ3T294Ul9WN3N2UVFDY3cxb3FSYk5CcUREVVhZWVdJdVBvdnBsLWJoaGxrZzdDa3dZdllQNXZIb0RqZ0QwZy1sWlBjLWJ3UTNMM0l0cXI1YmpSOWdSN2FINA?oc=5",
+   "text": "防電網遭駭客破壞 美國能源部提案限制高風險外國設備 - 商傳媒 - SUN MEDIA",
+   "source": "商傳媒 - SUN MEDIA",
+   "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxPTTg2NVY0aUJEaWFfVml0ek9YTzdsRm9heGR5SFV3Y0lkbEJleHdIdmlmaVdFdDFxODdwN01rUXJOTllkbllrdHF5UFdNVkE3Q1kyT0ZBYndvcUJkZVBRNENaT3V0ZHpnOFdIVkR4RjVnOXVWd3p3aW03RU1sb2ZGbjN2aXozY1MtM29yN2hTV0t4R193Y3EtY0EyUFlCdzVKQ3E4eThPRlZyeWphaUYzMDNmeUNTZGltalNCV1ZmZU1YbVo3dkVlSTNIQXVGZGcxcEpaNW1YM0ZxMXdUQ1dwTEZsYk55VGx0ZzU2UkVMWWZGQXUyMmtXQ09ibVI3dWNEQjZFUnNfZld5aGRyWWF2cDJnNG0zOW1YV0dTYW8zY2NuWXF2TV9xNklfUHhHUE1yTG9saURaVko1NEduV25tT2lJTkdNNDFva0tPY1dQS0FmRm9YajBOX1E2ZW1vSEVwWmh2bE54UzhZWkpPbEV6OGJaczd0bnBpQ3M0RnE1YTJ6azNOa1VHVjBRTnhBb1ppbHhTMw?oc=5",
    "level": "yellow",
    "why": "Cyber attack attempt on energy infrastructure reported",
    "targets": [
-    "US"
+    "TW"
    ]
   },
   {
@@ -261,12 +214,11 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-25T15:41+00:00",
- "sourcesChecked": 890,
+ "checkedAt": "2026-12-25T23:52+00:00",
+ "sourcesChecked": 883,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError",
-  "INCIBE-CERT avisos: TimeoutError",
-  "News ES: HTTPError"
+  "INCIBE-CERT avisos: TimeoutError"
  ]
 }
