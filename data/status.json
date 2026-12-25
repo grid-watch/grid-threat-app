@@ -1,25 +1,45 @@
 {
- "id": "2026-12-25",
- "date": "2026-12-25",
+ "id": "2026-12-26",
+ "date": "2026-12-26",
  "auto": true,
  "level": "yellow",
  "countries": {
-  "ES": "orange",
+  "ES": "yellow",
   "KR": "yellow",
   "US": "yellow",
-  "AU": "yellow",
   "TW": "yellow",
+  "AU": "yellow",
   "JP": "yellow",
   "PH": "yellow",
   "NZ": "yellow",
-  "DE": "yellow",
-  "FR": "yellow",
+  "FR": "orange",
+  "MX": "orange",
   "GB": "yellow"
  },
  "regions": {},
  "eu": "green",
- "headline": "Reported cyber disruption of the power grid",
+ "headline": "Widespread blackout reported",
  "items": [
+  {
+   "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
+   "source": "Herald.Wales",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+   "level": "orange",
+   "why": "Widespread blackout reported",
+   "targets": [
+    "GB"
+   ]
+  },
+  {
+   "text": "Suez en panne : le site Tout sur mon eau est suspendu, un message évoque une cyberattaque - Stéphane Larue News",
+   "source": "Stéphane Larue News",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRE9PdG5aVmN6NFBvM20tWlR1OHlsT1QydnJSQjBrMDd6MnZaSlJMVGZnaWZ3dnFDcDZXa29JbnVvNFFCTEJTNGVwSkNuV0hyVnBYYTdtdWk4Uk9sYUJKOThrWWtNRlc5SFpHTVNqSUVTZVhrd0JodDBmSmFJam55cTRKUFBNZmxrZ293aGVoQ3JoRmtjUWZOOFdiMFY3V3JEODV5TFg0ODEtX0NKNDBEc0xUUQ?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "FR"
+   ]
+  },
   {
    "text": "Face aux cyberattaques, la Banque centrale européenne recommande de garder de l'argent liquide chez soi en cas de panne bancaire - Le Temps",
    "source": "Le Temps",
@@ -37,7 +57,7 @@
    "level": "orange",
    "why": "Reported cyber disruption of the power grid",
    "targets": [
-    "ES"
+    "MX"
    ]
   },
   {
@@ -47,27 +67,7 @@
    "level": "orange",
    "why": "Reported cyber disruption of the power grid",
    "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
-   "source": "Herald.Wales",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
-   "level": "orange",
-   "why": "Widespread blackout reported",
-   "targets": [
-    "GB"
-   ]
-  },
-  {
-   "text": "Nach Cyberangriffen: So viel Bargeld solltest du für einen digitalen Blackout zu Hause haben - 20 Minuten",
-   "source": "20 Minuten",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX0ZOUEN5TUJ4VEJzWm9zZmc0VzRCQ0Q4MlYwUkJIc0UwdHYybkdadUdreGdzQW1PbFBZaXBCdE1ZQzBmQmdZQ1lQVUtRN3VHb25pWFZuenlfVTltYTh0bE05c2VPMFplMTJPcEJoR2RjZHc3aVpvVkhMVDljVmo4ZkVnYWJveVZnMGxQUk56U3g4cEtlREozNC1LLWxQOTI2YlEtcE4wZXYzZlk0NnBXUS1ldXliakR6c3ZROA?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "DE"
+    "MX"
    ]
   },
   {
@@ -88,22 +88,6 @@
    "why": "Cyber attack attempt on energy infrastructure reported",
    "targets": [
     "US"
-   ]
-  },
-  {
-   "text": "Taiwan drills with U.S. Abrams as $14 bn arms deal stalls | Will China respond? - WION",
-   "source": "WION",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZGlMaElXNjdWWWpXMU8waW9YaUtkTXJWRDdleTZxTnNmMGNKR3AwSWRjY3BJaUQtcmJyV1ZCSi1IRVh4ekZ1bHJEX1c2czBJVEFjOWxwTXNBVlJIZUZMSTNqZkdPWWQ0TUc1WnRZYnlSQWhKeUNNNmxWeVNrejlvemVpZUVMeGZXMDNlS3dqZjlEc2czcUJRY0JxMGZxZmlQd0g0eFBKQzEtdFhHZlhyZkp5WGFLaWlXWk1F0gHAAUFVX3lxTE9vSjE3NWVKNGFOV2FqRTdWbEQ3Szk1NWFQR0VQVThnRHBHOEpxak1vZGJjeEpiMG56bE1WQ1dmcWN4a3dGczhBR2s0bHRRUjh0d2p1Z1M4djdOZFhCTTAyUkRUZjNuYU9kaXNxdlVfRkZySzlXLU1HUVpLdkM5UUtrcGFjdG5kZ3AxclJ4dE50Q1ZFaWE4cjJSM2xTZWxIZjM5d1drWDJrMlI1NFMwbldQMDNFcVBFbnFGazdMdkJKMQ?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
    ]
   },
   {
@@ -153,16 +137,6 @@
    ]
   },
   {
-   "text": "防電網遭駭客破壞 美國能源部提案限制高風險外國設備 - 民生電子報",
-   "source": "民生電子報",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBiREVaaDVoQktnTndxc2xiV0phYnEzVlJXWk9pZ2xrNGh5N3JyODlzNEwwb1BfbWRjQV9kX2lIZHk1RXlS?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "TW"
-   ]
-  },
-  {
    "text": "防電網遭駭客破壞 美國能源部提案限制高風險外國設備 - 商傳媒 - SUN MEDIA",
    "source": "商傳媒 - SUN MEDIA",
    "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxPTTg2NVY0aUJEaWFfVml0ek9YTzdsRm9heGR5SFV3Y0lkbEJleHdIdmlmaVdFdDFxODdwN01rUXJOTllkbllrdHF5UFdNVkE3Q1kyT0ZBYndvcUJkZVBRNENaT3V0ZHpnOFdIVkR4RjVnOXVWd3p3aW03RU1sb2ZGbjN2aXozY1MtM29yN2hTV0t4R193Y3EtY0EyUFlCdzVKQ3E4eThPRlZyeWphaUYzMDNmeUNTZGltalNCV1ZmZU1YbVo3dkVlSTNIQXVGZGcxcEpaNW1YM0ZxMXdUQ1dwTEZsYk55VGx0ZzU2UkVMWWZGQXUyMmtXQ09ibVI3dWNEQjZFUnNfZld5aGRyWWF2cDJnNG0zOW1YV0dTYW8zY2NuWXF2TV9xNklfUHhHUE1yTG9saURaVko1NEduV25tT2lJTkdNNDFva0tPY1dQS0FmRm9YajBOX1E2ZW1vSEVwWmh2bE54UzhZWkpPbEV6OGJaczd0bnBpQ3M0RnE1YTJ6azNOa1VHVjBRTnhBb1ppbHhTMw?oc=5",
@@ -173,9 +147,35 @@
    ]
   },
   {
+   "text": "防電網遭駭客破壞 美國能源部提案限制高風險外國設備 - 樂聯網",
+   "source": "樂聯網",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iZ0ItZWJ4VUo5bk5nRmNCcXBSdmpkWWNJd0t6R1hHYUhZcDlFNVhwMm9UcHVPejdqa3lfcmFUOEtGYVRmUnVyTEpuWQ?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
+   "targets": [
+    "TW"
+   ]
+  },
+  {
    "text": "GlobalData links Taiwan’s $972m drone tender to blockade deterrence - Army Technology",
    "source": "Army Technology",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TNzViR3RjUlBuY3lPSTgyQ1pOWGFielRxbGFkYmw3d1YtTlNIMURvclRWUGJPaFZZeHJYcXVxdGNqd082TnRJYmdQUWZWSHoxUG9xU1BDalNNS0tLSXBHT1liS0U2amxDa2NBWGJTcExyVWNnZWU0?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "Live-fire drills around Taiwan completed successfully: China - New Age BD",
+   "source": "New Age BD",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5vYXJtVkotSW10VVJ1WnM4cVZMWmFsVlRvbXJrZThWbnBENW4tRUR3MU1CRnpOUWFfWDg5aWpHS1NRQm1KbEpCOHZNUml4R1BPZ0Zkb1V4SWM4WkZxSmd5T1kwQllyT1B5RU5aX3RVRQ?oc=5",
    "level": "yellow",
    "why": "Taiwan Strait escalation or major exercise",
    "targets": [
@@ -235,46 +235,6 @@
    ]
   },
   {
-   "text": "Cyberattacks: Whistleblower says crucial Sydney utility at risk of hacking - SMH.com.au",
-   "source": "SMH.com.au",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTElhV0xvWkkwSmFub3JzV1d6MXdjME9KYS1weS00NnkzVVpCeGJQYS0wSUY2NDNBY3ZlSVRrdzNua0pZaThfc21UalFiak14UzVJVTNpVV9hczVDMS1seWV3M3dhcmlkRHJGbTZxOXo4WVdzR0VER3pIX1NfUzYtVUVySUFXeWhwYzV3ZEw0cjdidnpkb0JGZ01wbmFBeTJ2QU5LNlNudHFsQ201czhnVFk3UGZrM3VR?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "AU"
-   ]
-  },
-  {
-   "text": "LG엔솔 해킹 불똥 튄 전력망…정부·ESS 업계 보안체계 점검 - 디일렉",
-   "source": "디일렉",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5S0FWZ3JES0Z4QUZiZWs2SG55MkljeVJsMmxzMmVhbklvQ0VvMGZrS0I5emNUekZVR2R3Mk95R3VtUzVJcUw1Q2ZZTnIwLWh3eTBUSFNWNnBNOEdtOEpjX3BtOENYZw?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "KR"
-   ]
-  },
-  {
-   "text": "이세돌, \"사이버공격 대비 'AI 주권' 확보 시급…전력망 혼란도 경고\" - CWN",
-   "source": "CWN",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwcktBRTJsVkJmQ01ESml5ZXBaYmZIcHdXWEpXcEtqX2k2SHhjbGh4R2hzTVN0S0t0U3lMb0JBSUJEWktwbWI5Y3N3NEY4QW94bXdFMENNWXo4SWZ4YzZYYkhR?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "KR"
-   ]
-  },
-  {
-   "text": "이세돌 \"사이버공격, 먼나라 일 아냐…금융 넘어 전력망도 위협\" - 파이낸셜뉴스",
-   "source": "파이낸셜뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WQmllRHMxUmZmZjdqOTk1cWJ2NnJRbHE2cTJWRTlwcHNEc1U0b21PUlQ3SGVkb0tTcFlzTFVGZEtvODlxRDN5MldFRTZmZS1HN3NteGZfdnlMZw?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "KR"
-   ]
-  },
-  {
    "text": "Inyección de código en productos de Schneider Electric",
    "source": "INCIBE-CERT avisos SCI",
    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/inyeccion-de-codigo-en-productos-de-schneider-electric",
@@ -293,46 +253,6 @@
    "targets": [
     "ES"
    ]
-  },
-  {
-   "text": "Múltiples vulnerabilidades en productos de Siemens",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-siemens-3",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "Múltiples vulnerabilidades en TPDIN-SC48-20 de Tycon Systems",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-tpdin-sc48-20-de-tycon-systems",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "Escritura fuera de límites en productos de Sprecher Automation",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/escritura-fuera-de-limites-en-productos-de-sprecher-automation",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
-  },
-  {
-   "text": "Múltiples vulnerabilidades en HG15 de Tenda Technology Co.",
-   "source": "INCIBE-CERT avisos SCI",
-   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-hg15-de-tenda-technology-co",
-   "level": "yellow",
-   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-   "targets": [
-    "ES"
-   ]
   }
  ],
  "actions": {
@@ -341,10 +261,12 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-25T00:05+00:00",
- "sourcesChecked": 935,
+ "checkedAt": "2026-12-25T15:41+00:00",
+ "sourcesChecked": 890,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
-  "ASD's ACSC advisories: TimeoutError"
+  "ASD's ACSC advisories: TimeoutError",
+  "INCIBE-CERT avisos: TimeoutError",
+  "News ES: HTTPError"
  ]
 }
