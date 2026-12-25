@@ -14,7 +14,7 @@
    "PH": "yellow",
    "NZ": "yellow",
    "DE": "yellow",
-   "FR": "orange",
+   "FR": "yellow",
    "GB": "yellow"
   },
   "regions": {},
@@ -52,16 +52,6 @@
     ]
    },
    {
-    "text": "Nach Cyberangriffen: So viel Bargeld solltest du für einen digitalen Blackout zu Hause haben - 20 Minuten",
-    "source": "20 Minuten",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX0ZOUEN5TUJ4VEJzWm9zZmc0VzRCQ0Q4MlYwUkJIc0UwdHYybkdadUdreGdzQW1PbFBZaXBCdE1ZQzBmQmdZQ1lQVUtRN3VHb25pWFZuenlfVTltYTh0bE05c2VPMFplMTJPcEJoR2RjZHc3aVpvVkhMVDljVmo4ZkVnYWJveVZnMGxQUk56U3g4cEtlREozNC1LLWxQOTI2YlEtcE4wZXYzZlk0NnBXUS1ldXliakR6c3ZROA?oc=5",
-    "level": "orange",
-    "why": "Reported cyber disruption of the power grid",
-    "targets": [
-     "DE"
-    ]
-   },
-   {
     "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
     "source": "Herald.Wales",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
@@ -72,13 +62,49 @@
     ]
    },
    {
-    "text": "\"Ayez toujours de l'argent liquide sur vous\" : combien d'espèces faut-il avoir chez soi en cas de panne bancaire ou de cyberattaque ? - RTL",
-    "source": "RTL",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQy1JeFg4U0hSUDdJR0R5Y0UzSHBwdUNpVS14b2VuZDh5SmYwYmlIdnFLLUMwYXQzMFdqa2Y3NWpBY3BTOXh6NVF1NnBSZUxPa3V6VWw3VC14cjE3U1VaZFhNSXducHl0eDNtR01ocVdRdmJQeWxRSXRGR214aXZTRER4d3BtVXpLQXVLckNDRWd6NWpJNnlJbjBicTNVaW5PLWhlUjc4ZVU5TjVsb0hrZ1pISkZUWjVVUldqaUNUSDZ0Y3o3d3FfZjJ3R2JFQ2x5T0EtbXkxZlJaRXhqcjNtS1VlUk1hSk41aXZnZGhHZVI3d1hQZ0dnUUxpOXR3c0puN2RneVo3Wk4zR0NEaWJtUW1R?oc=5",
+    "text": "Nach Cyberangriffen: So viel Bargeld solltest du für einen digitalen Blackout zu Hause haben - 20 Minuten",
+    "source": "20 Minuten",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX0ZOUEN5TUJ4VEJzWm9zZmc0VzRCQ0Q4MlYwUkJIc0UwdHYybkdadUdreGdzQW1PbFBZaXBCdE1ZQzBmQmdZQ1lQVUtRN3VHb25pWFZuenlfVTltYTh0bE05c2VPMFplMTJPcEJoR2RjZHc3aVpvVkhMVDljVmo4ZkVnYWJveVZnMGxQUk56U3g4cEtlREozNC1LLWxQOTI2YlEtcE4wZXYzZlk0NnBXUS1ldXliakR6c3ZROA?oc=5",
     "level": "orange",
     "why": "Reported cyber disruption of the power grid",
     "targets": [
-     "FR"
+     "DE"
+    ]
+   },
+   {
+    "text": "Scientists say ‘Dune’ sandworms are real — see the ancient creatures with terrifying ring of teeth - New York Post",
+    "source": "New York Post",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcDltYXZ0a2N4eUp3ZGNMdUpUOXFzQ2lRQ2cwYURvR2Z6akdRRE1WWVZIZTZhTkFhaHVic3ZtUlRJNV9JdEZxckttdUVKNktvRGpVWFkzM3d2TFplN1VCTFVRYjVXWHM4Y0xlSDk3YURKTnRISUVlSDZlYkpxQkh4VHVIc1dybW9vNkZ0eUdDZVZGTlYtRmxoNkVULW1Ld0UyUTgtMUpNcw?oc=5",
+    "level": "yellow",
+    "why": "State hacking group linked to infrastructure in this country",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "US Govt proposes new rule to block Cyber Attacks on Power Grids - Cybersecurity Insiders",
+    "source": "Cybersecurity Insiders",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVZSOElWV3MyOEJLSUVaZ2plTC1URDk3T3czUEZMUFFLR192TzhPekZLN29DSThDa1BSM3d2c2IyUXdBSkg2TWExUUFiaVBYeGEwcXZWUnlHR2dsb25xVlJIdm1QeG9yWEF0ZFllbGNhQXVycWhOYzNEdEJwQmZBRlAtNjF2ZlpQdVZFdjh0MWt0TlRBc0hQWUE0R0hlVHNDeWRSSmJn?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Taiwan drills with U.S. Abrams as $14 bn arms deal stalls | Will China respond? - WION",
+    "source": "WION",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZGlMaElXNjdWWWpXMU8waW9YaUtkTXJWRDdleTZxTnNmMGNKR3AwSWRjY3BJaUQtcmJyV1ZCSi1IRVh4ekZ1bHJEX1c2czBJVEFjOWxwTXNBVlJIZUZMSTNqZkdPWWQ0TUc1WnRZYnlSQWhKeUNNNmxWeVNrejlvemVpZUVMeGZXMDNlS3dqZjlEc2czcUJRY0JxMGZxZmlQd0g0eFBKQzEtdFhHZlhyZkp5WGFLaWlXWk1F0gHAAUFVX3lxTE9vSjE3NWVKNGFOV2FqRTdWbEQ3Szk1NWFQR0VQVThnRHBHOEpxak1vZGJjeEpiMG56bE1WQ1dmcWN4a3dGczhBR2s0bHRRUjh0d2p1Z1M4djdOZFhCTTAyUkRUZjNuYU9kaXNxdlVfRkZySzlXLU1HUVpLdkM5UUtrcGFjdG5kZ3AxclJ4dE50Q1ZFaWE4cjJSM2xTZWxIZjM5d1drWDJrMlI1NFMwbldQMDNFcVBFbnFGazdMdkJKMQ?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
     ]
    },
    {
@@ -125,6 +151,16 @@
     "why": "Cyber attack attempt on energy infrastructure reported",
     "targets": [
      "KR"
+    ]
+   },
+   {
+    "text": "防電網遭駭客破壞 美國能源部提案限制高風險外國設備 - 民生電子報",
+    "source": "民生電子報",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBiREVaaDVoQktnTndxc2xiV0phYnEzVlJXWk9pZ2xrNGh5N3JyODlzNEwwb1BfbWRjQV9kX2lIZHk1RXlS?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "TW"
     ]
    },
    {
@@ -306,8 +342,8 @@
    "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
    "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
   },
-  "checkedAt": "2026-12-24T15:40+00:00",
-  "sourcesChecked": 938,
+  "checkedAt": "2026-12-25T00:05+00:00",
+  "sourcesChecked": 935,
   "sourceErrors": [
    "ASD's ACSC alerts: TimeoutError",
    "ASD's ACSC advisories: TimeoutError"
