@@ -5,24 +5,34 @@
   "auto": true,
   "level": "green",
   "countries": {
-   "ES": "yellow",
-   "US": "yellow",
+   "IN": "yellow",
    "NL": "yellow",
    "TW": "yellow",
    "AU": "yellow",
+   "US": "yellow",
    "JP": "yellow",
    "PH": "yellow",
    "KR": "yellow",
    "NZ": "yellow",
    "CH": "yellow",
    "FR": "yellow",
-   "PT": "yellow",
-   "GB": "yellow"
+   "BE": "yellow",
+   "PT": "yellow"
   },
   "regions": {},
   "eu": "green",
   "headline": "Reported cyber disruption of the power grid",
   "items": [
+   {
+    "text": "Cyberattaque sur amendes.gouv.fr : comment régler vos contraventions pendant la panne - Le Populaire du Centre",
+    "source": "Le Populaire du Centre",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNM0EzY3JZVElsaVJ0aHljdDRrbDVmaHo1NU42dUdIWXl1VEJmdmFZOGtLQUpoR0xBSWoyWG5XalJqcDZGQk9hdTUzU1JEMHNMVmRvZzI5QXYxVGFXdC1YWkNfdDJLdllvOGpGVlVKTE5XVnk1YjdCcVlWWkwzZWhPTlE0aFZvRzhmV1k5THl2d2wtNG9hRHoxTUdmRmxxMFE3UWpod1ZxNFFyaXBDWTFtcTBTUmN0cGRMbGJVTS1LZW93ek41SFB1TXFsM1F3dk9ua1FiZURnX28wZw?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "FR"
+    ]
+   },
    {
     "text": "Cyberattaque sur amendes.gouv.fr : comment régler vos contraventions pendant la panne - La Montagne",
     "source": "La Montagne",
@@ -30,7 +40,7 @@
     "level": "orange",
     "why": "Reported cyber disruption of the power grid",
     "targets": [
-     "FR"
+     "BE"
     ]
    },
    {
@@ -54,13 +64,13 @@
     ]
    },
    {
-    "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
-    "source": "Herald.Wales",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
-    "level": "orange",
-    "why": "Widespread blackout reported",
+    "text": "Bengaluru power utility's server hit by LockBit 3.0 ransomware attack, FIR filed - Deccan Herald",
+    "source": "Deccan Herald",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdmx1eFQ3dDNVZ0ZSTGtPYk9vTnI3RmVFSU10QjE0LXFsa20yS0NUUGZOZUVmamotdVJJY2N5OTlkRUhWSmN5U1lHTU1sTlR6T19Ub1FSbVRrOE01MFhFdFFrUFQwbEpzZ1ZHT2NicjdPU1VVX0tqSnQxR2hfQjRyaE5TcXl6cmJyMTA5N2dIbWNGcEdsRWZhWl9waFpNS0VnOVFSN3BjbzhtVlJQakF4ZUJ3WFViSHlsUGFaM2c1U0xicFZGdTdXbVVEeDdEalNlN3pVOVRCNA?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
     "targets": [
-     "GB"
+     "IN"
     ]
    },
    {
@@ -134,66 +144,6 @@
      "KR",
      "NZ"
     ]
-   },
-   {
-    "text": "Scientists say ‘Dune’ sandworms are real — see the ancient creatures with terrifying ring of teeth - New York Post",
-    "source": "New York Post",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcDltYXZ0a2N4eUp3ZGNMdUpUOXFzQ2lRQ2cwYURvR2Z6akdRRE1WWVZIZTZhTkFhaHVic3ZtUlRJNV9JdEZxckttdUVKNktvRGpVWFkzM3d2TFplN1VCTFVRYjVXWHM4Y0xlSDk3YURKTnRISUVlSDZlYkpxQkh4VHVIc1dybW9vNkZ0eUdDZVZGTlYtRmxoNkVULW1Ld0UyUTgtMUpNcw?oc=5",
-    "level": "yellow",
-    "why": "State hacking group linked to infrastructure in this country",
-    "targets": [
-     "US"
-    ]
-   },
-   {
-    "text": "US Govt proposes new rule to block Cyber Attacks on Power Grids - Cybersecurity Insiders",
-    "source": "Cybersecurity Insiders",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVZSOElWV3MyOEJLSUVaZ2plTC1URDk3T3czUEZMUFFLR192TzhPekZLN29DSThDa1BSM3d2c2IyUXdBSkg2TWExUUFiaVBYeGEwcXZWUnlHR2dsb25xVlJIdm1QeG9yWEF0ZFllbGNhQXVycWhOYzNEdEJwQmZBRlAtNjF2ZlpQdVZFdjh0MWt0TlRBc0hQWUE0R0hlVHNDeWRSSmJn?oc=5",
-    "level": "yellow",
-    "why": "Cyber attack attempt on energy infrastructure reported",
-    "targets": [
-     "US"
-    ]
-   },
-   {
-    "text": "Uso de credenciales débiles en supervisores boss de CAREL",
-    "source": "INCIBE-CERT avisos SCI",
-    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-debiles-en-supervisores-boss-de-carel",
-    "level": "yellow",
-    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-    "targets": [
-     "ES"
-    ]
-   },
-   {
-    "text": "Múltiples vulnerabilidades en productos de Beckhoff",
-    "source": "INCIBE-CERT avisos SCI",
-    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-beckhoff-1",
-    "level": "yellow",
-    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-    "targets": [
-     "ES"
-    ]
-   },
-   {
-    "text": "Inyección de código en productos de Schneider Electric",
-    "source": "INCIBE-CERT avisos SCI",
-    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/inyeccion-de-codigo-en-productos-de-schneider-electric",
-    "level": "yellow",
-    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-    "targets": [
-     "ES"
-    ]
-   },
-   {
-    "text": "Múltiples vulnerabilidades en productos de Bosch",
-    "source": "INCIBE-CERT avisos SCI",
-    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-bosch-3",
-    "level": "yellow",
-    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
-    "targets": [
-     "ES"
-    ]
    }
   ],
   "actions": {
@@ -202,11 +152,13 @@
    "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
    "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
   },
-  "checkedAt": "2026-12-26T14:52+00:00",
-  "sourcesChecked": 862,
+  "checkedAt": "2026-12-26T23:35+00:00",
+  "sourcesChecked": 838,
   "sourceErrors": [
    "ASD's ACSC alerts: TimeoutError",
-   "ASD's ACSC advisories: TimeoutError"
+   "ASD's ACSC advisories: TimeoutError",
+   "INCIBE-CERT avisos: URLError",
+   "INCIBE-CERT avisos SCI: TimeoutError"
   ]
  },
  {
