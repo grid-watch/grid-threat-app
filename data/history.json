@@ -1,5 +1,201 @@
 [
  {
+  "id": "2026-12-28",
+  "date": "2026-12-28",
+  "auto": true,
+  "level": "green",
+  "countries": {
+   "ES": "yellow",
+   "IN": "yellow",
+   "NL": "yellow",
+   "TW": "yellow",
+   "AU": "yellow",
+   "US": "yellow",
+   "JP": "yellow",
+   "PH": "yellow",
+   "KR": "yellow",
+   "NZ": "yellow",
+   "CH": "yellow",
+   "FR": "yellow",
+   "BE": "yellow",
+   "GB": "yellow"
+  },
+  "regions": {},
+  "eu": "green",
+  "headline": "Reported cyber disruption of the power grid",
+  "items": [
+   {
+    "text": "Cyberattaque sur amendes.gouv.fr : comment régler vos contraventions pendant la panne - L’Éveil de la Haute-Loire",
+    "source": "L’Éveil de la Haute-Loire",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeVE2OVpVOVJUY1N3QmdyazBSQVViNzdTcTBZWTEzSzIwVlBfbDFFc3lvLWxJLUczb1dCX2wzUkg0ZzZIX2VaeHpOVUJnTDh2VXRRQk00ZHN2Y0dVM0M4ZWk5SVJZOVJnTFA1NWtRY2Zwd0VhVjJYZG1HMVhGdzA5NW9GZ1VEUE5CcGlBMF9jQlVVa0duazkzdUJmZXZNM0tXNXlSamlHOG04SGpYRVBEbUNpRDRqY2p4NUpfZHI2SnRXRG5lMWpNUk9oc1FnY3dMd0xn?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "FR"
+    ]
+   },
+   {
+    "text": "Cyberattaque sur amendes.gouv.fr : comment régler vos contraventions pendant la panne - La Montagne",
+    "source": "La Montagne",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOV9iZUtlUGtCVV9pck1nSTRkYmU3YkRuUEttZldBM0hVR0Z2T1paM2UtYzYwUjdsMDhockg2YkJvenpWalh3MWVuRFRhVGUtTy1PNXVRem5rWWlQOXFpNkwxbTdMTVp2Ni1Da2ZFejdjd3pUdTEya3VZM1JKZmJNLUhxdXFWa1NyUVJmYVZJQTJBd3JETlZrakVVYUFNNDZUblp2aGVUWm9ydnVsWDhLbTlZVG5tWU5rb2htcFpVbUJlUHJkMXJPYXNUT3NyLWVVQlJIZzE2M3I?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "BE"
+    ]
+   },
+   {
+    "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
+    "source": "Herald.Wales",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+    "level": "orange",
+    "why": "Widespread blackout reported",
+    "targets": [
+     "GB"
+    ]
+   },
+   {
+    "text": "U.S. Cyberattack Disrupts Rent and Utility Payments at Christmas - La Voce di New York",
+    "source": "La Voce di New York",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWU5MNXlTSUt0TG5Sbm4zeVVkNzgzdTBlbmF0YUZidWJQdzEtcm9uVjBDSHhmTGlVWHNyWjVvU3RGdFRjQ3o0Y0U2eEQ0WjFNdm1QQm5jMmpDSTF3cTZXaUpJWF9maUhTZldFOGY4V0pvS2c3ZHhKNlhlMEYwdXM2WVVHaUtNVHRQak9pZENpY3MwY1ZENS15ZHFXRnNSbTVIMHpGWHlHbVhWY1Uwbk1sQQ?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Spice on Arrakis, Silicon in Taiwan - semivision",
+    "source": "semivision",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT0xGcmVKYUNzaGlmMnJjeEw3eHVrUlVaRnNjT1kwT19HWnA0VThvMGdDdGxtM3Bzck9jNmRZM0NrYXV0MXNTRDJtZVhrcVJwZ0c0LXhNb0Q3bXJPVU0xMzB5R01lQzVmd3JkYkd4TkhjQ3JUcTM0bWVpQkE4Q1VoMw?oc=5",
+    "level": "yellow",
+    "why": "State hacking group linked to infrastructure in this country",
+    "targets": [
+     "TW"
+    ]
+   },
+   {
+    "text": "Bengaluru power utility's server hit by LockBit 3.0 ransomware attack, FIR filed - Deccan Herald",
+    "source": "Deccan Herald",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdmx1eFQ3dDNVZ0ZSTGtPYk9vTnI3RmVFSU10QjE0LXFsa20yS0NUUGZOZUVmamotdVJJY2N5OTlkRUhWSmN5U1lHTU1sTlR6T19Ub1FSbVRrOE01MFhFdFFrUFQwbEpzZ1ZHT2NicjdPU1VVX0tqSnQxR2hfQjRyaE5TcXl6cmJyMTA5N2dIbWNGcEdsRWZhWl9waFpNS0VnOVFSN3BjbzhtVlJQakF4ZUJ3WFViSHlsUGFaM2c1U0xicFZGdTdXbVVEeDdEalNlN3pVOVRCNA?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "IN"
+    ]
+   },
+   {
+    "text": "Cyberaanvallen op het elektriciteitsnet vragen om betere bescherming - Bouw en Uitvoering",
+    "source": "Bouw en Uitvoering",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOFJ4SmQwcHpUUHZNdFlyay12WDZhcWM0UktaQVVvamRhSEdqTHBRMHAyd05zdGQxYmo2N05ZN2o3R01ZbjdEN1VUcG4yWkNTT3BIbGNMTVptaXV3TThabFZsZnRBZFBUemlXSFU0dTROQTR3ZTd2UnFQbWNBVEpfZ2lGNEhVWUJ4bnZvNUZR?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "NL"
+    ]
+   },
+   {
+    "text": "Chinese Coast Guard Announces New Exercises in Waters East of Taiwan - New Bloom Magazine",
+    "source": "New Bloom Magazine",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZYzNsRnlEek1kc1RKOWk1cXNXN0NCQXI4R084RUJ3SHpCQlpDSzlTQTNTYU5YMWVvYnB1bDNuVTRYcS1hbEt0c0dVS09oeWFNa0FqTmFwTVlLaTJ4NUJ0S3Voa1RRazVIWnd0eThR?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "防電網遭駭客破壞 美國能源部提案限制高風險外國設備 - ENN台灣電報",
+    "source": "ENN台灣電報",
+    "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBKUzZsdXNibms5UjFlRjZiVE9LbW5ycFYtOFhpNW9QbUJkMDBidjA4VVV5MlJ0aF9xZ3c?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
+    "targets": [
+     "TW"
+    ]
+   },
+   {
+    "text": "ETH Zurich's burrowing robot probe for soil surveys - KarloBag.eu",
+    "source": "KarloBag.eu",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV3NZdzF6Z3daalYwZnBmZU9CM1lkRHdmeWVrREpsaGNmejNUXzZQYnpleVpOb2ptMHVwT0ZCVXVKTkZEZ3ptVVZoSzFiLWF1MmxxVWdudzZjZUVWaXg3T01qX3dEX1dMUnBCOWdTTmJRaGFFaDBEQXJOVFB5TE16aVU3RGpIcUNrWXJPckFmRGlwQWtjeVNTYnliRmRBOU5LcnRMZEs0cnpWbkdDLWt6Q0VuZUdwdFNPQlRhVVdB?oc=5",
+    "level": "yellow",
+    "why": "State hacking group linked to infrastructure in this country",
+    "targets": [
+     "CH"
+    ]
+   },
+   {
+    "text": "Switzerland develops Dune-inspired soil research probe — Space.com - UA.NEWS",
+    "source": "UA.NEWS",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUG85UG45cmdrWjBWRUhKQjFJeWxyWmlXaEE1djE2VUVyU3RPUnZmRzJSd2JjN3NWb1R2Mkp1Z19jLVFCX0tiaWllWnZMZnFybFdvNzRvLTJ6UFhsU1hNVXg1WjMxUy1ZUnJmYV9xaXo4akJyWWs5VndwNnpUZXNiUG81anE0LWl0cGZ0allEZ2dudGdyZ0l0MmxaQzAtcGYyVHpmYXBLUDBibHhNMEdSaVVsRTBKUQ?oc=5",
+    "level": "yellow",
+    "why": "State hacking group linked to infrastructure in this country",
+    "targets": [
+     "CH"
+    ]
+   },
+   {
+    "text": "Uso de credenciales débiles en supervisores boss de CAREL",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-debiles-en-supervisores-boss-de-carel",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Beckhoff",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-beckhoff-1",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Inyección de código en productos de Schneider Electric",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/inyeccion-de-codigo-en-productos-de-schneider-electric",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Bosch",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-bosch-3",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   }
+  ],
+  "actions": {
+   "green": "No material change. Keep supplies rotated.",
+   "yellow": "Strategic warning sign. Top up and rotate water, food and batteries.",
+   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
+   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
+  },
+  "checkedAt": "2026-12-27T15:18+00:00",
+  "sourcesChecked": 866,
+  "sourceErrors": [
+   "ASD's ACSC alerts: TimeoutError",
+   "ASD's ACSC advisories: TimeoutError",
+   "INCIBE-CERT avisos: TimeoutError"
+  ]
+ },
+ {
   "id": "2026-12-27",
   "date": "2026-12-27",
   "auto": true,

@@ -1,9 +1,10 @@
 {
- "id": "2026-12-27",
- "date": "2026-12-27",
+ "id": "2026-12-28",
+ "date": "2026-12-28",
  "auto": true,
  "level": "green",
  "countries": {
+  "ES": "yellow",
   "IN": "yellow",
   "NL": "yellow",
   "TW": "yellow",
@@ -16,16 +17,16 @@
   "CH": "yellow",
   "FR": "yellow",
   "BE": "yellow",
-  "PT": "yellow"
+  "GB": "yellow"
  },
  "regions": {},
  "eu": "green",
  "headline": "Reported cyber disruption of the power grid",
  "items": [
   {
-   "text": "Cyberattaque sur amendes.gouv.fr : comment régler vos contraventions pendant la panne - Le Populaire du Centre",
-   "source": "Le Populaire du Centre",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNM0EzY3JZVElsaVJ0aHljdDRrbDVmaHo1NU42dUdIWXl1VEJmdmFZOGtLQUpoR0xBSWoyWG5XalJqcDZGQk9hdTUzU1JEMHNMVmRvZzI5QXYxVGFXdC1YWkNfdDJLdllvOGpGVlVKTE5XVnk1YjdCcVlWWkwzZWhPTlE0aFZvRzhmV1k5THl2d2wtNG9hRHoxTUdmRmxxMFE3UWpod1ZxNFFyaXBDWTFtcTBTUmN0cGRMbGJVTS1LZW93ek41SFB1TXFsM1F3dk9ua1FiZURnX28wZw?oc=5",
+   "text": "Cyberattaque sur amendes.gouv.fr : comment régler vos contraventions pendant la panne - L’Éveil de la Haute-Loire",
+   "source": "L’Éveil de la Haute-Loire",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeVE2OVpVOVJUY1N3QmdyazBSQVViNzdTcTBZWTEzSzIwVlBfbDFFc3lvLWxJLUczb1dCX2wzUkg0ZzZIX2VaeHpOVUJnTDh2VXRRQk00ZHN2Y0dVM0M4ZWk5SVJZOVJnTFA1NWtRY2Zwd0VhVjJYZG1HMVhGdzA5NW9GZ1VEUE5CcGlBMF9jQlVVa0duazkzdUJmZXZNM0tXNXlSamlHOG04SGpYRVBEbUNpRDRqY2p4NUpfZHI2SnRXRG5lMWpNUk9oc1FnY3dMd0xn?oc=5",
    "level": "orange",
    "why": "Reported cyber disruption of the power grid",
    "targets": [
@@ -43,6 +44,16 @@
    ]
   },
   {
+   "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
+   "source": "Herald.Wales",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+   "level": "orange",
+   "why": "Widespread blackout reported",
+   "targets": [
+    "GB"
+   ]
+  },
+  {
    "text": "U.S. Cyberattack Disrupts Rent and Utility Payments at Christmas - La Voce di New York",
    "source": "La Voce di New York",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWU5MNXlTSUt0TG5Sbm4zeVVkNzgzdTBlbmF0YUZidWJQdzEtcm9uVjBDSHhmTGlVWHNyWjVvU3RGdFRjQ3o0Y0U2eEQ0WjFNdm1QQm5jMmpDSTF3cTZXaUpJWF9maUhTZldFOGY4V0pvS2c3ZHhKNlhlMEYwdXM2WVVHaUtNVHRQak9pZENpY3MwY1ZENS15ZHFXRnNSbTVIMHpGWHlHbVhWY1Uwbk1sQQ?oc=5",
@@ -53,13 +64,13 @@
    ]
   },
   {
-   "text": "Países investigam possível ciberataque após apagão na Europa - www.portalviu.com.br",
-   "source": "www.portalviu.com.br",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcmxxOExMQWJUb1BWQ2s4Y0std25vVHl0SDJDMjR6akdRYmZ4eTdNbzd1VkZKNHVzZEx6SWtHUllBOHhaMFBUUVVUUWVkaUJfTTVhd0l4Qm9aVHBFZG5IQWtKVHBBMXh5eFduN1hNdWNzdDEwQ3kwLWlJczlGVTRXYkVoaTlfdURNaTRlVkU4YnZ6TWNNbjM4OS1qaWlGa0ZmeGlVZUlR?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
+   "text": "Spice on Arrakis, Silicon in Taiwan - semivision",
+   "source": "semivision",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT0xGcmVKYUNzaGlmMnJjeEw3eHVrUlVaRnNjT1kwT19HWnA0VThvMGdDdGxtM3Bzck9jNmRZM0NrYXV0MXNTRDJtZVhrcVJwZ0c0LXhNb0Q3bXJPVU0xMzB5R01lQzVmd3JkYkd4TkhjQ3JUcTM0bWVpQkE4Q1VoMw?oc=5",
+   "level": "yellow",
+   "why": "State hacking group linked to infrastructure in this country",
    "targets": [
-    "PT"
+    "TW"
    ]
   },
   {
@@ -129,19 +140,43 @@
    ]
   },
   {
-   "text": "Taiwan’s president vows to defend sovereignty after China drills - New Age BD",
-   "source": "New Age BD",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHc3ZyT2Q3UjJjOWFBNUk0REd4RjVhcW9CWUdyZ1Y4SmdDclJQNTNYWXdTNFp5WTUxOV9HdVAxdjg3bDRreXNPUUZnQjQ5S3RialY4S0pQV0VJZTg2UW5LTXlEMXlSLXZUNlhyQXViRGpyb1JYWGlhSlFR?oc=5",
+   "text": "Uso de credenciales débiles en supervisores boss de CAREL",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-debiles-en-supervisores-boss-de-carel",
    "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
    "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
+    "ES"
+   ]
+  },
+  {
+   "text": "Múltiples vulnerabilidades en productos de Beckhoff",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-beckhoff-1",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
+   ]
+  },
+  {
+   "text": "Inyección de código en productos de Schneider Electric",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/inyeccion-de-codigo-en-productos-de-schneider-electric",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
+   ]
+  },
+  {
+   "text": "Múltiples vulnerabilidades en productos de Bosch",
+   "source": "INCIBE-CERT avisos SCI",
+   "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-bosch-3",
+   "level": "yellow",
+   "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+   "targets": [
+    "ES"
    ]
   }
  ],
@@ -151,12 +186,11 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-26T23:35+00:00",
- "sourcesChecked": 838,
+ "checkedAt": "2026-12-27T15:18+00:00",
+ "sourcesChecked": 866,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError",
-  "INCIBE-CERT avisos: URLError",
-  "INCIBE-CERT avisos SCI: TimeoutError"
+  "INCIBE-CERT avisos: TimeoutError"
  ]
 }
