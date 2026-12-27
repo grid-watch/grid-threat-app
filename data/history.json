@@ -15,15 +15,25 @@
    "PH": "yellow",
    "KR": "yellow",
    "NZ": "yellow",
-   "CH": "yellow",
    "FR": "yellow",
    "BE": "yellow",
-   "GB": "yellow"
+   "GB": "yellow",
+   "AR": "yellow"
   },
   "regions": {},
   "eu": "green",
   "headline": "Reported cyber disruption of the power grid",
   "items": [
+   {
+    "text": "¿Cuánto dinero en efectivo recomienda tener en casa el BCE ante un apagón o un ciberataque? - Telemadrid",
+    "source": "Telemadrid",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRms1MlM5aHhENy1SRGNkRGlOTmd5WUg2LUVjRDQyd3FrX0s2MXpleVRqRU9UbF9hRVBiZng3STVpNVMzbGlPajFCWHczVGxMNXFaSDVEZ1BkQ3Jlam9VbWpaNWZkdDNzTXZ1RS15QUtUbVpXZ1FFTGZCZzJaRkdMRjVjU0hfTU5vaVZURUpiY2otai1ua25Ib1JOcXBnR0NKbk1sdlVOUWNJdnpIY0RuYWxB0gG3AUFVX3lxTE41LUh4ZF81SUJIQldUbGZvOHpWODVYUldDY3dDenp6dEhEcXZnSE4xd0xDLWdEc084aW1VSnBMMnBGQWlTbTQ1MUZKczFmWUp1dzZ2OE5PQjZJcnRsRXdHLTNmSDNXc0c1X2dsQ1lmZHdiU3FLOU1KYjVyZ2VGNXRWQUtESlc0ZldyMXJXbDZFYTEwVDM3dnpjTC1KbzI5WmMxNFVKenZCdTdJby1rNHpfYk45UWo5dw?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "ES"
+    ]
+   },
    {
     "text": "Cyberattaque sur amendes.gouv.fr : comment régler vos contraventions pendant la panne - L’Éveil de la Haute-Loire",
     "source": "L’Éveil de la Haute-Loire",
@@ -55,13 +65,45 @@
     ]
    },
    {
-    "text": "U.S. Cyberattack Disrupts Rent and Utility Payments at Christmas - La Voce di New York",
-    "source": "La Voce di New York",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWU5MNXlTSUt0TG5Sbm4zeVVkNzgzdTBlbmF0YUZidWJQdzEtcm9uVjBDSHhmTGlVWHNyWjVvU3RGdFRjQ3o0Y0U2eEQ0WjFNdm1QQm5jMmpDSTF3cTZXaUpJWF9maUhTZldFOGY4V0pvS2c3ZHhKNlhlMEYwdXM2WVVHaUtNVHRQak9pZENpY3MwY1ZENS15ZHFXRnNSbTVIMHpGWHlHbVhWY1Uwbk1sQQ?oc=5",
+    "text": "Argentina: Massive Blackout Plunges Córdoba Into Darkness on Christmas Night - NewsBreak: Local News & Alerts",
+    "source": "NewsBreak: Local News & Alerts",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQy14eTdKbFBtOGV0M3d3amdmZzVVTU50WmwyUXhQXzZxTkVRa1JvcldESVRqUVhmUnJsLVBRQ1VIeG53cFpCUVB4WkdMR1NhOGhmOFE2S2dxVFBLcFJHQnVodEdVcmZrd2Q3VWxvSFJQRmw1clB5Q0xKZ3lXdGhXZ0NnLVhtM0hHcHp1U0xKS2hocTlFdzhaUVZ2Nms2LUNXN2Y1SkVPb21ySEFpYVRHSllpUVUtVXU3TTI0UGE5R2lpRzNpb2tIQ3ltOA?oc=5",
     "level": "orange",
-    "why": "Reported cyber disruption of the power grid",
+    "why": "Widespread blackout reported",
     "targets": [
-     "US"
+     "AR"
+    ]
+   },
+   {
+    "text": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill - WSJ",
+    "source": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Notes from Central Taiwan: The ROC’s blockade of China holds a warning for Taiwan - Taipei Times",
+    "source": "Taipei Times",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iTVNCeVRMcVZuS0dKRVBMbTFCb3JHSW5KU1VtZXgzR3pXTlNDUndheDlVWWs5YlY3VVFvWDRpM0FyUVhsaWVOeFI5V3IxcWlTXzZyckxxbzA1NTVtcVpnNzBEVVRpNUdmbHdZYWJ4Y29YY3hPUUpj?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
     ]
    },
    {
@@ -95,22 +137,6 @@
     ]
    },
    {
-    "text": "Chinese Coast Guard Announces New Exercises in Waters East of Taiwan - New Bloom Magazine",
-    "source": "New Bloom Magazine",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZYzNsRnlEek1kc1RKOWk1cXNXN0NCQXI4R084RUJ3SHpCQlpDSzlTQTNTYU5YMWVvYnB1bDNuVTRYcS1hbEt0c0dVS09oeWFNa0FqTmFwTVlLaTJ4NUJ0S3Voa1RRazVIWnd0eThR?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
-    ]
-   },
-   {
     "text": "防電網遭駭客破壞 美國能源部提案限制高風險外國設備 - ENN台灣電報",
     "source": "ENN台灣電報",
     "url": "https://news.google.com/rss/articles/CBMiOkFVX3lxTFBKUzZsdXNibms5UjFlRjZiVE9LbW5ycFYtOFhpNW9QbUJkMDBidjA4VVV5MlJ0aF9xZ3c?oc=5",
@@ -118,26 +144,6 @@
     "why": "Cyber attack attempt on energy infrastructure reported",
     "targets": [
      "TW"
-    ]
-   },
-   {
-    "text": "ETH Zurich's burrowing robot probe for soil surveys - KarloBag.eu",
-    "source": "KarloBag.eu",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV3NZdzF6Z3daalYwZnBmZU9CM1lkRHdmeWVrREpsaGNmejNUXzZQYnpleVpOb2ptMHVwT0ZCVXVKTkZEZ3ptVVZoSzFiLWF1MmxxVWdudzZjZUVWaXg3T01qX3dEX1dMUnBCOWdTTmJRaGFFaDBEQXJOVFB5TE16aVU3RGpIcUNrWXJPckFmRGlwQWtjeVNTYnliRmRBOU5LcnRMZEs0cnpWbkdDLWt6Q0VuZUdwdFNPQlRhVVdB?oc=5",
-    "level": "yellow",
-    "why": "State hacking group linked to infrastructure in this country",
-    "targets": [
-     "CH"
-    ]
-   },
-   {
-    "text": "Switzerland develops Dune-inspired soil research probe — Space.com - UA.NEWS",
-    "source": "UA.NEWS",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUG85UG45cmdrWjBWRUhKQjFJeWxyWmlXaEE1djE2VUVyU3RPUnZmRzJSd2JjN3NWb1R2Mkp1Z19jLVFCX0tiaWllWnZMZnFybFdvNzRvLTJ6UFhsU1hNVXg1WjMxUy1ZUnJmYV9xaXo4akJyWWs5VndwNnpUZXNiUG81anE0LWl0cGZ0allEZ2dudGdyZ0l0MmxaQzAtcGYyVHpmYXBLUDBibHhNMEdSaVVsRTBKUQ?oc=5",
-    "level": "yellow",
-    "why": "State hacking group linked to infrastructure in this country",
-    "targets": [
-     "CH"
     ]
    },
    {
@@ -187,12 +193,14 @@
    "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
    "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
   },
-  "checkedAt": "2026-12-27T15:18+00:00",
-  "sourcesChecked": 866,
+  "checkedAt": "2026-12-27T23:43+00:00",
+  "sourcesChecked": 829,
   "sourceErrors": [
    "ASD's ACSC alerts: TimeoutError",
    "ASD's ACSC advisories: TimeoutError",
-   "INCIBE-CERT avisos: TimeoutError"
+   "News IN: HTTPError",
+   "News ZA: HTTPError",
+   "News PH: HTTPError"
   ]
  },
  {
