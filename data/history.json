@@ -15,12 +15,23 @@
    "NZ": "yellow",
    "IN": "yellow",
    "FR": "yellow",
+   "UA": "yellow",
    "GB": "yellow"
   },
   "regions": {},
   "eu": "green",
-  "headline": "Reported cyber disruption of the power grid",
+  "headline": "Widespread blackout reported",
   "items": [
+   {
+    "text": "Ukraine may celebrate the New Year in a nationwide blackout — Ignatiev - EADaily",
+    "source": "EADaily",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWXRjeXNGUWY5eGpzbHZZb2o1eU9NMkZtZnExeE9ZODY1OXdDZ2REUVp4R3pyQVRKaGZHV3hnZ3U3TDkzWEkxNnhoUTV1OGE0MnNoTjh0WFBQOGUtWTl5UVc4NDFJcmpOQ05rUHYzcFRDRl8wRHgtcG56R2J2MzZmTlh4dWNVSnpCR052N3c4RkF6RkE5VjQwS3liWC1ndGJOLTZSMU04SnRFaWvSAa8BQVVfeXFMTmk1dGpHdEV6UzJfdWJ3T1V6U0sxNkt6aWN1N29ubWhQdU9jYmFwX0NHVVRvYWk5YmFMV0s3Y2pIbFIybUowOGJ5V3FWS0NOdVB3Rk1IZWNISGpISEczZ0JrMXpXYTg2NW51YXZIcEM3cUJRWXg0SXdiQW5qOXdqQ19jVml2ZHk0eHBjUmRUSklqcW5nM1o5Vy1TTUlRWU9wR1RjaDI4QWVTSmI4RzdyYw?oc=5",
+    "level": "orange",
+    "why": "Widespread blackout reported",
+    "targets": [
+     "UA"
+    ]
+   },
    {
     "text": "Is my money safe? Nine Indian banks hit by cyberattacks: Warnings of digital banking blackout - WION",
     "source": "WION",
@@ -99,22 +110,6 @@
     "why": "Widespread blackout reported",
     "targets": [
      "GB"
-    ]
-   },
-   {
-    "text": "Taiwan slams Trump’s ‘remarks’ on China invasion - The Manila Times",
-    "source": "The Manila Times",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVlpvZkVMd1M5MHlNRTZWN09sdHhqQTNQRm1ORV80aVNUN3VJNFVKYnV6VUk4cXVBNFVoUEtjTDhPYlJLUk9UWXB3UGhGTFJwdi1NR1lsck5aaU9tb2xoUnNVOElDLTZSSHZOaVFEdnpvRC1fX1RoY1ZOS3pweVE5ZVFRSmZaT2xmX2ZuMkdJWGZHZHR3dkg1S0dwNG15S2tlYmFxUEtHY1dEd1BVZklma9IBtgFBVV95cUxOR2xabkNEWE1xYWkybk9zUkl2b0hTVnZmamlWY3R5b3VPVGM1UllFb0gyRmF0WFl4bExkUWFveGFpaE5XUWhLc1BURUFFMG1rR3l0dS0tSVltSURRdnNwQXpkQ0VrQm51UDFiTjVzVHloWXBQaDBfdnRNVTNuX2lQT3RmRGNhWWxDTHgtSGRSM2dIekhsMUFjTzdfdHVNYVNqTHpyZ0o4WVRDcDZIV25Vd3hGSlUyUQ?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
     ]
    },
    {
@@ -230,9 +225,41 @@
     ]
    },
    {
-    "text": "Trump Warns Chinese Invasion Of Taiwan 'Inevitable' With Chip Bill Passed: WSJ - Yahoo News Singapore",
-    "source": "Yahoo News Singapore",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcTQtMVQ0akNYR1VUSTFlZEI0UmlsNmpBRFRLWkxlUURIektJdlFJeHdGZVNtZ3hWOXQzZE5Db3BkQWJPMnJoc2NIWTh3akkwMmswWjVZWElDUk9pMkszOTdHQUFoN0lxb3BmTUxTQUJGdFVuU1l6QUFLYzVyUVRlcmVR?oc=5",
+    "text": "FOCUS: China to focus on domestic priorities in 2027, Taiwan invasion improbable - Japan Wire by Kyodo News",
+    "source": "Japan Wire by Kyodo News",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ORkxMVHNiTDdCOFN4ZWI4OUZQMnFiM2xwUmgxUU1mOUMwLWl0VVlYV3dNMGZtSXVzQTE1dWxnRnJDUzllSzNVLW94WU5QTURxRGpTVUFUdnRidw?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Trump Warns Chinese Invasion Of Taiwan 'Inevitable' With Chip Bill Passed: WSJ - Yahoo News New Zealand",
+    "source": "Yahoo News New Zealand",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPanhlczI0UHRheF80TUhWeDFLakVxYUpJa1E1Mng0emtXRDVFOGFvMEhJS3dXdm1KVEFaZ2Z4TTVYd2NJNTB2SVVGdUw1R3hUSXZCWlVHaGlUR0hFcHhjN2RqZXE4V3pUZkFJSk5QMWc3NVZScmlMV3d4X2g1c0ZuZzhB?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Notes from Central Taiwan: The ROC’s blockade of China holds a warning for Taiwan - Taipei Times",
+    "source": "Taipei Times",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iTVNCeVRMcVZuS0dKRVBMbTFCb3JHSW5KU1VtZXgzR3pXTlNDUndheDlVWWs5YlY3VVFvWDRpM0FyUVhsaWVOeFI5V3IxcWlTXzZyckxxbzA1NTVtcVpnNzBEVVRpNUdmbHdZYWJ4Y29YY3hPUUpj?oc=5",
     "level": "yellow",
     "why": "Taiwan Strait escalation or major exercise",
     "targets": [
@@ -282,11 +309,13 @@
    "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
    "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
   },
-  "checkedAt": "2026-12-28T18:58+00:00",
-  "sourcesChecked": 896,
+  "checkedAt": "2026-12-29T02:54+00:00",
+  "sourcesChecked": 885,
   "sourceErrors": [
    "ASD's ACSC alerts: TimeoutError",
-   "ASD's ACSC advisories: TimeoutError"
+   "ASD's ACSC advisories: TimeoutError",
+   "News TW: HTTPError",
+   "News IL: HTTPError"
   ]
  },
  {
