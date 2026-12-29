@@ -1,6 +1,6 @@
 {
- "id": "2026-12-29",
- "date": "2026-12-29",
+ "id": "2026-12-30",
+ "date": "2026-12-30",
  "auto": true,
  "level": "yellow",
  "countries": {
@@ -12,15 +12,45 @@
   "PH": "yellow",
   "KR": "yellow",
   "NZ": "yellow",
+  "CA": "yellow",
   "IN": "yellow",
-  "FR": "yellow",
-  "UA": "yellow",
-  "GB": "yellow"
+  "BE": "yellow",
+  "UA": "orange"
  },
  "regions": {},
  "eu": "green",
- "headline": "Widespread blackout reported",
+ "headline": "Reported cyber disruption of the power grid",
  "items": [
+  {
+   "text": "Blackoutware Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar",
+   "source": "SOCRadar",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ncDYtMmpmQkI2S2pXNmdDOVhDTHJNYUtzQlBHTTdnbGs4RHcyT3VJSkFjZ1dydDFVRWtTNGxnbVZ2NVpiZzduTWR6WG5nWk4wYVJlMzVRS3VxZVdqbkNlWDQyZVJXRnFHVDRwYWphMEo2N3NEU0xjSnFIQjdNNlk?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "CA"
+   ]
+  },
+  {
+   "text": "Ukraine Faces Threat of Nationwide New Year Blackout - Военное дело",
+   "source": "Военное дело",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQjNEb1doSTcyRmFlbWtNdWtIXzhaWVVnTFkwM1JyQjhqTDB4dWFCaGN4R3V2LWcyN3dkYkNBMzBPSElOWktVdXZIeGwxNXdJa21wQUtubzdmM2xTcjFFakNGdFRSU1pkd3NYbEJOOHBaMUowaWlDMHF6VFZHOUttV1pBRTNIVHQtSFVOc3FKckdXOUdkY0NpTQ?oc=5",
+   "level": "orange",
+   "why": "Widespread blackout reported",
+   "targets": [
+    "UA"
+   ]
+  },
+  {
+   "text": "Panne des paiements via les passerelles en ligne à la Česká spořitelna. La banque exclut une cyberattaque, les cartes fonctionnent - www.aktu.news",
+   "source": "www.aktu.news",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGxXc0xJSm05RFJlQU5DUzN4WVB0VFJycGszV0pNMFBTbGFuMk5WSldnc2szNlczUTQyZGUtUnBvbElwblRTb3VNMzJnVkRVLVV0MjNLV1ZxUllPQ00zLTY4THJSNDI5RWdPQ2tFLVVJcUhoeURFZWlxYi05VzktMTFaZ000ZWdVTXZneF9oLTdheE9hZ2czM0VxOVlJdExQcWluLWwyUDh6SEpDWk9JVHp4bmhqV1E?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "BE"
+   ]
+  },
   {
    "text": "Ukraine may celebrate the New Year in a nationwide blackout — Ignatiev - EADaily",
    "source": "EADaily",
@@ -82,16 +112,6 @@
    ]
   },
   {
-   "text": "Blackboard : cyberattaque et panne mondiale des services - KarloBag.eu",
-   "source": "KarloBag.eu",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObUJINnBpd25YTVYzTUVIYkxJSzlMNjV6bkY2OUZicTlYMkZ1ZUQ0bjVMb3lYWTBMLVV6aWxudjg1T1FrRGdSQnEzejV5M3RIYmtiYk9ZOVpOcDNRV3d5VWUtVmFSd3NzaWRQWXc2cVdhOWRqa3YtT2FFZ2JSbVI3bFRrcm5FbGFHTTh1WERrTWdkVmktVnA3eFdHVkNaMVhJeVJFMnVxa29HZjYzbGFYc1VCeExqcFpTNDBmRWJR?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "FR"
-   ]
-  },
-  {
    "text": "¿Cuánto dinero en efectivo recomienda tener en casa el BCE ante un apagón o un ciberataque? - Telemadrid",
    "source": "Telemadrid",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRms1MlM5aHhENy1SRGNkRGlOTmd5WUg2LUVjRDQyd3FrX0s2MXpleVRqRU9UbF9hRVBiZng3STVpNVMzbGlPajFCWHczVGxMNXFaSDVEZ1BkQ3Jlam9VbWpaNWZkdDNzTXZ1RS15QUtUbVpXZ1FFTGZCZzJaRkdMRjVjU0hfTU5vaVZURUpiY2otai1ua25Ib1JOcXBnR0NKbk1sdlVOUWNJdnpIY0RuYWxB0gG3AUFVX3lxTE41LUh4ZF81SUJIQldUbGZvOHpWODVYUldDY3dDenp6dEhEcXZnSE4xd0xDLWdEc084aW1VSnBMMnBGQWlTbTQ1MUZKczFmWUp1dzZ2OE5PQjZJcnRsRXdHLTNmSDNXc0c1X2dsQ1lmZHdiU3FLOU1KYjVyZ2VGNXRWQUtESlc0ZldyMXJXbDZFYTEwVDM3dnpjTC1KbzI5WmMxNFVKenZCdTdJby1rNHpfYk45UWo5dw?oc=5",
@@ -102,13 +122,35 @@
    ]
   },
   {
-   "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
-   "source": "Herald.Wales",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
-   "level": "orange",
-   "why": "Widespread blackout reported",
+   "text": "'Taiwan is part of China': Trump's remarks fuel invasion fears as Cuba attack sets off alarm - Ynetnews",
+   "source": "Ynetnews",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TT2kyb2Q3TG9MWGZtLU93SUx2eGFQZUtHbmtfODFSMWtySVFMUllhTU9XdmJsRjRtdE9zT2JKWW1SbVBWN0JuWHl4UjNDcHNaNDUxWFpuOA?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
    "targets": [
-    "GB"
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "Trump’s Cuba Strike Stirs Taiwan Invasion Fears - The Information",
+   "source": "The Information",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ2w1SnpmSU1aRzE0TG5WRFFuWm9DT25saXNuS203RGpxY2JNR1dFaDAtdUNPMC1DNERNZVppNUhuMkVRWU5WU1diQ3Z1b1NjQldSSFBnTDgyTkFOSnI5LUUwN1l5U2FQbGxnYWlHNTBxSUJOOE1lMlZzSXMyT1gwblBTaHplU294Z1JTN3hTalhXcUZaSDduZk5kZWhZZUpDdzdoeQ?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
    ]
   },
   {
@@ -131,38 +173,6 @@
    "text": "Taiwan is not China, but Trump’s comments could provoke an invasion - Washington Examiner",
    "source": "Washington Examiner",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdVRhYmNyTFE3Vnc3ZEpUSDFDYmJfc3NFTUZTM1hxRko0LUZlVFk1UkdyR2M1cnlBUVR1a0tqRlZtYW9pS2FMemVXZzdOYV9pZlZlak9NaXJyR0RsQkJ5eWx4RG9hR2ZvUHRVM0p5eFpWQmN3LUtGSl9IUnIzMlhSU0Z2OEJQSVBHbWN1anNNeUp1RGdnOUpUdEtoYVhTaktXaVUxcDNzSnM0Z3pi?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
-   "text": "Trump Calls Taiwan Part Of China, Reportedly Warns US Chip Curbs Could Make a Beijing Invasion of Taipei 'Inevitable' - International Business Times",
-   "source": "International Business Times",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWlpNZzgyR2VlbEJvMjFJVzh3VzZWRTMwSl9GNzRqZ2JVZ19pa1prbHVZY1hMQTNSNU54U0dqb3FSMkd0RWxBZ3dtUWVhQlhVTl8zNk1wMHczN0tpdVlMMTc4OEQ4MVk1TDdETXlKTU9OVXp5S1RXa1JoSF8wMmFQYkVSNTZRWEtZZldndTZHMHVMQ3RS?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
-   "text": "Taiwan hits back at Trump over China invasion comments - Galaxy Television",
-   "source": "Galaxy Television",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNM0F4TGNNSDRuTUs0ejdMSzZyY3kwWjNWbEtDV0REVlVHaHE3SFR1cnFrU09Xa2Q3Mlc1Tmc2cjVxd01iUm8xQ0Q0anZfTjFVWWlYOE96dVRKNG0wRXpBMkoyNUJHMXlVdnhmbVhTMzRKR0Z3Q25fYVo3NHUwT0huRW5KS01lX19PVlY4LUlYc1dUVFhuOWc3X1ZsZXJ2a3laTVBMNEpDZ1g4dw?oc=5",
    "level": "yellow",
    "why": "Taiwan Strait escalation or major exercise",
    "targets": [
@@ -208,22 +218,6 @@
    ]
   },
   {
-   "text": "Taiwan rejects Trump’s reported remarks on Chinese invasion - Arab News",
-   "source": "Arab News",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeXRYcDZiZHR1ZWwtdlZwQy1XbTV4TWk2Rk1kSlVsRVBSNlphbkNMTHpUYWF5cjZCTk1VUTR1WWFJdjlDOW55cllUQ2tLZHNYTGNLc0dWdnJhMGV1MUxjNDlGUXF2V0tQR0dqdGxMNDRYcGhIekpJeC1vZEJNRmhtS0xQT0dzc3FBR0J1dUJwd2Juc2ZWZFdOaUhYTUNqdw?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
    "text": "FOCUS: China to focus on domestic priorities in 2027, Taiwan invasion improbable - Japan Wire by Kyodo News",
    "source": "Japan Wire by Kyodo News",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ORkxMVHNiTDdCOFN4ZWI4OUZQMnFiM2xwUmgxUU1mOUMwLWl0VVlYV3dNMGZtSXVzQTE1dWxnRnJDUzllSzNVLW94WU5QTURxRGpTVUFUdnRidw?oc=5",
@@ -240,9 +234,9 @@
    ]
   },
   {
-   "text": "Trump Warns Chinese Invasion Of Taiwan 'Inevitable' With Chip Bill Passed: WSJ - Yahoo News New Zealand",
-   "source": "Yahoo News New Zealand",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPanhlczI0UHRheF80TUhWeDFLakVxYUpJa1E1Mng0emtXRDVFOGFvMEhJS3dXdm1KVEFaZ2Z4TTVYd2NJNTB2SVVGdUw1R3hUSXZCWlVHaGlUR0hFcHhjN2RqZXE4V3pUZkFJSk5QMWc3NVZScmlMV3d4X2g1c0ZuZzhB?oc=5",
+   "text": "Trump Warns Chinese Invasion Of Taiwan 'Inevitable' With Chip Bill Passed: WSJ - Yahoo News Singapore",
+   "source": "Yahoo News Singapore",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcTQtMVQ0akNYR1VUSTFlZEI0UmlsNmpBRFRLWkxlUURIektJdlFJeHdGZVNtZ3hWOXQzZE5Db3BkQWJPMnJoc2NIWTh3akkwMmswWjVZWElDUk9pMkszOTdHQUFoN0lxb3BmTUxTQUJGdFVuU1l6QUFLYzVyUVRlcmVR?oc=5",
    "level": "yellow",
    "why": "Taiwan Strait escalation or major exercise",
    "targets": [
@@ -253,32 +247,6 @@
     "PH",
     "KR",
     "NZ"
-   ]
-  },
-  {
-   "text": "Notes from Central Taiwan: The ROC’s blockade of China holds a warning for Taiwan - Taipei Times",
-   "source": "Taipei Times",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iTVNCeVRMcVZuS0dKRVBMbTFCb3JHSW5KU1VtZXgzR3pXTlNDUndheDlVWWs5YlY3VVFvWDRpM0FyUVhsaWVOeFI5V3IxcWlTXzZyckxxbzA1NTVtcVpnNzBEVVRpNUdmbHdZYWJ4Y29YY3hPUUpj?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
-   "text": "Spice on Arrakis, Silicon in Taiwan - semivision",
-   "source": "semivision",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT0xGcmVKYUNzaGlmMnJjeEw3eHVrUlVaRnNjT1kwT19HWnA0VThvMGdDdGxtM3Bzck9jNmRZM0NrYXV0MXNTRDJtZVhrcVJwZ0c0LXhNb0Q3bXJPVU0xMzB5R01lQzVmd3JkYkd4TkhjQ3JUcTM0bWVpQkE4Q1VoMw?oc=5",
-   "level": "yellow",
-   "why": "State hacking group linked to infrastructure in this country",
-   "targets": [
-    "TW"
    ]
   },
   {
@@ -308,12 +276,10 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-29T02:54+00:00",
- "sourcesChecked": 885,
+ "checkedAt": "2026-12-29T16:30+00:00",
+ "sourcesChecked": 908,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
-  "ASD's ACSC advisories: TimeoutError",
-  "News TW: HTTPError",
-  "News IL: HTTPError"
+  "ASD's ACSC advisories: TimeoutError"
  ]
 }

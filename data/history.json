@@ -1,5 +1,290 @@
 [
  {
+  "id": "2026-12-30",
+  "date": "2026-12-30",
+  "auto": true,
+  "level": "yellow",
+  "countries": {
+   "ES": "orange",
+   "AU": "yellow",
+   "US": "yellow",
+   "JP": "yellow",
+   "TW": "yellow",
+   "PH": "yellow",
+   "KR": "yellow",
+   "NZ": "yellow",
+   "CA": "yellow",
+   "IN": "yellow",
+   "BE": "yellow",
+   "UA": "orange"
+  },
+  "regions": {},
+  "eu": "green",
+  "headline": "Reported cyber disruption of the power grid",
+  "items": [
+   {
+    "text": "Blackoutware Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar",
+    "source": "SOCRadar",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ncDYtMmpmQkI2S2pXNmdDOVhDTHJNYUtzQlBHTTdnbGs4RHcyT3VJSkFjZ1dydDFVRWtTNGxnbVZ2NVpiZzduTWR6WG5nWk4wYVJlMzVRS3VxZVdqbkNlWDQyZVJXRnFHVDRwYWphMEo2N3NEU0xjSnFIQjdNNlk?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "CA"
+    ]
+   },
+   {
+    "text": "Ukraine Faces Threat of Nationwide New Year Blackout - Военное дело",
+    "source": "Военное дело",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQjNEb1doSTcyRmFlbWtNdWtIXzhaWVVnTFkwM1JyQjhqTDB4dWFCaGN4R3V2LWcyN3dkYkNBMzBPSElOWktVdXZIeGwxNXdJa21wQUtubzdmM2xTcjFFakNGdFRSU1pkd3NYbEJOOHBaMUowaWlDMHF6VFZHOUttV1pBRTNIVHQtSFVOc3FKckdXOUdkY0NpTQ?oc=5",
+    "level": "orange",
+    "why": "Widespread blackout reported",
+    "targets": [
+     "UA"
+    ]
+   },
+   {
+    "text": "Panne des paiements via les passerelles en ligne à la Česká spořitelna. La banque exclut une cyberattaque, les cartes fonctionnent - www.aktu.news",
+    "source": "www.aktu.news",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGxXc0xJSm05RFJlQU5DUzN4WVB0VFJycGszV0pNMFBTbGFuMk5WSldnc2szNlczUTQyZGUtUnBvbElwblRTb3VNMzJnVkRVLVV0MjNLV1ZxUllPQ00zLTY4THJSNDI5RWdPQ2tFLVVJcUhoeURFZWlxYi05VzktMTFaZ000ZWdVTXZneF9oLTdheE9hZ2czM0VxOVlJdExQcWluLWwyUDh6SEpDWk9JVHp4bmhqV1E?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "BE"
+    ]
+   },
+   {
+    "text": "Ukraine may celebrate the New Year in a nationwide blackout — Ignatiev - EADaily",
+    "source": "EADaily",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWXRjeXNGUWY5eGpzbHZZb2o1eU9NMkZtZnExeE9ZODY1OXdDZ2REUVp4R3pyQVRKaGZHV3hnZ3U3TDkzWEkxNnhoUTV1OGE0MnNoTjh0WFBQOGUtWTl5UVc4NDFJcmpOQ05rUHYzcFRDRl8wRHgtcG56R2J2MzZmTlh4dWNVSnpCR052N3c4RkF6RkE5VjQwS3liWC1ndGJOLTZSMU04SnRFaWvSAa8BQVVfeXFMTmk1dGpHdEV6UzJfdWJ3T1V6U0sxNkt6aWN1N29ubWhQdU9jYmFwX0NHVVRvYWk5YmFMV0s3Y2pIbFIybUowOGJ5V3FWS0NOdVB3Rk1IZWNISGpISEczZ0JrMXpXYTg2NW51YXZIcEM3cUJRWXg0SXdiQW5qOXdqQ19jVml2ZHk0eHBjUmRUSklqcW5nM1o5Vy1TTUlRWU9wR1RjaDI4QWVTSmI4RzdyYw?oc=5",
+    "level": "orange",
+    "why": "Widespread blackout reported",
+    "targets": [
+     "UA"
+    ]
+   },
+   {
+    "text": "Is my money safe? Nine Indian banks hit by cyberattacks: Warnings of digital banking blackout - WION",
+    "source": "WION",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRElKZHhvM1pzSEw5WHFhTFBPaHFPLUE0YldYWVFwcVZVS3hXcExpVGptVkFLcjU2SUtLbXpQakhqR0hXc2RiZlhIS3FzNzJZb05YUXRYMGplNWxRZmVpSVFlOXZfYjNfNnk1OTZXNWhURGIyeEZFQnVGWEpLNURyZlV0V2hDSmFGcmU4ZTVOUEV1ZUViY2R5REdzNVJvVllRV1ZyYWFuUTFrbnBxanhBcEJhN2I4VEpaMWhfSEQzSGFWQ18zeGlsTXVkdGZlYzE1WVHSAdcBQVVfeXFMUHF2TklmcXVyNTFBZ1FFSlh1ZjdBNWhKMzhjUjRqajZGTktVZl84Uk5SRTVXZFlfRFVodi1Fd2FnMl9Da2dPZEZnbXAwRVdWRnVPN3d4UWhyQllUb2RScmNfNlNYOEVCY0l5SjR1VGxMT1NxaERHMGVORV9IcWtXSGJsS2cxVXNXUVhCWHV5SThzR01fMmNWbUpLbGRDaG9KbnpUNHdSMl9tUmV1Y2xzRWhvZWdIX09WTDVTWmlLbHpSWFBUNjZrcjM2R01la214UWJreXlUc0E?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "IN"
+    ]
+   },
+   {
+    "text": "Cuánto dinero en efectivo recomienda tener en casa el BCE ante un ciberataque o un apagón - El Independiente",
+    "source": "El Independiente",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd0JnTklQR3ZJaE5pZ3JrbC1XS3U2bE95d1kyaWF0Nm4yTXR5VU8tUlFpOFM4VUpfYmpBRk84NHh0VWhKVXZOYkZ4U0RFVVpvNUpDQ084Q0Z6aDQyRGhzMWh3aFQyeGZDR0pBZGppVTNwOWVSb3VYeU1YYWVCYWtXZzBlbWVRdDItT0dxMHA0c283QjgxUVFsRXFfdW5ubjFoTlHSAacBQVVfeXFMTUR3akp1aDFTdmRRTDZOMndIelFudWg0YmFva2VGMmJPNVpicmlrTFFSb1IzWXdteUhfWS1kN0NTbTFTVzFBMGhCQXdKZFFyRXA0SnpNT2ZLd1dGcGZmYWg5Y3dPUE1TQU96UFZmZDBObENESjd6dTlYYjFnUkJFeW9NeEltNWhUQWJxVXR0OEFCSjF3Y19OZEFPQTUxRlRDaHNYN1N4YXM?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "LockBit 3.0 Ransomware Attack Disrupts BESCOM’s Rooftop Solar Platform, Exposing Cybersecurity Risks in Digital Utility Services - CXO Digitalpulse",
+    "source": "CXO Digitalpulse",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOeGFEYWJ5YkwyNGV1QVFQcDNncURzVkpHbjhYVEJkVGVkRWxNZnNoUXZGN0hZcUdfek8tbmhQRGphNkk3Z1NMUEw4SnY0SEtiWnh6UUNBV3FuNkpXX3BTSmpseV9MOTY0WWw1VUkzc01QN0ZfSG9wUHkybGdaWm5XY0pPRlhJOEZXWkpmSVZfSXd4VlRSUXpFN1NUeFhhWmEwYjZKTFR1NkdVZDhITUprOFRicGxYOHBTVGZ2LWY2MmhaeEE5eFIwTklSMzUwSWdyNVUzZmJxeVdvT253TGplNDVGVHk5VDFaV0p1ZmJFa2M?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Este es el dinero en efectivo que el BCE recomienda que tengas en casa si hay un ciberataque o un nuevo apagón - MARCA",
+    "source": "MARCA",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOGZITlFYVkZ3VDdSZ2dNaV9oc3NpLVRxMmstX3NmMElnUVpmLVZYV3NKOVZIbmtqcHNNckVGNmJiV1RFamRkU3hkNUg3ZVZ4WUhtbU50bl9WcVBwc0R2RG1qU3J6Nm9ueHlmNmtKUXI5U3c4bHlJQkJNc3MwOTVGeUE3bkl5OVItUWJsbGhwM25wZlh3M0pKZlg1bFRYQ1cxNWZ1YzBUdE5ZM1FYa1dOemVKbjRiRWt2eTJkLUgyaElEMXJCdl93M9IByAFBVV95cUxNUjNNQU4zX0NhMDlTb0EzaTlZSElQcFd6eEJxNUdlcUpJQVhCU09mMXBSdjVPZW5uRXJtNy05ZV9ORGZ3V2FZb3RaRUkyd29FbXMxQVJqamhxN09hTnpyNmxWNWs5c2RqOVhNVzlFOXNLRzE5RmExdlMxT3pZZU5QejRmclJyaHpicXdaNUdRM2x6dExQYzdSbXpSUkpxc0R2c29sZnNHcTgyLWh6WWo1OFBjYkRiZ1c2Q3VBV190Mm5xMzN4ZFN5eA?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "El 'apagón' digital de la DGT por un ciberataque paraliza la entrega de vehículos - elDiario.es",
+    "source": "elDiario.es",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbUxZNzRLbndraVpNdkxfNEVDaVpINnZDZkc5UnhxS2FfcTdHU0l6Z2ROdjRhWHRybEVhQTFDeWRYUUhhUTZKOVo2YkNDemo3emlaLUh6ejVydHB3VlBEdllqanZxSjRkeGFsQnR3Q3BjSVRrcGN1UFppVUt4TktPS1pEaTBtektlaDlNTGt1MGNDNEpFbTVKTVFydW4teGtKMXJfTlYxTnNFdUYzZS1CMkhYTULSAboBQVVfeXFMTUZKRVpVdWRGWXp4OFhKdEtWS292MmN3ZnlxbVliaFJkS0tKOGIyTDNCUjBla0FOd1JpQk5udHM4SzZZRUs0eVVlS3AxU0E0TFlYZzNQVTZOVlU3WjZtdmE2T0htam9acVhYd3pNSmVibnVkb3NaeGVhTjgxRHpNaEN4WjFNcDhrb3g1bUExaTlSOXZFWGlyUUhrMThPdnRES1lacEhIQ3JxalVhOF9vQ2Q4SFg1djJXNkJn?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "¿Cuánto dinero en efectivo recomienda tener en casa el BCE ante un apagón o un ciberataque? - Telemadrid",
+    "source": "Telemadrid",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRms1MlM5aHhENy1SRGNkRGlOTmd5WUg2LUVjRDQyd3FrX0s2MXpleVRqRU9UbF9hRVBiZng3STVpNVMzbGlPajFCWHczVGxMNXFaSDVEZ1BkQ3Jlam9VbWpaNWZkdDNzTXZ1RS15QUtUbVpXZ1FFTGZCZzJaRkdMRjVjU0hfTU5vaVZURUpiY2otai1ua25Ib1JOcXBnR0NKbk1sdlVOUWNJdnpIY0RuYWxB0gG3AUFVX3lxTE41LUh4ZF81SUJIQldUbGZvOHpWODVYUldDY3dDenp6dEhEcXZnSE4xd0xDLWdEc084aW1VSnBMMnBGQWlTbTQ1MUZKczFmWUp1dzZ2OE5PQjZJcnRsRXdHLTNmSDNXc0c1X2dsQ1lmZHdiU3FLOU1KYjVyZ2VGNXRWQUtESlc0ZldyMXJXbDZFYTEwVDM3dnpjTC1KbzI5WmMxNFVKenZCdTdJby1rNHpfYk45UWo5dw?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "'Taiwan is part of China': Trump's remarks fuel invasion fears as Cuba attack sets off alarm - Ynetnews",
+    "source": "Ynetnews",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TT2kyb2Q3TG9MWGZtLU93SUx2eGFQZUtHbmtfODFSMWtySVFMUllhTU9XdmJsRjRtdE9zT2JKWW1SbVBWN0JuWHl4UjNDcHNaNDUxWFpuOA?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Trump’s Cuba Strike Stirs Taiwan Invasion Fears - The Information",
+    "source": "The Information",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ2w1SnpmSU1aRzE0TG5WRFFuWm9DT25saXNuS203RGpxY2JNR1dFaDAtdUNPMC1DNERNZVppNUhuMkVRWU5WU1diQ3Z1b1NjQldSSFBnTDgyTkFOSnI5LUUwN1l5U2FQbGxnYWlHNTBxSUJOOE1lMlZzSXMyT1gwblBTaHplU294Z1JTN3hTalhXcUZaSDduZk5kZWhZZUpDdzdoeQ?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "A US invasion of Cuba could give Xi a green light on Taiwan. General Camporini explains why - Decode39",
+    "source": "Decode39",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMU1DZU9lU2xpc0RsRVQ3b1NmYXE5ZThiNkdhaHhveklPY0R2Z0pJdGhTcFFRNFh2Z012ZUVWb2FXTDduTkJJLXVWVmJwd1BsMXVGYVdqbXQ1UG9JQUg1UGp5SkNwcFJhTm5ydk5xWU9BaWN5Z3ZCSnItT1VzUXh2ZXVOTGpZN2daU09SaWVoX2R5X1VCNFpHbGc2WXo3bHFHd0hXcGtWOS1FSHB2dmJDWUl2UnpxMHJVN3c?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Taiwan is not China, but Trump’s comments could provoke an invasion - Washington Examiner",
+    "source": "Washington Examiner",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdVRhYmNyTFE3Vnc3ZEpUSDFDYmJfc3NFTUZTM1hxRko0LUZlVFk1UkdyR2M1cnlBUVR1a0tqRlZtYW9pS2FMemVXZzdOYV9pZlZlak9NaXJyR0RsQkJ5eWx4RG9hR2ZvUHRVM0p5eFpWQmN3LUtGSl9IUnIzMlhSU0Z2OEJQSVBHbWN1anNNeUp1RGdnOUpUdEtoYVhTaktXaVUxcDNzSnM0Z3pi?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Taiwan rejects Trump's invasion warning as US-China chip tensions escalate - Türkiye Today",
+    "source": "Türkiye Today",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY1lNOXQ0MmF2SU40MlBidWJqXzhkQVF1dlFzMXNSTkM5VjhZbWduVk5nZ1dXckF0TjdiVERQLW1UaFRpR1o4RkxxNmFuMXl4MTZqX3pqd2dNQzZGRXBIb0JvOWtKc0VPVXI3YjB6OV9KTGpFOE1JLUdzODNlcWJwdjRLTXlvU0xMYU1WUHdqT2lzUkJreHd0OUpXMXViMHJsZXBEeVhMb0VlQVhvS0t3b050cTVtTDA?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Trump says chip export curbs make Chinese invasion of Taiwan 'inevitable' - Korea JoongAng Daily",
+    "source": "Korea JoongAng Daily",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQejdMaHVpMVlHLUU5Y0w4d2dZZm5IckxqdzYtUHFicDlsYUs0OEhsU2Z1QUE1UURXNUFSUW1EN1U5eHlSNTROWWZYVDhLNjFYQ3hDSlBGakR5dVUxdDdRRDhiT1FBMUtaZjJtZ2NRMHp0NDdTQUV2TVdRTG1DTDY1aE1kZG5SUFV6X2FZZXY1ekFMN2lUR2o1WjBMYWxDQjVCZ2ZBQkJhWHJDWmFhYjlKQUNyTmljeUN6TXA1Y053?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "FOCUS: China to focus on domestic priorities in 2027, Taiwan invasion improbable - Japan Wire by Kyodo News",
+    "source": "Japan Wire by Kyodo News",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ORkxMVHNiTDdCOFN4ZWI4OUZQMnFiM2xwUmgxUU1mOUMwLWl0VVlYV3dNMGZtSXVzQTE1dWxnRnJDUzllSzNVLW94WU5QTURxRGpTVUFUdnRidw?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Trump Warns Chinese Invasion Of Taiwan 'Inevitable' With Chip Bill Passed: WSJ - Yahoo News Singapore",
+    "source": "Yahoo News Singapore",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcTQtMVQ0akNYR1VUSTFlZEI0UmlsNmpBRFRLWkxlUURIektJdlFJeHdGZVNtZ3hWOXQzZE5Db3BkQWJPMnJoc2NIWTh3akkwMmswWjVZWElDUk9pMkszOTdHQUFoN0lxb3BmTUxTQUJGdFVuU1l6QUFLYzVyUVRlcmVR?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Uso de credenciales débiles en supervisores boss de CAREL",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-debiles-en-supervisores-boss-de-carel",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   },
+   {
+    "text": "Múltiples vulnerabilidades en productos de Beckhoff",
+    "source": "INCIBE-CERT avisos SCI",
+    "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/multiples-vulnerabilidades-en-productos-de-beckhoff-1",
+    "level": "yellow",
+    "why": "INCIBE-CERT avisos SCI: critical infrastructure advisory",
+    "targets": [
+     "ES"
+    ]
+   }
+  ],
+  "actions": {
+   "green": "No material change. Keep supplies rotated.",
+   "yellow": "Strategic warning sign. Top up and rotate water, food and batteries.",
+   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
+   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
+  },
+  "checkedAt": "2026-12-29T16:30+00:00",
+  "sourcesChecked": 908,
+  "sourceErrors": [
+   "ASD's ACSC alerts: TimeoutError",
+   "ASD's ACSC advisories: TimeoutError"
+  ]
+ },
+ {
   "id": "2026-12-29",
   "date": "2026-12-29",
   "auto": true,
