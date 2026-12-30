@@ -6,8 +6,8 @@
   "level": "yellow",
   "countries": {
    "ES": "orange",
-   "AU": "yellow",
    "US": "yellow",
+   "AU": "yellow",
    "JP": "yellow",
    "TW": "yellow",
    "PH": "yellow",
@@ -15,8 +15,8 @@
    "NZ": "yellow",
    "CA": "yellow",
    "IN": "yellow",
-   "BE": "yellow",
-   "UA": "orange"
+   "UA": "orange",
+   "GB": "yellow"
   },
   "regions": {},
   "eu": "green",
@@ -29,7 +29,7 @@
     "level": "orange",
     "why": "Reported cyber disruption of the power grid",
     "targets": [
-     "CA"
+     "US"
     ]
    },
    {
@@ -43,13 +43,13 @@
     ]
    },
    {
-    "text": "Panne des paiements via les passerelles en ligne à la Česká spořitelna. La banque exclut une cyberattaque, les cartes fonctionnent - www.aktu.news",
-    "source": "www.aktu.news",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGxXc0xJSm05RFJlQU5DUzN4WVB0VFJycGszV0pNMFBTbGFuMk5WSldnc2szNlczUTQyZGUtUnBvbElwblRTb3VNMzJnVkRVLVV0MjNLV1ZxUllPQ00zLTY4THJSNDI5RWdPQ2tFLVVJcUhoeURFZWlxYi05VzktMTFaZ000ZWdVTXZneF9oLTdheE9hZ2czM0VxOVlJdExQcWluLWwyUDh6SEpDWk9JVHp4bmhqV1E?oc=5",
+    "text": "¿Cuánto dinero en efectivo recomienda tener en casa el BCE ante un apagón o un ciberataque? - Guada News",
+    "source": "Guada News",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOGw1MUN2eU5fdURJSUFNS1ZXSnNiM0xMeFVnUW1iZFZONTRUbDhqamd0WUtYaTlUZFNkejkweTVWcVowZXFoQW4tSGRtY3R1aVNQa3VHY1lsc1VEWDVpSGk3bzZ4SlByVnJ6QTVIX3JCcVF0VEdicnBXWU5MenhSWE1ST3hFYUFaQlNlZHFRd0t2aDV0UVFiYzdrdzY1a0U2eWJiVkZlT3dGc1RoRGpXOU1wbEd1Wk1Hc1dRN0t1dXV5VEJDNTVDcFFWWl85ek1NZkdtNVZBdXgtdEZu?oc=5",
     "level": "orange",
     "why": "Reported cyber disruption of the power grid",
     "targets": [
-     "BE"
+     "ES"
     ]
    },
    {
@@ -73,6 +73,16 @@
     ]
    },
    {
+    "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
+    "source": "Herald.Wales",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+    "level": "orange",
+    "why": "Widespread blackout reported",
+    "targets": [
+     "GB"
+    ]
+   },
+   {
     "text": "Cuánto dinero en efectivo recomienda tener en casa el BCE ante un ciberataque o un apagón - El Independiente",
     "source": "El Independiente",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd0JnTklQR3ZJaE5pZ3JrbC1XS3U2bE95d1kyaWF0Nm4yTXR5VU8tUlFpOFM4VUpfYmpBRk84NHh0VWhKVXZOYkZ4U0RFVVpvNUpDQ084Q0Z6aDQyRGhzMWh3aFQyeGZDR0pBZGppVTNwOWVSb3VYeU1YYWVCYWtXZzBlbWVRdDItT0dxMHA0c283QjgxUVFsRXFfdW5ubjFoTlHSAacBQVVfeXFMTUR3akp1aDFTdmRRTDZOMndIelFudWg0YmFva2VGMmJPNVpicmlrTFFSb1IzWXdteUhfWS1kN0NTbTFTVzFBMGhCQXdKZFFyRXA0SnpNT2ZLd1dGcGZmYWg5Y3dPUE1TQU96UFZmZDBObENESjd6dTlYYjFnUkJFeW9NeEltNWhUQWJxVXR0OEFCSjF3Y19OZEFPQTUxRlRDaHNYN1N4YXM?oc=5",
@@ -89,7 +99,7 @@
     "level": "orange",
     "why": "Reported cyber disruption of the power grid",
     "targets": [
-     "US"
+     "CA"
     ]
    },
    {
@@ -113,13 +123,45 @@
     ]
    },
    {
-    "text": "¿Cuánto dinero en efectivo recomienda tener en casa el BCE ante un apagón o un ciberataque? - Telemadrid",
-    "source": "Telemadrid",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRms1MlM5aHhENy1SRGNkRGlOTmd5WUg2LUVjRDQyd3FrX0s2MXpleVRqRU9UbF9hRVBiZng3STVpNVMzbGlPajFCWHczVGxMNXFaSDVEZ1BkQ3Jlam9VbWpaNWZkdDNzTXZ1RS15QUtUbVpXZ1FFTGZCZzJaRkdMRjVjU0hfTU5vaVZURUpiY2otai1ua25Ib1JOcXBnR0NKbk1sdlVOUWNJdnpIY0RuYWxB0gG3AUFVX3lxTE41LUh4ZF81SUJIQldUbGZvOHpWODVYUldDY3dDenp6dEhEcXZnSE4xd0xDLWdEc084aW1VSnBMMnBGQWlTbTQ1MUZKczFmWUp1dzZ2OE5PQjZJcnRsRXdHLTNmSDNXc0c1X2dsQ1lmZHdiU3FLOU1KYjVyZ2VGNXRWQUtESlc0ZldyMXJXbDZFYTEwVDM3dnpjTC1KbzI5WmMxNFVKenZCdTdJby1rNHpfYk45UWo5dw?oc=5",
-    "level": "orange",
-    "why": "Reported cyber disruption of the power grid",
+    "text": "Woodstock utility customers' information accessed in cyberattack on city's software provider, online payments down - Lake and McHenry County Scanner",
+    "source": "Lake and McHenry County Scanner",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbnp1WS00ZjJlQVE2OTVTUUNNS2x5eEJrY0NlZDU4MFU3cjFZUW5TVU55WTVReDI2TjhCUmpDTVpSclphellyLU5HeEdUVkl0LWgzZjRDZVhuZGYxTXNCMUh1dHNfOThOQnMxQnh2Vi14RFpEZG1rNE5JeFhVWEd1OHhuT1k3NkNKZUhYazZnQUZUYzlRbnFWUWtBQS0zaG9rNVRTbVBLbHdVU3FUVktpQkliMWNwQ2xhNWJoVVpYN0gyN0w1MUhXSXMwR1F6cDFwZ0RGNTBoVE0tQzZ4S29MN25BUEFlZWlOOHVpSmhnQQ?oc=5",
+    "level": "yellow",
+    "why": "Cyber attack attempt on energy infrastructure reported",
     "targets": [
-     "ES"
+     "US"
+    ]
+   },
+   {
+    "text": "How a possible Chinese invasion of Taiwan could rattle global markets - Yahoo Finance UK",
+    "source": "Yahoo Finance UK",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYnFiX1h0blc4QS1lOGtqOWx4aGJ5NVZsa0VMTmRQdHhvTERKN0tTWlJVN0d1bjJ2VnZtTVNDSFc4aDJuMjU3N0dhWlFFc2RuWGo0S25ZbWNrbzBEU3NVRHZPTjRiX0kyNFVtRWpKMGZBaUlIZlFSRXp0MXowaldfZ1JSR25Ld3RqSzNGeDJzaXU?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "How a Possible Chinese Invasion of Taiwan Could Rattle Global Markets - Business Insider",
+    "source": "Business Insider",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV05FWVU5dVNoc3RZX3paVnh5dlVaQ1VWUEd3MW85QjhlTmkxaDVwRGtJTGdGcWFobEEzdXY5UTNpdVpfWjJEekNlYS1iVXduMTFlS2pNUEp5MUh1RXd4U0VoZlFUZXJELXk2em5sV2x1ZHd5dU54dUl4bXMyNGVwX0V0bk1uVEg3eW9qU2JJdzlwUldsb0hTcjBPLVdBNXNGaVVja0x1V0syZw?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
     ]
    },
    {
@@ -139,41 +181,25 @@
     ]
    },
    {
-    "text": "Trump’s Cuba Strike Stirs Taiwan Invasion Fears - The Information",
-    "source": "The Information",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ2w1SnpmSU1aRzE0TG5WRFFuWm9DT25saXNuS203RGpxY2JNR1dFaDAtdUNPMC1DNERNZVppNUhuMkVRWU5WU1diQ3Z1b1NjQldSSFBnTDgyTkFOSnI5LUUwN1l5U2FQbGxnYWlHNTBxSUJOOE1lMlZzSXMyT1gwblBTaHplU294Z1JTN3hTalhXcUZaSDduZk5kZWhZZUpDdzdoeQ?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
-    ]
-   },
-   {
-    "text": "A US invasion of Cuba could give Xi a green light on Taiwan. General Camporini explains why - Decode39",
-    "source": "Decode39",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMU1DZU9lU2xpc0RsRVQ3b1NmYXE5ZThiNkdhaHhveklPY0R2Z0pJdGhTcFFRNFh2Z012ZUVWb2FXTDduTkJJLXVWVmJwd1BsMXVGYVdqbXQ1UG9JQUg1UGp5SkNwcFJhTm5ydk5xWU9BaWN5Z3ZCSnItT1VzUXh2ZXVOTGpZN2daU09SaWVoX2R5X1VCNFpHbGc2WXo3bHFHd0hXcGtWOS1FSHB2dmJDWUl2UnpxMHJVN3c?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
-    ]
-   },
-   {
     "text": "Taiwan is not China, but Trump’s comments could provoke an invasion - Washington Examiner",
     "source": "Washington Examiner",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdVRhYmNyTFE3Vnc3ZEpUSDFDYmJfc3NFTUZTM1hxRko0LUZlVFk1UkdyR2M1cnlBUVR1a0tqRlZtYW9pS2FMemVXZzdOYV9pZlZlak9NaXJyR0RsQkJ5eWx4RG9hR2ZvUHRVM0p5eFpWQmN3LUtGSl9IUnIzMlhSU0Z2OEJQSVBHbWN1anNNeUp1RGdnOUpUdEtoYVhTaktXaVUxcDNzSnM0Z3pi?oc=5",
+    "level": "yellow",
+    "why": "Taiwan Strait escalation or major exercise",
+    "targets": [
+     "AU",
+     "US",
+     "JP",
+     "TW",
+     "PH",
+     "KR",
+     "NZ"
+    ]
+   },
+   {
+    "text": "Trump Calls Taiwan Part Of China, Reportedly Warns US Chip Curbs Could Make a Beijing Invasion of Taipei 'Inevitable' - International Business Times",
+    "source": "International Business Times",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWlpNZzgyR2VlbEJvMjFJVzh3VzZWRTMwSl9GNzRqZ2JVZ19pa1prbHVZY1hMQTNSNU54U0dqb3FSMkd0RWxBZ3dtUWVhQlhVTl8zNk1wMHczN0tpdVlMMTc4OEQ4MVk1TDdETXlKTU9OVXp5S1RXa1JoSF8wMmFQYkVSNTZRWEtZZldndTZHMHVMQ3RS?oc=5",
     "level": "yellow",
     "why": "Taiwan Strait escalation or major exercise",
     "targets": [
@@ -219,38 +245,6 @@
     ]
    },
    {
-    "text": "FOCUS: China to focus on domestic priorities in 2027, Taiwan invasion improbable - Japan Wire by Kyodo News",
-    "source": "Japan Wire by Kyodo News",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ORkxMVHNiTDdCOFN4ZWI4OUZQMnFiM2xwUmgxUU1mOUMwLWl0VVlYV3dNMGZtSXVzQTE1dWxnRnJDUzllSzNVLW94WU5QTURxRGpTVUFUdnRidw?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
-    ]
-   },
-   {
-    "text": "Trump Warns Chinese Invasion Of Taiwan 'Inevitable' With Chip Bill Passed: WSJ - Yahoo News Singapore",
-    "source": "Yahoo News Singapore",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcTQtMVQ0akNYR1VUSTFlZEI0UmlsNmpBRFRLWkxlUURIektJdlFJeHdGZVNtZ3hWOXQzZE5Db3BkQWJPMnJoc2NIWTh3akkwMmswWjVZWElDUk9pMkszOTdHQUFoN0lxb3BmTUxTQUJGdFVuU1l6QUFLYzVyUVRlcmVR?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
-    ]
-   },
-   {
     "text": "Uso de credenciales débiles en supervisores boss de CAREL",
     "source": "INCIBE-CERT avisos SCI",
     "url": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos-sci/uso-de-credenciales-debiles-en-supervisores-boss-de-carel",
@@ -277,11 +271,12 @@
    "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
    "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
   },
-  "checkedAt": "2026-12-29T16:30+00:00",
-  "sourcesChecked": 908,
+  "checkedAt": "2026-12-30T01:17+00:00",
+  "sourcesChecked": 910,
   "sourceErrors": [
    "ASD's ACSC alerts: TimeoutError",
-   "ASD's ACSC advisories: TimeoutError"
+   "ASD's ACSC advisories: TimeoutError",
+   "News PT: HTTPError"
   ]
  },
  {
