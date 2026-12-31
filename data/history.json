@@ -5,23 +5,47 @@
   "auto": true,
   "level": "yellow",
   "countries": {
-   "US": "yellow",
+   "US": "orange",
    "DE": "yellow",
-   "AU": "yellow",
-   "JP": "yellow",
-   "TW": "yellow",
-   "PH": "yellow",
-   "KR": "yellow",
-   "NZ": "yellow",
-   "BE": "yellow",
-   "ES": "yellow",
+   "AT": "yellow",
+   "CA": "yellow",
    "UA": "orange",
    "GB": "yellow"
   },
   "regions": {},
   "eu": "green",
-  "headline": "Widespread blackout reported",
+  "headline": "Reported cyber disruption of the power grid",
   "items": [
+   {
+    "text": "Caselle cyberattack disrupts utility payments in multiple states - DysruptionHub",
+    "source": "DysruptionHub",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0a1F6OW9EOGtYTXAtOWFxN0FHcUx4TXB3emc5ZlZsSW96cG1rYTJOUk5PeFRqODkzTS1EdnFaMnhPd29LU3FhMFdKcmgzTDQwTUl2VjY0bmVpaDFfZmsxOHpoR3dSZ3dKVUVrUWU0dkQ?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "US"
+    ]
+   },
+   {
+    "text": "Incident de cybersécurité : le site web de la SQDC est en panne depuis 3 jours - Radio-Canada",
+    "source": "Radio-Canada",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHFkZUFYZ0Z5YXcxSnlNQ0FoM2pmbmo0YWNUZDVwenMySFNUaC11akJtVG5DREZRbHJ4Q0ZELXBsMl9sN3p5OFZTb0t5OVppS2R6ZFktbHlXcXd1a0g1Zm0wVzdyMXRoQ3lMai1xNUhJSmF1WDRZZXJ1U0djaktOelUzUQ?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "CA"
+    ]
+   },
+   {
+    "text": "Caselle outage disrupts utility billing in nine US communities - Hacked.com",
+    "source": "Hacked.com",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WYUhRLXNZSDM2Z0pmMWo0cS0tRDJZVVdfODF1U0V0LW9kMVU1c1R1dElPSWVQMUxSeHMySmJ6aU1BNUpsSFNPZWFkNVRtMUhMUFBybkUxblMxWWs4Z2hxTTVIV3dNcmdUTXMzWjhWUQ?oc=5",
+    "level": "orange",
+    "why": "Reported cyber disruption of the power grid",
+    "targets": [
+     "US"
+    ]
+   },
    {
     "text": "Russian Strikes Trigger Massive Blackout in Ukraine, 223 Miners Trapped - Caspian Post",
     "source": "Caspian Post",
@@ -73,33 +97,13 @@
     ]
    },
    {
-    "text": "Panne des paiements via les passerelles en ligne à la Česká spořitelna. La banque exclut une cyberattaque, les cartes fonctionnent - www.aktu.news",
-    "source": "www.aktu.news",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGxXc0xJSm05RFJlQU5DUzN4WVB0VFJycGszV0pNMFBTbGFuMk5WSldnc2szNlczUTQyZGUtUnBvbElwblRTb3VNMzJnVkRVLVV0MjNLV1ZxUllPQ00zLTY4THJSNDI5RWdPQ2tFLVVJcUhoeURFZWlxYi05VzktMTFaZ000ZWdVTXZneF9oLTdheE9hZ2czM0VxOVlJdExQcWluLWwyUDh6SEpDWk9JVHp4bmhqV1E?oc=5",
-    "level": "orange",
-    "why": "Reported cyber disruption of the power grid",
+    "text": "Still spying in Vienna: The Insider reveals the names of four Russian operatives who were expelled, and several more who remain - https://theins.press/en",
+    "source": "https://theins.press/en",
+    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9makt4VnBWOTJlLWFFU0xQS2paNkdMc2I4Rk9wWFpMSWhkQnF4eGEtN1J3aHJVUUNxZ1dxblJHdkM4M1VRbU55YXFR?oc=5",
+    "level": "yellow",
+    "why": "State hacking group linked to infrastructure in this country",
     "targets": [
-     "BE"
-    ]
-   },
-   {
-    "text": "¿Cuánto dinero en efectivo recomienda tener en casa el BCE ante un apagón o un ciberataque? - Guada News",
-    "source": "Guada News",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOGw1MUN2eU5fdURJSUFNS1ZXSnNiM0xMeFVnUW1iZFZONTRUbDhqamd0WUtYaTlUZFNkejkweTVWcVowZXFoQW4tSGRtY3R1aVNQa3VHY1lsc1VEWDVpSGk3bzZ4SlByVnJ6QTVIX3JCcVF0VEdicnBXWU5MenhSWE1ST3hFYUFaQlNlZHFRd0t2aDV0UVFiYzdrdzY1a0U2eWJiVkZlT3dGc1RoRGpXOU1wbEd1Wk1Hc1dRN0t1dXV5VEJDNTVDcFFWWl85ek1NZkdtNVZBdXgtdEZu?oc=5",
-    "level": "orange",
-    "why": "Reported cyber disruption of the power grid",
-    "targets": [
-     "ES"
-    ]
-   },
-   {
-    "text": "Ukraine may celebrate the New Year in a nationwide blackout — Ignatiev - EADaily",
-    "source": "EADaily",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWXRjeXNGUWY5eGpzbHZZb2o1eU9NMkZtZnExeE9ZODY1OXdDZ2REUVp4R3pyQVRKaGZHV3hnZ3U3TDkzWEkxNnhoUTV1OGE0MnNoTjh0WFBQOGUtWTl5UVc4NDFJcmpOQ05rUHYzcFRDRl8wRHgtcG56R2J2MzZmTlh4dWNVSnpCR052N3c4RkF6RkE5VjQwS3liWC1ndGJOLTZSMU04SnRFaWvSAa8BQVVfeXFMTmk1dGpHdEV6UzJfdWJ3T1V6U0sxNkt6aWN1N29ubWhQdU9jYmFwX0NHVVRvYWk5YmFMV0s3Y2pIbFIybUowOGJ5V3FWS0NOdVB3Rk1IZWNISGpISEczZ0JrMXpXYTg2NW51YXZIcEM3cUJRWXg0SXdiQW5qOXdqQ19jVml2ZHk0eHBjUmRUSklqcW5nM1o5Vy1TTUlRWU9wR1RjaDI4QWVTSmI4RzdyYw?oc=5",
-    "level": "orange",
-    "why": "Widespread blackout reported",
-    "targets": [
-     "UA"
+     "AT"
     ]
    },
    {
@@ -113,70 +117,6 @@
     ]
    },
    {
-    "text": "War games, blockade practice: Pentagon details China’s military build-up around Taiwan - The Financial Express",
-    "source": "The Financial Express",
-    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOclVfUXhNRlYwaDNULWZ0dnJOV2Y5bDhzeS1qT3ZhdWxMcjJvdko1M1F5cTY4NGZmUlFxVVZUZGdRSHZ1TzFqY0xOMk10dVlxTzI0Yy1ON2tiLTRIUWVYTE12ZEhWZE5ndkxZWnZyN1VTZVROVmN0S1pEcElUeWwzYTd0dkdoOGtrZXQ4R0Vja1RwUTVpRHZGTTl2QkdIZ1JFbHhWcUw0Z2JQY0J0WGZ6X0xLcWxlSkVlY1Vjby10VzNIRUtRLW1TWTZoR0ZUbzlyemRSLTlpOTdFc2NHek5oaWZtTThWeUZPS0FkZWlpUm0yOGt6eDh0b0xYS3dNZzFTWjg1X9IBiwJBVV95cUxPUFRrVWZHanZLc1M0Y2JoaHBYZHdrWjRNdlJTUkFuT0xCQ1R6T1RQa0lhUWw2dGFiM0ZZX0hWNUt6VFpXWGFHSmYzUTAzdENXOWREMXRWN0FLTVIyOWZFa2lUcTZya1ZyeG0tN1hZU0FWdm9WTFU5UDZlanhaRXBVYzRzYTJBbWg3LVVMaEhoeU9fX1N2dzRRczYyQzRxLTVSVzNTMmZTMWh2T3R5QUJCU0ZhMkpDc3hOS3hGX1liY3F0eGk2SWZGVDlVY3UyY1RjMjNTSFFVbFEyYnViTEp0SXFYaF90OVIzU0dtQXBCQk13QUw3b0hOQ0R4WEhFS3paLXFKNW1XWUJTZjQ?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
-    ]
-   },
-   {
-    "text": "Trump said the US would be unable to help Taiwan in the event of a Chinese invasion – CNN - Українські Національні Новини (УНН)",
-    "source": "Українські Національні Новини (УНН)",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSmUxdEN2eUcyQ0J2b0J3dGMyQnBVWVdNQzFLVTQxQVhjaWhiQXpjNF9wVTlKOWZ2elA3Yk9LTHQ2STFzWW5vbFF2ZWpGYjg4bFVJWU5NVmJUTmhFMmRINmFXc005LWdWS2xMcGd1cUM0anVOQmN3SFllR2lRQXZObXhJeGNVX1NuZF9nOG5iS1ZRLS1ZS1MwWnFiTkVHeWlMRVl6aklzemZBSHRRVkxn0gGuAUFVX3lxTE1XN2NKVVQ2QUtQQTJkcDQ2NFlrdFJZT25iMlgxRTdBSHFleFhmVENqWnp3a3dPb3JfMk5aTXZ0dXRXaEJMc1g3aF9XaWdTbGtvNWV2bGt0Rm5QeEhwZEk0QWdIZjBpdDk5OGFrVnBzb3RoTWtIWXhiSExMaDQ1bGNRQUxBRkhMU1FubFlYcnJIN0d0TjNjR0ZxUmlfbUhOX19EWngzdFU2MFItVG54dw?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
-    ]
-   },
-   {
-    "text": "Xi Has Reasons to Wait on Taiwan Despite Trump Invasion Warning - Bloomberg.com",
-    "source": "Bloomberg.com",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlY4ZHg1WTZTbXJGaFVVa29hWWhPSW9LLXV2SWt1eXpIeEdRU3Rma01MVUNDRFBIeGd2LVFsY2VYSExvS1JSYXZ2ajFoazc2U2VqUUVYTDdOcm93Nld0cVdfbkZfY0ltR0FUcFVSRWlZQ3dESXZXUXFlVnY2YXJJd0lzenFpZGsxOUFWamtGaW9pNjZuWFVNRWZtSXVNOTBPU2pCMC1sY1dER29QeWZCeGxUcW0?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
-    ]
-   },
-   {
-    "text": "China Sharpens Taiwan Invasion Skills Ahead of 2027, Pentagon Says - ClashReport",
-    "source": "ClashReport",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZWRBNWZ0VDJxdDZGNlVvWmhheXhURmp2R0FhaUFmcUI3WXlxVVFiMERsYS1DdEZvOTZqUFZCWDJ0a0dLQnE4MU5OSUlueHBodXpnR00xWWFnbGJYX09XWkJnRGkycHdyOE9OMWViLU9aVTJNX01wTHU3eEFaTl9CV0tJM1RHeERETU56MEFTSGRKbGZtWXozeFE5WExRQXVyckNCcEd1VldDNXVZT2huNDVOMUpEdW04YUtJeGF6dkVNMkhrY1E?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
-    ]
-   },
-   {
     "text": "Woodstock utility customers' information accessed in cyberattack on city's software provider, online payments down - Lake and McHenry County Scanner",
     "source": "Lake and McHenry County Scanner",
     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbnp1WS00ZjJlQVE2OTVTUUNNS2x5eEJrY0NlZDU4MFU3cjFZUW5TVU55WTVReDI2TjhCUmpDTVpSclphellyLU5HeEdUVkl0LWgzZjRDZVhuZGYxTXNCMUh1dHNfOThOQnMxQnh2Vi14RFpEZG1rNE5JeFhVWEd1OHhuT1k3NkNKZUhYazZnQUZUYzlRbnFWUWtBQS0zaG9rNVRTbVBLbHdVU3FUVktpQkliMWNwQ2xhNWJoVVpYN0gyN0w1MUhXSXMwR1F6cDFwZ0RGNTBoVE0tQzZ4S29MN25BUEFlZWlOOHVpSmhnQQ?oc=5",
@@ -184,38 +124,6 @@
     "why": "Cyber attack attempt on energy infrastructure reported",
     "targets": [
      "US"
-    ]
-   },
-   {
-    "text": "How a Possible Chinese Invasion of Taiwan Could Rattle Global Markets - Business Insider",
-    "source": "Business Insider",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV05FWVU5dVNoc3RZX3paVnh5dlVaQ1VWUEd3MW85QjhlTmkxaDVwRGtJTGdGcWFobEEzdXY5UTNpdVpfWjJEekNlYS1iVXduMTFlS2pNUEp5MUh1RXd4U0VoZlFUZXJELXk2em5sV2x1ZHd5dU54dUl4bXMyNGVwX0V0bk1uVEg3eW9qU2JJdzlwUldsb0hTcjBPLVdBNXNGaVVja0x1V0syZw?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
-    ]
-   },
-   {
-    "text": "'Taiwan is part of China': Trump's remarks fuel invasion fears as Cuba attack sets off alarm - Ynetnews",
-    "source": "Ynetnews",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TT2kyb2Q3TG9MWGZtLU93SUx2eGFQZUtHbmtfODFSMWtySVFMUllhTU9XdmJsRjRtdE9zT2JKWW1SbVBWN0JuWHl4UjNDcHNaNDUxWFpuOA?oc=5",
-    "level": "yellow",
-    "why": "Taiwan Strait escalation or major exercise",
-    "targets": [
-     "AU",
-     "US",
-     "JP",
-     "TW",
-     "PH",
-     "KR",
-     "NZ"
     ]
    }
   ],
@@ -225,12 +133,18 @@
    "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
    "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
   },
-  "checkedAt": "2026-12-30T16:03+00:00",
-  "sourcesChecked": 903,
+  "checkedAt": "2026-12-31T00:59+00:00",
+  "sourcesChecked": 851,
   "sourceErrors": [
    "ASD's ACSC alerts: TimeoutError",
    "ASD's ACSC advisories: TimeoutError",
-   "INCIBE-CERT avisos SCI: TimeoutError"
+   "INCIBE-CERT avisos: TimeoutError",
+   "News PH: HTTPError",
+   "News ES: HTTPError",
+   "News PT: HTTPError",
+   "News PL: HTTPError",
+   "News MX: HTTPError",
+   "News taiwan: HTTPError"
   ]
  },
  {
