@@ -1,12 +1,19 @@
 {
- "id": "2026-12-31",
- "date": "2026-12-31",
+ "id": "2027-01-01",
+ "date": "2027-01-01",
  "auto": true,
  "level": "yellow",
  "countries": {
   "US": "orange",
   "DE": "yellow",
+  "AU": "yellow",
+  "JP": "yellow",
+  "TW": "yellow",
+  "PH": "yellow",
+  "KR": "yellow",
+  "NZ": "yellow",
   "AT": "yellow",
+  "FR": "yellow",
   "CA": "yellow",
   "UA": "orange",
   "GB": "yellow"
@@ -15,6 +22,26 @@
  "eu": "green",
  "headline": "Reported cyber disruption of the power grid",
  "items": [
+  {
+   "text": "Services publics en pause, la panne préventive devient la nouvelle doctrine de l'État face à la nouvelle vague de cyberattaque - La Tribune",
+   "source": "La Tribune",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQOERGeldXbnJRQkUtWXhzYVVSOEVTdWRwazlzUUlSWW9BRHFlQmdCUmJSU1p0ZkNGS1RSUDFqSzk3cDh2Zm1OWGx6Vzk1amh6UGdDWDdwVXNVOXNGZm40SEJIUDRXMmZpWS1sc3NmWjI2akMzcmROaDdzNnd2RG9EYmp0LWQ2Y0JQX1Q5T1M4SEpGNUNYMWw0MkJFbHNxN1k5Yk1hdG9Va0lKaWNjUnB5cU5zdG91Ymw2Uk5pZ3ZWWUZTREEyYlUzOTRyZjhTbG1zcDNwbC1QSjViZXJkUURMMnptRk5yeE9PZU1qNFFGYU03Ynk4T0dTRV9CSGtuVkh2dnNJdU9aLXU?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "FR"
+   ]
+  },
+  {
+   "text": "Cyberattack disrupts utility bill payments in Lebanon, Mo. - KY3",
+   "source": "KY3",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcnRtMC12LU50S0FHS3o3YkZ5VjR0cmtXamlIS1VTNzltYkJxY2lUbkZ1a1Z2Mjd0TERkcTdUVXY3QURSTGpjNVVSWHlkVkQ2ampWY3pCZXFJUXRFYXVVck1senc0eURmUDlZOHV4Z044TFhWbElRVTBHQ1pKcTlNX19vLXEzZGxXeDlpWC1n0gGiAUFVX3lxTFBGT3A4WGxFQTA5ODQyamdHRjRfVHVXMWtKLVFSbncyek81SG1vN3hqOXoxVWhtMDBDS3hmTGIzbnFPTnB4SkhvTERrMm4tTF9DRi04QVJZdUt6M3hEbEFzaDRJSkc0ZHc1dGdielI4dmlhamp1VWg3bm9sV2NRVU0yX09CbWhGenYtV2w5c3lCZldRRmZ3ZEx0UnJ0T2c3b0U5QQ?oc=5",
+   "level": "orange",
+   "why": "Reported cyber disruption of the power grid",
+   "targets": [
+    "US"
+   ]
+  },
   {
    "text": "Caselle cyberattack disrupts utility payments in multiple states - DysruptionHub",
    "source": "DysruptionHub",
@@ -33,6 +60,16 @@
    "why": "Reported cyber disruption of the power grid",
    "targets": [
     "CA"
+   ]
+  },
+  {
+   "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
+   "source": "Herald.Wales",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
+   "level": "orange",
+   "why": "Widespread blackout reported",
+   "targets": [
+    "GB"
    ]
   },
   {
@@ -66,33 +103,157 @@
    ]
   },
   {
-   "text": "Inside the ‘Black Sky’ plans for a nationwide blackout - Herald.Wales",
-   "source": "Herald.Wales",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQWEyOTd5eElOMGZzZFdFOGJMRUlLcV9DYm9DZlBxV2dLQnJlbVN4cjZ4RzdxZWpZYWJtcV9HblJvS251QUs2MFhILWdyREFKWGVSN0JRSjREbDhRWXFGNWVpN1JxMzlYREI5VktSanJfQlloQjNFTzdxNVBSVUZabkh0UHQ?oc=5",
-   "level": "orange",
-   "why": "Widespread blackout reported",
+   "text": "What does the Pentagon's new China report say about Taiwan? Invasion options rehearsed, no 2027 war date - Nacionale",
+   "source": "Nacionale",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVFBOFJKRHNwQ0g5WV84UTJvMEIxaWhBTUttbWcyQUxDdkFQblFpOGVpTWRuUWxKOGN4X05keFlOeHJqV3FRU0tnWXlLeDRoS2VmR0hZQ0g4MkNPenRESlVxYkVJQWRlZE9MUUZjSVFqVy1TTHdpUGV1VGtNTkhrVlZtM3diQlo0c3lxZFJNWGI3cGhFaGJ6allPLTA3dEgycEZjS3RsX0FTYUZTVFJ3aUY2YjM?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
    "targets": [
-    "GB"
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
    ]
   },
   {
-   "text": "Blackoutware Ransomware Group: Victims, Leak Site, TTPs & IOCs - SOCRadar",
-   "source": "SOCRadar",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ncDYtMmpmQkI2S2pXNmdDOVhDTHJNYUtzQlBHTTdnbGs4RHcyT3VJSkFjZ1dydDFVRWtTNGxnbVZ2NVpiZzduTWR6WG5nWk4wYVJlMzVRS3VxZVdqbkNlWDQyZVJXRnFHVDRwYWphMEo2N3NEU0xjSnFIQjdNNlk?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
+   "text": "Pentagon Says China Kept Refining Taiwan Invasion Options Throughout 2025 - The Defense Post",
+   "source": "The Defense Post",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zWFdaaG9zdkg5OEo0Y2VCZFYySkJIWGRaQU9ZbFctdE8zN3VUX2Rua1FSUHJjSG1NOUpqRjhnbEZqTGp2SWpOSkFFdlpISEZrUThyNmFhOURyQzJtSURjcEFBSXk4dThQMWFoMlJyekN5cXN0?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "Pentagon Says China Rehearsed Taiwan Invasion Options, Including Blocking US Forces: how 48 outlets framed it - NewsCord",
+   "source": "NewsCord",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb0NWdHdscGhNVHFockk1Wk85dGE1UVpOb2ZoWm80aWFYZTZVbUVkSHI3WUNnVGl6LU11NDVVVDYweVNPWk9VcS1ONnY0RTJ2VEs2YjRnNms3SEpZVzdrNmVxa0hobENjYWR5QW1xWk1MSkFMM21YSl9EczJJQTJQV2M0RVFOWWt4Ynp0MFJQeWl5MkxIOFhnVHhSZlhackMtUnFHWUlvZ3kwYjdiWHlQYlplOGJDaWZ3dUVvV0ZjNTZ2TS1SOVpmVU5ZbGZaek1QLVcyOGtIRGNQZw?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "China’s Taiwan invasion threat: Is the US ready for war? | CUOMO - NewsNation",
+   "source": "NewsNation",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaVFhWUFCRmVkdzNOQWZiRHQ4NFNibGtaYWZHUUJGdzBzZThCaDkyeHU4cWFYMDhXdkhNYmxRb2hncjBVR01xVEJ1MkNSTkNyS0VPZk1OLUpHZENPZEJHUUdpcVNwZFIxdWRvVEhmcVJISDN5RHhRUkpMYzN3dlBZWnFuOEw4MHFWOFJ1WjJtVGpyYnV5dkhGVmpqNjYtaDE0WjlwZ1JjV0E?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "China Expands Military Capabilities for Potential Taiwan Invasion, Pentagon Report Says - The SOFX Report",
+   "source": "The SOFX Report",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ3puX2xaRlZWcW9OdG0xdFJ0b2Q0QlVxdHBTMkJuNXpPLXR6UkZ4NktUVVd0ZGQ3d1hSYWR0VDE1TUdJTzlGTFFqNGtobVhXM3RxRWVTSUtxOVlOM0hSZGo4aE1Pclo3ZG53TVhvSVNSVFhwRjNldXZkNXhFR1VxVWNhQ0F0UFQ4dlByUURGSl9mUkhoc0l0WTRUUTc2OGQxbjVtNDdCQVZhT0t3?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "Xi has reasons to wait on Taiwan despite Trump invasion warning - The Japan Times",
+   "source": "The Japan Times",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcVlaNkN0aW94aXJwZGpfNkZJcGhIQjFmOXlSVWNqMV93WFNJenBrenFsOUQ1ak1FblA1UGVNX3NFTW1uRFpTMFg0X1RwTklvVEtBa1FBdUFkQ1I1V1NhMFo5Ukc1eWltTVNES29VUklmeW9zSi1QWUhSc2lhSHp0LUktaDBOcVl0UHkwZk5iTHNncXlScXhMQmowRmJETGtyVmc?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "Xi Has Reason to Wait on Taiwan After Trump Invasion Warning - Bloomberg.com",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlY4ZHg1WTZTbXJGaFVVa29hWWhPSW9LLXV2SWt1eXpIeEdRU3Rma01MVUNDRFBIeGd2LVFsY2VYSExvS1JSYXZ2ajFoazc2U2VqUUVYTDdOcm93Nld0cVdfbkZfY0ltR0FUcFVSRWlZQ3dESXZXUXFlVnY2YXJJd0lzenFpZGsxOUFWamtGaW9pNjZuWFVNRWZtSXVNOTBPU2pCMC1sY1dER29QeWZCeGxUcW0?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "Cyberattack impacts utility payment system in Lebanon, Mo. - KY3",
+   "source": "KY3",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeVI4TkdoeE1xYXlyY1diWHBLcW1nVjhjeEowWWhiUUtVaVJOVlFSeFFjem9rMVhDc1lCNWlxZ1Z0c0ZfS1dKNzhOcWdEVGVURkJIR295UkRGSUNONXoyOGM3alNKeVNhekViMjBIdWZhQk1ONHVUWE12c2VXWjZvSVlDaHR4aDl5ZDBKM0J6b2I5OC1SVkE?oc=5",
+   "level": "yellow",
+   "why": "Cyber attack attempt on energy infrastructure reported",
    "targets": [
     "US"
    ]
   },
   {
-   "text": "Ukraine Faces Threat of Nationwide New Year Blackout - Военное дело",
-   "source": "Военное дело",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQjNEb1doSTcyRmFlbWtNdWtIXzhaWVVnTFkwM1JyQjhqTDB4dWFCaGN4R3V2LWcyN3dkYkNBMzBPSElOWktVdXZIeGwxNXdJa21wQUtubzdmM2xTcjFFakNGdFRSU1pkd3NYbEJOOHBaMUowaWlDMHF6VFZHOUttV1pBRTNIVHQtSFVOc3FKckdXOUdkY0NpTQ?oc=5",
-   "level": "orange",
-   "why": "Widespread blackout reported",
+   "text": "China May Be Laying the Groundwork for a Taiwan Blockade - ClashReport",
+   "source": "ClashReport",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLWk1N0NCT1h0eDQ1UFRxRWRGUGE1SUZBWnduRVo4OHhMOE1JMTlaa21sMWlHMXQwWHRaTXBBZmFMLWg0T00xNEE2VkN5TEt4VXg1Y005S3hjZVhsdXlOLUgwbjhoWFlCU25VOU9JMWtWeGUwQl9ydWRWbUg2Y21jeEx0bkYxc09FUk1BUHhwVk9FM2FwMUo4Z1VTZnlHb2MwYTY1TEk4MEluLUk?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
    "targets": [
-    "UA"
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "China getting firepower necessary for Taiwan invasion — as US ‘decline’ emboldens communists: Pentagon - New York Post",
+   "source": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYnVIX0FvUm1WRWhqZ3FLUlE0cWM4X3U0S3NJZ096VkVlR3BrMzNVblhyY3pjdFdhN2plRXdwcWlmdFdLYkZ3VGpwZ1dNeHpuTHluWjhRTDhQOG9CNTJjWXB1OEpxRkU1azQyYlVRQ0FxMjJiSUIzVFM2b1NSdXYwQk1HRTVWQ2xPZUNKdWQzTmRrbkdVUXc1Z1hET3k4N1pBLUM5R1pkRm5BMVU5QXRfZFFhTFFUa2tDZnY0akN2clpMR1I2WnpDMzFoTUJta3BHUGc?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
    ]
   },
   {
@@ -132,17 +293,12 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-31T00:59+00:00",
- "sourcesChecked": 851,
+ "checkedAt": "2026-12-31T16:22+00:00",
+ "sourcesChecked": 912,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError",
   "INCIBE-CERT avisos: TimeoutError",
-  "News PH: HTTPError",
-  "News ES: HTTPError",
-  "News PT: HTTPError",
-  "News PL: HTTPError",
-  "News MX: HTTPError",
-  "News taiwan: HTTPError"
+  "INCIBE-CERT avisos SCI: URLError"
  ]
 }
