@@ -13,6 +13,7 @@
   "KR": "yellow",
   "NZ": "yellow",
   "AT": "yellow",
+  "IE": "yellow",
   "FR": "yellow",
   "CA": "yellow",
   "UA": "orange",
@@ -79,7 +80,7 @@
    "level": "orange",
    "why": "Reported cyber disruption of the power grid",
    "targets": [
-    "US"
+    "IE"
    ]
   },
   {
@@ -100,6 +101,22 @@
    "why": "Widespread blackout reported",
    "targets": [
     "UA"
+   ]
+  },
+  {
+   "text": "Pentagon Warning of Chinese ‘Invasion’ of Taiwan Contrasts With Xi’s Call for Peace - The New York Sun",
+   "source": "The New York Sun",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYmhjTm1yalRQVVlsMVBZcWVDS29pVzc5V1JQd3EzRlo0RXNNRUhkTkcwLVBPdk52UUxCeVpZQzBqZzlNcnhzaUp6UVhjX3ZTd3JSUVFHRlcwQXp5NWR4NGE5dVJFMDBwdHYyRjhmc3ZNa1hDeTNRd01xS0VpckhWNnoyYkM4M3k2MTJndHJTWkswNnJ2QTRKZ2pPNGJIY19oeExiUTZEdWNJNnZaaUlR?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
    ]
   },
   {
@@ -183,24 +200,8 @@
    ]
   },
   {
-   "text": "Xi has reasons to wait on Taiwan despite Trump invasion warning - The Japan Times",
-   "source": "The Japan Times",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcVlaNkN0aW94aXJwZGpfNkZJcGhIQjFmOXlSVWNqMV93WFNJenBrenFsOUQ1ak1FblA1UGVNX3NFTW1uRFpTMFg0X1RwTklvVEtBa1FBdUFkQ1I1V1NhMFo5Ukc1eWltTVNES29VUklmeW9zSi1QWUhSc2lhSHp0LUktaDBOcVl0UHkwZk5iTHNncXlScXhMQmowRmJETGtyVmc?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
-   "text": "Xi Has Reason to Wait on Taiwan After Trump Invasion Warning - Bloomberg.com",
-   "source": "Bloomberg.com",
+   "text": "Xi Has Reason to Wait on Taiwan After Trump Invasion Warning - Bloomberg",
+   "source": "Bloomberg",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlY4ZHg1WTZTbXJGaFVVa29hWWhPSW9LLXV2SWt1eXpIeEdRU3Rma01MVUNDRFBIeGd2LVFsY2VYSExvS1JSYXZ2ajFoazc2U2VqUUVYTDdOcm93Nld0cVdfbkZfY0ltR0FUcFVSRWlZQ3dESXZXUXFlVnY2YXJJd0lzenFpZGsxOUFWamtGaW9pNjZuWFVNRWZtSXVNOTBPU2pCMC1sY1dER29QeWZCeGxUcW0?oc=5",
    "level": "yellow",
    "why": "Taiwan Strait escalation or major exercise",
@@ -275,16 +276,6 @@
    "targets": [
     "DE"
    ]
-  },
-  {
-   "text": "Woodstock utility customers' information accessed in cyberattack on city's software provider, online payments down - Lake and McHenry County Scanner",
-   "source": "Lake and McHenry County Scanner",
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbnp1WS00ZjJlQVE2OTVTUUNNS2x5eEJrY0NlZDU4MFU3cjFZUW5TVU55WTVReDI2TjhCUmpDTVpSclphellyLU5HeEdUVkl0LWgzZjRDZVhuZGYxTXNCMUh1dHNfOThOQnMxQnh2Vi14RFpEZG1rNE5JeFhVWEd1OHhuT1k3NkNKZUhYazZnQUZUYzlRbnFWUWtBQS0zaG9rNVRTbVBLbHdVU3FUVktpQkliMWNwQ2xhNWJoVVpYN0gyN0w1MUhXSXMwR1F6cDFwZ0RGNTBoVE0tQzZ4S29MN25BUEFlZWlOOHVpSmhnQQ?oc=5",
-   "level": "yellow",
-   "why": "Cyber attack attempt on energy infrastructure reported",
-   "targets": [
-    "US"
-   ]
   }
  ],
  "actions": {
@@ -293,12 +284,10 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2026-12-31T16:22+00:00",
- "sourcesChecked": 912,
+ "checkedAt": "2027-01-01T01:20+00:00",
+ "sourcesChecked": 917,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
-  "ASD's ACSC advisories: TimeoutError",
-  "INCIBE-CERT avisos: TimeoutError",
-  "INCIBE-CERT avisos SCI: URLError"
+  "ASD's ACSC advisories: TimeoutError"
  ]
 }
