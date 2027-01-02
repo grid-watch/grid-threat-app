@@ -13,9 +13,7 @@
   "KR": "yellow",
   "NZ": "yellow",
   "GB": "orange",
-  "AT": "yellow",
-  "FR": "yellow",
-  "CA": "yellow"
+  "FR": "yellow"
  },
  "regions": {},
  "eu": "green",
@@ -52,33 +50,35 @@
    ]
   },
   {
-   "text": "Cyberattack disrupts utility bill payments in Lebanon, Mo. - KY3",
-   "source": "KY3",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcnRtMC12LU50S0FHS3o3YkZ5VjR0cmtXamlIS1VTNzltYkJxY2lUbkZ1a1Z2Mjd0TERkcTdUVXY3QURSTGpjNVVSWHlkVkQ2ampWY3pCZXFJUXRFYXVVck1senc0eURmUDlZOHV4Z044TFhWbElRVTBHQ1pKcTlNX19vLXEzZGxXeDlpWC1n0gGiAUFVX3lxTFBGT3A4WGxFQTA5ODQyamdHRjRfVHVXMWtKLVFSbncyek81SG1vN3hqOXoxVWhtMDBDS3hmTGIzbnFPTnB4SkhvTERrMm4tTF9DRi04QVJZdUt6M3hEbEFzaDRJSkc0ZHc1dGdielI4dmlhamp1VWg3bm9sV2NRVU0yX09CbWhGenYtV2w5c3lCZldRRmZ3ZEx0UnJ0T2c3b0U5QQ?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
+   "text": "China accelerates military preparations for Taiwan invasion, warns US report | The Daily Guardian - newspaper - Magzter",
+   "source": "Magzter",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQUhta01keXAzaS1aU2xveDB2TVNKb1RYMnFCVW15c0xveXE5SmdKMFdiT2R5cnI0VXhhODljTHI5d0NYaEpVeVpESjV0R1p6UWZjdHk0UmVIN29Ldk9waHhnNjZ4cVVVZTcxbUltS0hRMkgybksxNVREalZxZGM1bF9YOHVjVWtnWFNXSTV3RXduU1BqWkY3ZC1YdkxXVW9xeE5vc3BlemdsWWJja2cxOGtUTEpMQTVHck8wN19fVVNUZFFFa0RDTS01Umt4M1dFNVE?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
    "targets": [
-    "US"
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
    ]
   },
   {
-   "text": "Caselle cyberattack disrupts utility payments in multiple states - DysruptionHub",
-   "source": "DysruptionHub",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB0a1F6OW9EOGtYTXAtOWFxN0FHcUx4TXB3emc5ZlZsSW96cG1rYTJOUk5PeFRqODkzTS1EdnFaMnhPd29LU3FhMFdKcmgzTDQwTUl2VjY0bmVpaDFfZmsxOHpoR3dSZ3dKVUVrUWU0dkQ?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
+   "text": "Trump totes “great relationship” with China as Taiwan invasion fears loom - NewsBreak: Local News & Alerts",
+   "source": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ0lqb0p3N3BmV0RCeTk4XzVJdG9WdGdTZ1N0MUFiQUJpYTVpZlNBUUIwcTltazVNbEpIS3hmeHdFTkplV0pCcVoxMm42emIzbWVSOVJrMEY0Y0FYM3Rsd2JrSmlWZ1Y4ZUhrLU10NjZpWlNPcnVFYUt4bTBFWUh0a2xEa1RRR2pnczh6cUVWOHYtd2tQZ1A0dWNSOTBuUEpjTmRueUdYYi1aTUxid0FjRC1kQW5TN3lDLXliT3dxQjBWa09SZ1E2SEZfNkZ4Zw?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
    "targets": [
-    "GB"
-   ]
-  },
-  {
-   "text": "Incident de cybersécurité : le site web de la SQDC est en panne depuis 3 jours - Radio-Canada",
-   "source": "Radio-Canada",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeHFkZUFYZ0Z5YXcxSnlNQ0FoM2pmbmo0YWNUZDVwenMySFNUaC11akJtVG5DREZRbHJ4Q0ZELXBsMl9sN3p5OFZTb0t5OVppS2R6ZFktbHlXcXd1a0g1Zm0wVzdyMXRoQ3lMai1xNUhJSmF1WDRZZXJ1U0djaktOelUzUQ?oc=5",
-   "level": "orange",
-   "why": "Reported cyber disruption of the power grid",
-   "targets": [
-    "CA"
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
    ]
   },
   {
@@ -138,25 +138,9 @@
    ]
   },
   {
-   "text": "China accelerates military preparations for Taiwan invasion, warns US report - ANI News",
-   "source": "ANI News",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMHUtbzVOdmRocC13M2pTVWFveGVSYzlzMXdWdHR5VE5BbEdXZEN6TExzVTJtd1FvY201ZmpWS2VxM3JrbVg4ZHpwY0pTZmx1VVZXcUJQODJVUlNxeVVidGlqQnZlU25OcTNBTXQ5NnJsR3A3dHpXTkdabWFQdEgzN0hfdDBMRmE3TTBBQjhvZjV5Y25FZFB2X1ZaYWhIejBGamVmbWNNSUo1NTFITUhMNEQ5NjUybm9nRzFoR0otMEt0bVhDQlpqcFpZbw?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
-   "text": "Trump is opening the door to a Chinese invasion of Taiwan - The Independent",
-   "source": "The Independent",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeTk1TE5aSFB6d1l5MDhnSHNVSV84MUE3cFJ4VnBaREhFSlJYaVh0YnRtNEJodzQzcTZOZmNUSl9aLThQeFNxX2JZYVl1THdXSEY0bXFOdE9wcTBsT2NxS3RmbncyNU4tMjA4VmQ1WERBQUpub2Z1eWg2LWo2N01fY201WXRicWZYUTFuSlNVR2VMQ04wRy1kbDg0Y2g5d0g4ZGdZQlU1OS1vOTA?oc=5",
+   "text": "Taiwan invasion fears soar as Xi sends chilling 'unstoppable' threat after Cuba strikes - Daily Express",
+   "source": "Daily Express",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hMkVuUFZqa1VnRko1ZWM2MlItQTN1a2phSEtRbks0eDA4ZUNiYzVMbF9WNG5kamdZU095bC1oZEs4bjlnV2Q0U0VBcnItZFpuQ3ZoY19Dd0dwV1hKOEJMbkx1NDI3YjVEY1V4QTJJWEJnM0V0LXVfVFhkOU5taGPSAYQBQVVfeXFMUDZlNkRSSURJdkstdlVCWFVPTUVvSEpCaFNGWElzNHZYNTRlTld4djhkalp3YkVPOTgyZ19SaGR0ZFE2aW5yNElwSGVoYW1mR2w3T2NnZHctSTl2WW8tcldIVDhMTU9HbzRoMWhqQjM5a2RfRERrZWxLUl9FVHEyT3BqZzQz?oc=5",
    "level": "yellow",
    "why": "Taiwan Strait escalation or major exercise",
    "targets": [
@@ -177,6 +161,38 @@
    "why": "State hacking group linked to infrastructure in this country",
    "targets": [
     "GB"
+   ]
+  },
+  {
+   "text": "Watch Mike Sarraille warns of China's blockade strategy against Taiwan - Varney & Company - FOX One",
+   "source": "FOX One",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd1NXYy1EdVh5MXRsZkJId0tqb3lILWJ4TTUwYjFBeE9xaUJ6V3FnYk5lVjdOc3hOYm8tQll3Si1YLXl3cDgtODZHY3FnYnZ3ZWtuN2xGMmY0WHdPaWd1alpHZGVfeWk5ZFFPanZOeUhPRzlrMFRkVHVQRTFBY3lIY1l5TFNETHdnc1djZkRlb3BXWnd6MF82RUIzWkxNOVFnRkdGUUk5WXB2UlBkbHNzb2JGbVlyLUU?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
+   ]
+  },
+  {
+   "text": "Report: China Intensified Preparations for Taiwan Invasion - WMAL",
+   "source": "WMAL",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQekNLVHhZZ0s2Si1NNkh4cFlvM0xaWXZvdHROT0lrR1J6X3Y1Xy1nVkFoeG9LSDhYVDFvMUkwLVEza09rQVNwQTNta0o2WXRxbXYzMG0xak9LUDFYZlhtenRvR1h6cWxfX0JuRWo4dHRnQUhJWk9QSHU1NHpORzJrZTNCVFl2MjRLVjBlbjMycU1uRFE1?oc=5",
+   "level": "yellow",
+   "why": "Taiwan Strait escalation or major exercise",
+   "targets": [
+    "AU",
+    "US",
+    "JP",
+    "TW",
+    "PH",
+    "KR",
+    "NZ"
    ]
   },
   {
@@ -212,9 +228,9 @@
    ]
   },
   {
-   "text": "Xi Has Reason to Wait on Taiwan After Trump Invasion Warning - Bloomberg.com",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlY4ZHg1WTZTbXJGaFVVa29hWWhPSW9LLXV2SWt1eXpIeEdRU3Rma01MVUNDRFBIeGd2LVFsY2VYSExvS1JSYXZ2ajFoazc2U2VqUUVYTDdOcm93Nld0cVdfbkZfY0ltR0FUcFVSRWlZQ3dESXZXUXFlVnY2YXJJd0lzenFpZGsxOUFWamtGaW9pNjZuWFVNRWZtSXVNOTBPU2pCMC1sY1dER29QeWZCeGxUcW0?oc=5",
+   "text": "China Expands Military Capabilities for Potential Taiwan Invasion, Pentagon Report Says - The SOFX Report",
+   "source": "The SOFX Report",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZ3puX2xaRlZWcW9OdG0xdFJ0b2Q0QlVxdHBTMkJuNXpPLXR6UkZ4NktUVVd0ZGQ3d1hSYWR0VDE1TUdJTzlGTFFqNGtobVhXM3RxRWVTSUtxOVlOM0hSZGo4aE1Pclo3ZG53TVhvSVNSVFhwRjNldXZkNXhFR1VxVWNhQ0F0UFQ4dlByUURGSl9mUkhoc0l0WTRUUTc2OGQxbjVtNDdCQVZhT0t3?oc=5",
    "level": "yellow",
    "why": "Taiwan Strait escalation or major exercise",
    "targets": [
@@ -225,64 +241,6 @@
     "PH",
     "KR",
     "NZ"
-   ]
-  },
-  {
-   "text": "China May Be Laying the Groundwork for a Taiwan Blockade - ClashReport",
-   "source": "ClashReport",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLWk1N0NCT1h0eDQ1UFRxRWRGUGE1SUZBWnduRVo4OHhMOE1JMTlaa21sMWlHMXQwWHRaTXBBZmFMLWg0T00xNEE2VkN5TEt4VXg1Y005S3hjZVhsdXlOLUgwbjhoWFlCU25VOU9JMWtWeGUwQl9ydWRWbUg2Y21jeEx0bkYxc09FUk1BUHhwVk9FM2FwMUo4Z1VTZnlHb2MwYTY1TEk4MEluLUk?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
-   "text": "China is Increasingly Confident It Can Get the U.S. to Stay Out of a Taiwan Invasion: Pentagon Report - Yahoo",
-   "source": "Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT3ctUFozY25PWmhrZ000NnZodUFUYXliand6NEwtZDd3ckZHelpfcWduNmhsZDFvM3FvbzRscVdQM2UzV3RIM2hYM3ZfTUNzdVpRcEd4OEtIdlEwY1hOUHBZUVhVRURyWG5kN3cwYWp2LWNVVWNRc0M3a3FvZnZmZHhzQnJ4VFl2UkRTTTg4QjZRanlUb0Nn?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
-   "text": "China getting firepower necessary for Taiwan invasion — as US ‘decline’ emboldens communists: Pentagon - New York Post",
-   "source": "New York Post",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYnVIX0FvUm1WRWhqZ3FLUlE0cWM4X3U0S3NJZ096VkVlR3BrMzNVblhyY3pjdFdhN2plRXdwcWlmdFdLYkZ3VGpwZ1dNeHpuTHluWjhRTDhQOG9CNTJjWXB1OEpxRkU1azQyYlVRQ0FxMjJiSUIzVFM2b1NSdXYwQk1HRTVWQ2xPZUNKdWQzTmRrbkdVUXc1Z1hET3k4N1pBLUM5R1pkRm5BMVU5QXRfZFFhTFFUa2tDZnY0akN2clpMR1I2WnpDMzFoTUJta3BHUGc?oc=5",
-   "level": "yellow",
-   "why": "Taiwan Strait escalation or major exercise",
-   "targets": [
-    "AU",
-    "US",
-    "JP",
-    "TW",
-    "PH",
-    "KR",
-    "NZ"
-   ]
-  },
-  {
-   "text": "Still spying in Vienna: The Insider reveals the names of four Russian operatives who were expelled, and several more who remain - https://theins.press/en",
-   "source": "https://theins.press/en",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9makt4VnBWOTJlLWFFU0xQS2paNkdMc2I4Rk9wWFpMSWhkQnF4eGEtN1J3aHJVUUNxZ1dxblJHdkM4M1VRbU55YXFR?oc=5",
-   "level": "yellow",
-   "why": "State hacking group linked to infrastructure in this country",
-   "targets": [
-    "AT"
    ]
   }
  ],
@@ -292,8 +250,8 @@
   "orange": "Operational warning sign. Fill water, charge everything, fuel the car, get cash.",
   "red": "Possible widespread outage. Switch to your household plan and tune to your local emergency broadcaster."
  },
- "checkedAt": "2027-01-01T16:39+00:00",
- "sourcesChecked": 907,
+ "checkedAt": "2027-01-02T01:10+00:00",
+ "sourcesChecked": 869,
  "sourceErrors": [
   "ASD's ACSC alerts: TimeoutError",
   "ASD's ACSC advisories: TimeoutError"
